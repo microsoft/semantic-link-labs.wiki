@@ -93,7 +93,7 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=True)
             print(f"'{t.Name}'[{c.Name}]") # Print the names of all tables/columns in the model
 ```
 
-Set and read Vertipaq annotations
+### Set and read Vertipaq annotations
 ```python
 from sempy_labs.tom import connect_semantic_model
 
