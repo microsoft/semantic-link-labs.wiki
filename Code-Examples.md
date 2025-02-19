@@ -40,6 +40,41 @@ labs.refresh_semantic_model(dataset=dataset, workspace=workspace, tables = ['Geo
 labs.refresh_semantic_model(dataset=dataset, workspace=workspace, visualize=True) # See a visual representation of your refresh in real time.
 ```
 
+[Backup a semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.backup_semantic_model)
+```python
+import sempy_labs as labs
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+backup_name = '' # Enter the name or path of the backup file
+
+labs.backup_semantic_model(
+    dataset=dataset,
+    file_path=f'{backup_name}.abf',
+    allow_overwrite=True, # If True, overwrites backup files of the same name. If False, the file you are saving cannot have the same name as a file that already exists in the same location.
+    apply_compression=True, # If True, compresses the backup file. Compressed backup files save disk space, but require slightly higher CPU utilization.
+    workspace=workspace
+)
+```
+
+[Restore a semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.restore_semantic_model)
+```python
+import sempy_labs as labs
+
+dataset_name = '' # Enter the name of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model will be restored.
+backup_name = '' # Enter the name or path of the backup file
+
+labs.restore_semantic_model(
+    dataset=dataset_name,
+    file_path=f"{backup_name}.abf",
+    allow_overwrite=True, # If True, overwrites backup files of the same name. If False, the file you are saving cannot have the same name as a file that already exists in the same location.
+    ignore_incompatibilities=True, # If True, ignores incompatibilities between Azure Analysis Services and Power BI Premium.
+    workspace=workspace
+    force_restore=True, # If True, restores the semantic model with the existing semantic model unloaded and offline.
+)
+```
+
 ## Tabular Object Model (TOM)
 
 [Connecting to the Tabular Object Model (TOM)](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.connect_semantic_model)
