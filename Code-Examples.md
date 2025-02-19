@@ -61,8 +61,8 @@ labs.backup_semantic_model(
 ```python
 import sempy_labs as labs
 
-dataset_name = '' # Enter the name of your semantic model
-workspace = None # Enter the name or ID of the workspace in which the semantic model will be restored.
+dataset_name = '' # Enter the name of the semantic model to be restored
+workspace = None # Enter the name or ID of the workspace in which the semantic model will be restored
 backup_name = '' # Enter the name or path of the backup file
 
 labs.restore_semantic_model(
