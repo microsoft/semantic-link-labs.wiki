@@ -6,7 +6,7 @@ Here are some code examples which should help you get off to a quick start using
 ```
 
 # Semantic Modeling
-[Best Practice Analyzer](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.run_model_bpa)
+### [Best Practice Analyzer](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.run_model_bpa)
 ```python
 import sempy_labs as labs
 
@@ -17,7 +17,7 @@ labs.run_model_bpa(dataset=dataset, workspace=workspace)
 labs.run_model_bpa(dataset=dataset, workspace=workspace, extended=True) # Setting extended=True will fetch Vertipaq Analyzer statistics and use them to run advanced BPA rules against your model
 ```
 
-[Vertipaq Analyzer](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.vertipaq_analyzer)
+### [Vertipaq Analyzer](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.vertipaq_analyzer)
 ```python
 import sempy_labs as labs
 
@@ -27,7 +27,7 @@ workspace = None # Enter the name or ID of the workspace in which the semantic m
 labs.vertipaq_analyzer(dataset=dataset, workspace=workspace)
 ```
 
-[Refresh a semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.refresh_semantic_model)
+### [Refresh a semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.refresh_semantic_model)
 ```python
 import sempy_labs as labs
 
@@ -40,7 +40,7 @@ labs.refresh_semantic_model(dataset=dataset, workspace=workspace, tables = ['Geo
 labs.refresh_semantic_model(dataset=dataset, workspace=workspace, visualize=True) # See a visual representation of your refresh in real time.
 ```
 
-[Backup a semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.backup_semantic_model)
+### [Backup a semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.backup_semantic_model)
 ```python
 import sempy_labs as labs
 
@@ -57,7 +57,7 @@ labs.backup_semantic_model(
 )
 ```
 
-[Restore a semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.restore_semantic_model)
+### [Restore a semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.restore_semantic_model)
 ```python
 import sempy_labs as labs
 
@@ -77,7 +77,7 @@ labs.restore_semantic_model(
 
 ## Tabular Object Model (TOM)
 
-[Connecting to the Tabular Object Model (TOM)](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.connect_semantic_model)
+### [Connecting to the Tabular Object Model (TOM)](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.connect_semantic_model)
 ```python
 from sempy_labs.tom import connect_semantic_model
 
@@ -107,7 +107,7 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=True)
 ```
 
 ## Direct Lake
-[Update the connection of a Direct Lake semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.directlake.html#sempy_labs.directlake.update_direct_lake_model_connection)
+### [Update the connection of a Direct Lake semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.directlake.html#sempy_labs.directlake.update_direct_lake_model_connection)
 ```python
 from sempy_labs import directlake
 
@@ -121,7 +121,7 @@ directlake.update_direct_lake_model_connection(dataset=dataset, workspace=worksp
 ```
 
 # Admin
-[Show activity events](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.admin.html#sempy_labs.admin.list_activity_events)
+### [Show activity events](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.admin.html#sempy_labs.admin.list_activity_events)
 ```python
 from sempy_labs import admin
 
@@ -131,14 +131,14 @@ activity_filter = "viewreport"
 admin.list_activity_events(start_time=start_time, end_time=end_time, activity_filter=activity_filter)
 ```
 
-[Show tenant settings](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.admin.html#sempy_labs.admin.list_tenant_settings)
+### [Show tenant settings](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.admin.html#sempy_labs.admin.list_tenant_settings)
 ```python
 from sempy_labs import admin
 
 admin.list_tenant_settings()
 ```
 
-[Show connections](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.list_connections)
+### [Show connections](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.list_connections)
 ```python
 import sempy_labs as labs
 
@@ -146,7 +146,7 @@ labs.list_connections()
 ```
 
 # Lakehouses
-[Show tables within a lakehouse](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.lakehouse.html#sempy_labs.lakehouse.get_lakehouse_tables)
+### [Show tables within a lakehouse](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.lakehouse.html#sempy_labs.lakehouse.get_lakehouse_tables)
 ```python
 import sempy_labs.lakehouse as lake
 
@@ -156,7 +156,7 @@ workspace = None # Enter the name or ID of the workspace in which the lakehouse 
 lake.get_lakehouse_tables(lakehouse=lakehouse, workspace=workspace)
 ```
 
-[Show columns within all tables within a lakehouse](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.lakehouse.html#sempy_labs.lakehouse.get_lakehouse_columns)
+### [Show columns within all tables within a lakehouse](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.lakehouse.html#sempy_labs.lakehouse.get_lakehouse_columns)
 ```python
 import sempy_labs.lakehouse as lake
 
@@ -166,7 +166,7 @@ workspace = None # Enter the name or ID of the workspace in which the lakehouse 
 lake.get_lakehouse_columns(lakehouse=lakehouse, workspace=workspace)
 ```
 
-[Show shortcuts](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.list_shortcuts)
+### [Show shortcuts](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.list_shortcuts)
 ```python
 import sempy_labs as labs
 
@@ -175,7 +175,7 @@ workspace = None # Enter the name or ID of the workspace
 labs.list_shortcuts(workspace=workspace)
 ```
 
-[Create a OneLake shortcut](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.lakehouse.html#sempy_labs.lakehouse.create_shortcut_onelake)
+### [Create a OneLake shortcut](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.lakehouse.html#sempy_labs.lakehouse.create_shortcut_onelake)
 ```python
 import sempy_labs.lakehouse as lake
 
@@ -191,7 +191,7 @@ lake.create_shortcut_onelake(table_name=table_name, source_lakehouse=source_lake
 
 
 # Reports
-[Rebind a report to a different semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.report_rebind)
+### [Rebind a report to a different semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.report_rebind)
 ```python
 import sempy_labs.report as rep
 
