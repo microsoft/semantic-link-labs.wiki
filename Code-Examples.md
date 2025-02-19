@@ -157,6 +157,7 @@ lakehouse = None # Enter the name or ID of the lakehouse
 workspace = None # Enter the name or ID of the workspace in which the lakehouse exists
 
 lake.get_lakehouse_tables(lakehouse=lakehouse, workspace=workspace)
+lake.get_lakehouse_tables(lakehouse=lakehouse, workspace=workspace, extended=True) # Setting extended=True will show additional stats about tables as well as whether they are at risk of falling back to DirectQuery if used in Direct Lake mode
 ```
 
 ### [Show columns within all tables within a lakehouse](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.lakehouse.html#sempy_labs.lakehouse.get_lakehouse_columns)
