@@ -6,7 +6,7 @@ Here are some code examples which should help you get off to a quick start using
 ```
 
 # Semantic Modeling
-### [Best Practice Analyzer](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.run_model_bpa)
+### [Model Best Practice Analyzer](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.run_model_bpa)
 ```python
 import sempy_labs as labs
 
