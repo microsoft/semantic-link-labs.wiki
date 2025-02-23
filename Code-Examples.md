@@ -207,6 +207,22 @@ dataset_workspace = None # Name or ID of the workspace in which the semantic mod
 rep.rebind_report(report=report, dataset=dataset, report_workspace=report_workspace, dataset_workspace=dataset_workspace)
 ```
 
+### [Report Best Practice Analyzer](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.run_report_bpa)
+<div class="alert alert-block alert-info">
+<b>Note!</b> This function requires the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format
+</div>
+```python
+import sempy_labs.report as rep
+
+report = '' # Name or ID of the report
+workspace = None # Name or ID of the workspace in which the report resides
+
+rep.run_report_bpa(report=report, workspace=workspace)
+rep.run_report_bpa(report=report, workspace=workspace, export=True) # Exports the results to a delta table in the lakehouse attached to the notebook
+```
+
+
+
 # Misc
 ### [Save a dataframe as a delta table](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.save_as_delta_table)
 ```python
