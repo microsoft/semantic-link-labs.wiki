@@ -78,6 +78,16 @@ labs.restore_semantic_model(
 )
 ```
 
+### [List the synonyms in the linguistic metadata](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.list_synonyms)
+```python
+import sempy_labs as labs
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+
+labs.list_synonyms(dataset=dataset, workspace=workspace)
+```
+
 ## Tabular Object Model (TOM)
 
 ### [Connecting to the Tabular Object Model (TOM)](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.connect_semantic_model)
