@@ -208,9 +208,9 @@ rep.rebind_report(report=report, dataset=dataset, report_workspace=report_worksp
 ```
 
 ### [Report Best Practice Analyzer](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.run_report_bpa)
-<div class="alert alert-block alert-info">
-<b>Note!</b> This function requires the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format
-</div>
+> [!NOTE]
+> This function requires the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format.
+
 ```python
 import sempy_labs.report as rep
 
