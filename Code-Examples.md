@@ -32,6 +32,7 @@ labs.vertipaq_analyzer(dataset=dataset, workspace=workspace, export='zip') # Set
 
 ### [Translate a semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.translate_semantic_model)
 ```python
+import sempy_labs as labs
 
 dataset = '' # Enter the name or ID of your semantic model
 workspace = None # Enter the name or ID of the workspace in which the semantic model resides
@@ -86,6 +87,21 @@ labs.restore_semantic_model(
     workspace=workspace
     force_restore=True, # If True, restores the semantic model with the existing semantic model unloaded and offline.
 )
+```
+
+### [Deploy a semantic model to a different location](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.deploy_semantic_model)
+```python
+import sempy_labs as labs
+
+source_dataset = # Enter the name of the source semantic model
+source_workspace = None # Enter the name or ID of the workspace in which the source semantic model resides
+target_dataset = # Enter the name of the target semantic model
+target_workspace = None # Enter the name or ID of the workspace in which the target semantic model will reside
+refresh_target_dataset = False # If set to True, refreshes the deployed semantic model
+overwrite = False # If set to True, overwrites the existing target semantic model if it already exists
+
+labs.deploy_semantic_model(source_dataset=source_dataset, source_workspace=source_workspace, target_dataset=target_dataset, target_workspace=target_workspace, refresh_target_dataset=refresh_target_dataset, overwrite=overwrite)
+
 ```
 
 ### [List the synonyms in the linguistic metadata](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.list_synonyms)
