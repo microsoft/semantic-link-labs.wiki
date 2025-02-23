@@ -177,7 +177,7 @@ import sempy_labs as labs
 lakehouse = None # Enter the name or ID of the lakehouse
 workspace = None # Enter the name or ID of the workspace in which the lakehouse exists
 
-labs.list_shortcuts(workspace=workspace)
+labs.list_shortcuts(lakehouse=lakehouse, workspace=workspace)
 ```
 
 ### [Create a OneLake shortcut](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.lakehouse.html#sempy_labs.lakehouse.create_shortcut_onelake)
