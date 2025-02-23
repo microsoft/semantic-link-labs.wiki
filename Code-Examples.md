@@ -30,6 +30,16 @@ labs.vertipaq_analyzer(dataset=dataset, workspace=workspace, export='table') # S
 labs.vertipaq_analyzer(dataset=dataset, workspace=workspace, export='zip') # Setting export='zip' will export the results to a .zip file in the lakehouse attached to the notebook.
 ```
 
+### [Translate a semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.translate_semantic_model)
+```python
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+languages = ['French', 'German', 'Chinese']
+
+labs.translate_semantic_model(dataset=dataset, workspace=workspace, languages=languages)
+```
+
 ### [Refresh a semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.refresh_semantic_model)
 ```python
 import sempy_labs as labs
