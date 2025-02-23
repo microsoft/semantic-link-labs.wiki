@@ -174,7 +174,8 @@ lake.get_lakehouse_columns(lakehouse=lakehouse, workspace=workspace)
 ```python
 import sempy_labs as labs
 
-workspace = None # Enter the name or ID of the workspace
+lakehouse = None # Enter the name or ID of the lakehouse
+workspace = None # Enter the name or ID of the workspace in which the lakehouse exists
 
 labs.list_shortcuts(workspace=workspace)
 ```
