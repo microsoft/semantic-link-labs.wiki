@@ -1,5 +1,5 @@
 # What are the primary features of Semantic Link + Semantic Link Labs?
-Semantic Link + Semantic Link Labs unite an unprecedented amount of capabilities for Power BI / Fabric admins & developers into a single tool. Here is a list of some of the primary features available. Much of the library focuses on semantic models and reports but there are quite a few features available for other Fabric items as well. For a more comprehensive list of scenarios, see the [Featured Scenarios](https://github.com/microsoft/semantic-link-labs#featured-scenarios).
+Semantic Link + Semantic Link Labs unite an unprecedented amount of capabilities for Power BI / Fabric admins & developers into a single tool. Furthermore, these capabilities can be harnessed in unison, providing literally endless possibilities. Here is a list of some of the primary features available. Much of the library focuses on semantic models and reports but there are quite a few features available for other Fabric items as well. For a more comprehensive list of scenarios, see the [Featured Scenarios](https://github.com/microsoft/semantic-link-labs#featured-scenarios).
 
 * Model Best Practice Analyzer
 * View, edit model metadata via the Tabular Object Model (TOM)
