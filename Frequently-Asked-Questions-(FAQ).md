@@ -19,3 +19,11 @@ Absolutely not. In fact, this library was designed to make notebooks more approa
 
 # Should I use a Python or PySpark notebook?
 Semantic Link Labs may be used in either a PySpark or Python notebook in Microsoft Fabric. Generally speaking, most functions can be executed using a Python notebook. Using a Python notebook will generally start up faster and be a better experience (and cheaper). Some functions (and using some parameters within some functions) necessitate Spark which necessitate a PySpark notebook. For example, run_model_bpa can be executed in a Python notebook. However, if you set the 'export' parameter to True, it uses Spark. Hence, in that case you need to run the function in a PySpark notebook. Work is being done to increase the percentage of functionality of Semantic Link Labs which can be run in a Python notebook (while keeping all existing functionality). As of version 0.9.3, a friendly error message will show if you attempt to use a function which requires a PySpark notebook in a Python notebook.
+
+# Does Semantic Link Labs use APIs?
+Yes. Semantic Link Labs leverages various Fabric, Power BI, Azure, and Microsoft Graph APIs.
+
+# Can Semantic Link Labs bypass the API limits?
+Although it may seem like the answer could be yes, the answer is no. However, Semantic Link Labs handles authentication, long-running operations, pagination and other intricacies within APIs that are not so fun to handle on your own. This makes these APIs much more user-friendly and accessible even to non-technical folks. 
+
+Additionally, Semantic Link Labs has functions which integrate multiple APIs within a single function to create a better user experience. For example, the [scan_workspaces](https://github.com/microsoft/semantic-link-labs/wiki/Code-Examples#scan-workspaces-using-the-scanner-api) function calls 3 separate APIs behind the scenes to get you your result in a much simpler fashion than if you coded it on your own. And, there are other functions in Semantic Link Labs which make multiple calls to get more information out of a single function call than if it were done by calling the API in a standard manner.
