@@ -170,6 +170,27 @@ directlake.update_direct_lake_model_connection(dataset=dataset, workspace=worksp
 ```
 
 # Admin
+
+### [Scan workspaces using the Scanner API](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.admin.html#sempy_labs.admin.scan_workspaces)
+```python
+from sempy_labs import admin
+
+data_source_details = False
+dataset_schema = False
+dataset_expressions = False
+lineage = False
+artifact_users = False
+
+# Example 1 (current workspace)
+admin.scan_workspaces(workspace=None, data_source_details=data_source_details, dataset_schema=dataset_schema, dataset_expressions=dataset_expressions, lineage=lineage, artifact_users=artifact_users) # Scans the current workspace
+
+# Example 2 (one specified workspace)
+admin.scan_workspaces(workspace="Workspace1", data_source_details=data_source_details, dataset_schema=dataset_schema, dataset_expressions=dataset_expressions, lineage=lineage, artifact_users=artifact_users) # Scans workspace "Workspace1"
+
+# Example 3 (list of workspaces)
+admin.scan_workspaces(workspace=["Workspace1", "Workspace2"], data_source_details=data_source_details, dataset_schema=dataset_schema, dataset_expressions=dataset_expressions, lineage=lineage, artifact_users=artifact_users) # Scans workspace "Workspace1" and "Workspace2"
+```
+
 ### [Show activity events](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.admin.html#sempy_labs.admin.list_activity_events)
 ```python
 from sempy_labs import admin
