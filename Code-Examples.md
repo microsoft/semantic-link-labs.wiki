@@ -114,6 +114,16 @@ workspace = None # Enter the name or ID of the workspace in which the semantic m
 labs.list_synonyms(dataset=dataset, workspace=workspace)
 ```
 
+### [Convert a Direct Lake model to import mode](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.migration.html#sempy_labs.migration.migrate_direct_lake_to_import)
+```python
+from sempy_labs import migration
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+
+migration.migrate_direct_lake_to_import(dataset=dataset, workspace=workspace)
+```
+
 ## Tabular Object Model (TOM)
 
 ### [Connecting to the Tabular Object Model (TOM)](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.connect_semantic_model)
