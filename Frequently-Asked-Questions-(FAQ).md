@@ -27,3 +27,7 @@ Yes. Semantic Link Labs leverages various [Microsoft Fabric](https://learn.micro
 Although it may seem like the answer could be yes, the answer is no. However, Semantic Link Labs handles authentication, long-running operations, pagination and other intricacies within APIs that are not so fun to handle on your own. This makes these APIs much more user-friendly and accessible even to non-technical folks. 
 
 Additionally, Semantic Link Labs has functions which integrate multiple APIs within a single function to create a better user experience. For example, the [scan_workspaces](https://github.com/microsoft/semantic-link-labs/wiki/Code-Examples#scan-workspaces-using-the-scanner-api) function calls 3 separate APIs behind the scenes to get you your result in a much simpler fashion than if you coded it on your own. And, there are other functions in Semantic Link Labs which make multiple calls to get more information out of a single function call than if it were done by calling the API in a standard manner.
+
+
+# Why is the [create_pqt_file](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.migration.html#sempy_labs.migration.create_pqt_file) function returning more than 1 file?
+Dataflows Gen2 has a [limit of 50 tables](https://learn.microsoft.com/power-query/power-query-online-limits). If there are more than 50 objects which use Power Query (tables or expressions), this will save multiple Power Query Template files (with each file having a max of 50).
