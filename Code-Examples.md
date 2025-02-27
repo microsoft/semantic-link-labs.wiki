@@ -147,6 +147,7 @@ from sempy_labs.tom import connect_semantic_model
 dataset = '' # Enter the name or ID of your semantic model
 workspace = None # Enter the name or ID of the workspace in which the semantic model resides
 
+# Option 1: Note that this will make XMLA Read/Write changes to the model (saving annotations)
 with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False) as tom:
     tom.set_vertipaq_annotations()
 
@@ -154,6 +155,11 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=True)
     for t in tom.model.Tables:
         print(f"{t.Name} : {tom.total_size(object=t)}") # Shows the total size (in bytes) of each table in your semantic model
 
+# Option 2: Note that this will **NOT** make XMLA Read/Write changes to the model (saving annotations)
+with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=True) as tom:
+    tom.set_vertipaq_annotations()
+    for t in tom.model.Tables:
+        print(f"{t.Name} : {tom.total_size(object=t)}") # Shows the total size (in bytes) of each table in your semantic model
 ```
 
 ## Direct Lake
