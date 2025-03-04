@@ -176,6 +176,18 @@ source_workspace = 'MyLakehouseWorkspace' # Enter the name or ID of the workspac
 directlake.update_direct_lake_model_connection(dataset=dataset, workspace=workspace, source=source, source_type=source_type, source_workspace=source_workspace)
 ```
 
+### [Update a table/partition to point to a different lakehouse table](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.directlake.html#sempy_labs.directlake.update_direct_lake_partition_entity)
+```python
+from sempy_labs import directlake
+
+dataset = '' # Enter the name or ID of your semantic model
+table_name = '' # The name of the table in the semantic model
+entity_name = '' # The name of the delta table in the lakehouse
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+
+directlake.update_direct_lake_partition_entity(dataset=dataset, table_name=table_name, entity_name=entity_name, workspace=workspace)
+```
+
 # Admin
 
 ### [Scan workspaces using the Scanner API](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.admin.html#sempy_labs.admin.scan_workspaces)
