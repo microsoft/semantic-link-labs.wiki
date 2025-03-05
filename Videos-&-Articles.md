@@ -15,8 +15,14 @@
 ## Microsoft Fabric Semantic Link Labs
 [![Microsoft Fabric Semantic Link Labs](https://img.youtube.com/vi/e2_k_8yWiHI/0.jpg)](https://www.youtube.com/watch?v=e2_k_8yWiHI)
 
-## Figuring out Fabric: Semantic Link & Semantic Link Labs
-[![Figuring out Fabric: Semantic Link & Semantic Link Labs](https://img.youtube.com/vi/KfmEQ1QaZnk/0.jpg)](https://www.youtube.com/watch?v=KfmEQ1QaZnk)
+## Explicit Measures Podcast: Semantic Link Labs & Updates
+[![Explicit Measures Podcast: Semantic Link Labs & Updates](https://img.youtube.com/vi/bOVBPAk-d24/0.jpg)](https://www.youtube.com/watch?v=bOVBPAk-d24)
+
+## Explicit Measures Podcast: Semantic Link Labs & Updates
+[![Explicit Measures Podcast: Semantic Link Labs & Updates](https://img.youtube.com/vi/KmgE5u42h1c/0.jpg)](https://www.youtube.com/watch?v=KmgE5u42h1c)
+
+## How to use Semantic Link Labs Introduction - Quick Tips
+[![How to use Semantic Link Labs Introduction - Quick Tips](https://img.youtube.com/vi/KfmEQ1QaZnk/0.jpg)](https://www.youtube.com/watch?v=KfmEQ1QaZnk)
 
 
 ## Misc
