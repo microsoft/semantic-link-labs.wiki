@@ -33,6 +33,9 @@
 * [Sync Multiple Fabric Workspaces With GitHub Using Semantic Link Lab](https://fabric.guru/sync-multiple-fabric-workspaces-with-github-using-semantic-link-labs)
 * [Migrate/Copy Semantic Model Across Workspaces Using Semantic Link Labs](https://fabric.guru/migratecopy-semantic-model-across-workspaces-using-semantic-link-labs)
 * [Getting MaxOfflineDatasetSizeGB and Other Semantic Model Properties Set At Capacity Level](https://fabric.guru/getting-maxofflinedatasetsizegb-and-other-semantic-model-properties-set-at-capacity-level)
+* [Scan Fabric Workspaces With Scanner API Using Semantic Link Labs](https://fabric.guru/scan-fabric-workspaces-with-scanner-api-using-semantic-link-labs)
+* [ICYMI: Fabric List Connections API In Now Live And Available In Semantic Link Labs](https://fabric.guru/icymi-fabric-list-connections-api-in-now-live-and-available-in-semantic-link-labs)
+* [Email Semantic Model BPA Report Using Semantic Link Labs](https://fabric.guru/email-semantic-model-bpa-report-using-semantic-link-labs)
 
 ## Data Goblins
 * [Recover reports or models that you can't download](https://data-goblins.com/power-bi/cant-download-pbix)
