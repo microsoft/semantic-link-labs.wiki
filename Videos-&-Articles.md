@@ -26,3 +26,5 @@
 [Semantic Link & Labs with Jason Romans](https://www.linkedin.com/video/live/urn:li:ugcPost:7270789234452492289)
 
 # Articles
+
+[Recover reports or models that you can't download](https://data-goblins.com/power-bi/cant-download-pbix)
