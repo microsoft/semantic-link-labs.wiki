@@ -101,7 +101,12 @@ target_workspace = None # Enter the name or ID of the workspace in which the tar
 refresh_target_dataset = False # If set to True, refreshes the deployed semantic model
 overwrite = False # If set to True, overwrites the existing target semantic model if it already exists
 
+# Example 1 (standard)
 labs.deploy_semantic_model(source_dataset=source_dataset, source_workspace=source_workspace, target_dataset=target_dataset, target_workspace=target_workspace, refresh_target_dataset=refresh_target_dataset, overwrite=overwrite)
+
+perspective = None # To deploy a 'partial' model akin to the [master model](https://www.elegantbi.com/post/mastermodel) technique, enter the name of a perspective in your model. Only the objects within the perspective will be deployed to the target destination (including object dependencies).
+# Example 2 (advanced)
+labs.deploy_semantic_model(source_dataset=source_dataset, source_workspace=source_workspace, target_dataset=target_dataset, target_workspace=target_workspace, refresh_target_dataset=refresh_target_dataset, overwrite=overwrite, perspective=perspective)
 
 ```
 
