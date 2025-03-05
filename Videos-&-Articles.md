@@ -29,4 +29,7 @@
 
 # Articles
 
+## Data Goblins
 [Recover reports or models that you can't download](https://data-goblins.com/power-bi/cant-download-pbix)
+[Fix visuals, replace fields, and mass-format reports in Power BI](https://data-goblins.com/power-bi/programmatically-modify-reports)
+[Managing Power BI reports or models using semantic-link-labs](https://data-goblins.com/power-bi/semantic-link-labs)
