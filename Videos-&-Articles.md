@@ -50,8 +50,8 @@
 * [What is a Power Query Template and why it’s a big deal in the era of Fabric?](https://data-mozart.com/what-is-a-power-query-template-and-why-its-a-big-deal-in-the-era-of-fabric/)
 * [Migrate Existing Power BI Semantic Models to Direct Lake – A Step-by-step Guide!](https://data-mozart.com/migrate-existing-power-bi-semantic-models-to-direct-lake-a-step-by-step-guide/)
 
-## Nick Hurt
-* [https://medium.com/@Nicholas_Hurt/planning-your-bcdr-strategy-for-microsoft-fabric-b85b31566f47](https://medium.com/@Nicholas_Hurt/planning-your-bcdr-strategy-for-microsoft-fabric-b85b31566f47)
+## SQLBI
+* [Re-using visual formatting in and across Power BI reports](https://www.sqlbi.com/articles/re-using-visual-formatting-in-and-across-power-bi-reports/)
 
 ## BI Diaries
 * [Showcasing Microsoft Fabric Ecosystem: Exploring Semantic Link and Data Analysis Capabilities](https://bidiaries.com/showcasing-microsoft-fabric-ecosystem-exploring-semantic-link-and-data-analysis-capabilities)
@@ -59,3 +59,16 @@
 
 ## tacky tech
 * [How to reframe your direct lake semantic model and restore in-memory columns with fabric data pipelines](https://www.tackytech.blog/how-to-reframe-your-direct-lake-semantic-model-and-restore-in-memory-columns-with-fabric-data-pipelines/)
+
+## Side Quests
+* [Using semantic link (Labs) for repairing broken Power BI reports](https://sidequests.blog/2025/03/05/using-semantic-link-labs-for-repairing-broken-power-bi-reports/)
+
+
+## Misc
+* [Moving Semantic Model and reports connected to a lakehouse](https://www.linkedin.com/pulse/moving-semantic-model-reports-connected-lakehouse-raju-kumar-17gvc/?trackingId=C9v3hQu9RpmaabqZrB9m6g%3D%3D)
+* [https://medium.com/@Nicholas_Hurt/planning-your-bcdr-strategy-for-microsoft-fabric-b85b31566f47](https://medium.com/@Nicholas_Hurt/planning-your-bcdr-strategy-for-microsoft-fabric-b85b31566f47)
+* [Monitoring All Artifact Runs in Microsoft Fabric](https://www.linkedin.com/pulse/monitoring-all-artifact-runs-microsoft-fabric-jesus-lopez-martin-g8yaf/?trackingId=UJ%2FB3JcHTgu7KEoCdjJE4g%3D%3D)
+* [Automating Table Shortcuts in Microsoft Fabric for Unified Data Strategy in OneLake](https://www.linkedin.com/pulse/automating-table-shortcuts-microsoft-fabric-unified-lopez-martin-pz5rf/?trackingId=KWwVB47rSf6mr9Z68irdbA%3D%3D)
+* [Using Fabric Notebook to Identify Report Users](https://www.linkedin.com/pulse/using-fabric-notebook-identify-report-users-edward-charles-wgucc/?trackingId=tyGPEEqXSXaeF09xxhMb9g%3D%3D)
+* [Migrate Report-level Measures back to the Semantic Model](https://www.linkedin.com/pulse/migrate-report-level-measures-back-semantic-model-david-kofod-hanna-17saf/?trackingId=cO8D9QtHQgyxYiWYsySI8g%3D%3D)
+* [How can Semantic Link in combination with .PBIR urge me to learn how to utilize Notebooks as an experienced Power BI Developer?](https://www.linkedin.com/pulse/how-can-semantic-link-combination-pbir-urge-me-learn-utilize-hanna-izjkc/?trackingId=SW%2BFLSnTR9Gucbqq%2BNt1yw%3D%3D)
