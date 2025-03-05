@@ -19,7 +19,10 @@
 [![Explicit Measures Podcast: Semantic Link Labs & Updates](https://img.youtube.com/vi/bOVBPAk-d24/0.jpg)](https://www.youtube.com/watch?v=bOVBPAk-d24)
 
 ## How to use Semantic Link Labs Introduction - Quick Tips
-[![How to use Semantic Link Labs Introduction - Quick Tips](https://img.youtube.com/vi/KfmEQ1QaZnk/0.jpg)](https://www.youtube.com/watch?v=KfmEQ1QaZnk)
+[![How to use Semantic Link Labs Introduction - Quick Tips](https://img.youtube.com/vi/KmgE5u42h1c/0.jpg)](https://www.youtube.com/watch?v=KmgE5u42h1c)
+
+## Figuring out Fabric: Semantic Link and Semantic Link Labs
+[![Figuring out Fabric: Semantic Link and Semantic Link Labs](https://img.youtube.com/vi/KfmEQ1QaZnk/0.jpg)](https://www.youtube.com/watch?v=KfmEQ1QaZnk)
 
 ## Semantic Link/Labs Overview (in Portuguese)
 [![Semantic Link/Labs Overview (in Portuguese)](https://img.youtube.com/vi/laLB-j8yf2w/0.jpg)](https://www.youtube.com/watch?v=laLB-j8yf2w)
