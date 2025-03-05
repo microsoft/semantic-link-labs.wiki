@@ -12,7 +12,7 @@
 ## Navigating Semantic Link: Empowering Power BI Administrators
 [![Navigating Semantic Link: Empowering Power BI Administrators](https://img.youtube.com/vi/Bk_keeI9Gvw/0.jpg)](https://www.youtube.com/watch?v=Bk_keeI9Gvw)
 
-## Microsoft Fabric Semantic Link Labs
+## Microsoft Fabric Semantic Link Labs (in French)
 [![Microsoft Fabric Semantic Link Labs](https://img.youtube.com/vi/e2_k_8yWiHI/0.jpg)](https://www.youtube.com/watch?v=e2_k_8yWiHI)
 
 ## Explicit Measures Podcast: Semantic Link Labs & Updates
