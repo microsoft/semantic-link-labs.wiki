@@ -29,6 +29,9 @@
 
 # Articles
 
+## Microsoft
+* [Automate your migration to Microsoft Fabric capacities](https://www.microsoft.com/microsoft-fabric/blog/2024/12/02/automate-your-migration-to-microsoft-fabric-capacities/)
+
 ## fabric.guru
 * [Sync Multiple Fabric Workspaces With GitHub Using Semantic Link Lab](https://fabric.guru/sync-multiple-fabric-workspaces-with-github-using-semantic-link-labs)
 * [Migrate/Copy Semantic Model Across Workspaces Using Semantic Link Labs](https://fabric.guru/migratecopy-semantic-model-across-workspaces-using-semantic-link-labs)
@@ -46,3 +49,13 @@
 * [THE Strongest Link! 5 Reasons why Semantic Link IS the Fabric big deal](https://data-mozart.com/the-strongest-link-5-reasons-why-semantic-link-is-the-fabric-big-deal/)
 * [What is a Power Query Template and why it’s a big deal in the era of Fabric?](https://data-mozart.com/what-is-a-power-query-template-and-why-its-a-big-deal-in-the-era-of-fabric/)
 * [Migrate Existing Power BI Semantic Models to Direct Lake – A Step-by-step Guide!](https://data-mozart.com/migrate-existing-power-bi-semantic-models-to-direct-lake-a-step-by-step-guide/)
+
+## Nick Hurt
+* [https://medium.com/@Nicholas_Hurt/planning-your-bcdr-strategy-for-microsoft-fabric-b85b31566f47](https://medium.com/@Nicholas_Hurt/planning-your-bcdr-strategy-for-microsoft-fabric-b85b31566f47)
+
+## BI Diaries
+* [Showcasing Microsoft Fabric Ecosystem: Exploring Semantic Link and Data Analysis Capabilities](https://bidiaries.com/showcasing-microsoft-fabric-ecosystem-exploring-semantic-link-and-data-analysis-capabilities)
+* [Simplify Shortcuts Bulk Creation with PySpark + Semantic Link Labs in Microsoft Fabric](https://bidiaries.com/simplify-shortcuts-bulk-creation-with-pyspark-semantic-link-labs-in-microsoft-fabric)
+
+## tacky tech
+* [How to reframe your direct lake semantic model and restore in-memory columns with fabric data pipelines](https://www.tackytech.blog/how-to-reframe-your-direct-lake-semantic-model-and-restore-in-memory-columns-with-fabric-data-pipelines/)
