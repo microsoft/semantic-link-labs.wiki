@@ -24,7 +24,7 @@
 ## Semantic Link/Labs Overview (in Portuguese)
 [![Semantic Link/Labs Overview (in Portuguese)](https://img.youtube.com/vi/laLB-j8yf2w/0.jpg)](https://www.youtube.com/watch?v=laLB-j8yf2w)
 
-## Misc
+## Misc Videos (not on YouTube)
 * [Semantic Link & Labs with Jason Romans](https://www.linkedin.com/video/live/urn:li:ugcPost:7270789234452492289)
 
 # Articles
