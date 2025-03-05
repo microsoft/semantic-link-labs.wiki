@@ -25,11 +25,21 @@
 [![Semantic Link/Labs Overview (in Portuguese)](https://img.youtube.com/vi/laLB-j8yf2w/0.jpg)](https://www.youtube.com/watch?v=laLB-j8yf2w)
 
 ## Misc
-[Semantic Link & Labs with Jason Romans](https://www.linkedin.com/video/live/urn:li:ugcPost:7270789234452492289)
+* [Semantic Link & Labs with Jason Romans](https://www.linkedin.com/video/live/urn:li:ugcPost:7270789234452492289)
 
 # Articles
 
+## fabric.guru
+* [Sync Multiple Fabric Workspaces With GitHub Using Semantic Link Lab](https://fabric.guru/sync-multiple-fabric-workspaces-with-github-using-semantic-link-labs)
+* [Migrate/Copy Semantic Model Across Workspaces Using Semantic Link Labs](https://fabric.guru/migratecopy-semantic-model-across-workspaces-using-semantic-link-labs)
+* [Getting MaxOfflineDatasetSizeGB and Other Semantic Model Properties Set At Capacity Level](https://fabric.guru/getting-maxofflinedatasetsizegb-and-other-semantic-model-properties-set-at-capacity-level)
+
 ## Data Goblins
-[Recover reports or models that you can't download](https://data-goblins.com/power-bi/cant-download-pbix)
-[Fix visuals, replace fields, and mass-format reports in Power BI](https://data-goblins.com/power-bi/programmatically-modify-reports)
-[Managing Power BI reports or models using semantic-link-labs](https://data-goblins.com/power-bi/semantic-link-labs)
+* [Recover reports or models that you can't download](https://data-goblins.com/power-bi/cant-download-pbix)
+* [Fix visuals, replace fields, and mass-format reports in Power BI](https://data-goblins.com/power-bi/programmatically-modify-reports)
+* [Managing Power BI reports or models using semantic-link-labs](https://data-goblins.com/power-bi/semantic-link-labs)
+
+## Data Mozart
+* [THE Strongest Link! 5 Reasons why Semantic Link IS the Fabric big deal](https://data-mozart.com/the-strongest-link-5-reasons-why-semantic-link-is-the-fabric-big-deal/)
+* [What is a Power Query Template and why it’s a big deal in the era of Fabric?](https://data-mozart.com/what-is-a-power-query-template-and-why-its-a-big-deal-in-the-era-of-fabric/)
+* [Migrate Existing Power BI Semantic Models to Direct Lake – A Step-by-step Guide!](https://data-mozart.com/migrate-existing-power-bi-semantic-models-to-direct-lake-a-step-by-step-guide/)
