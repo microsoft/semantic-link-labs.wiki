@@ -62,6 +62,9 @@
 ## tacky tech
 * [How to reframe your direct lake semantic model and restore in-memory columns with fabric data pipelines](https://www.tackytech.blog/how-to-reframe-your-direct-lake-semantic-model-and-restore-in-memory-columns-with-fabric-data-pipelines/)
 
+## Evaluation Context
+* [Vertipaq Analyzer, Deep Dive](https://evaluationcontext.github.io/posts/vertipaq-analyzer/)
+
 ## Side Quests
 * [Using semantic link (Labs) for repairing broken Power BI reports](https://sidequests.blog/2025/03/05/using-semantic-link-labs-for-repairing-broken-power-bi-reports/)
 
