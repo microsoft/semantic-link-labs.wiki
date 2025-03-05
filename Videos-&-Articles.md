@@ -29,9 +29,6 @@
 
 # Articles
 
-## Microsoft
-* [Automate your migration to Microsoft Fabric capacities](https://www.microsoft.com/microsoft-fabric/blog/2024/12/02/automate-your-migration-to-microsoft-fabric-capacities/)
-
 ## fabric.guru
 * [Sync Multiple Fabric Workspaces With GitHub Using Semantic Link Lab](https://fabric.guru/sync-multiple-fabric-workspaces-with-github-using-semantic-link-labs)
 * [Migrate/Copy Semantic Model Across Workspaces Using Semantic Link Labs](https://fabric.guru/migratecopy-semantic-model-across-workspaces-using-semantic-link-labs)
@@ -63,6 +60,8 @@
 ## Side Quests
 * [Using semantic link (Labs) for repairing broken Power BI reports](https://sidequests.blog/2025/03/05/using-semantic-link-labs-for-repairing-broken-power-bi-reports/)
 
+## Microsoft
+* [Automate your migration to Microsoft Fabric capacities](https://www.microsoft.com/microsoft-fabric/blog/2024/12/02/automate-your-migration-to-microsoft-fabric-capacities/)
 
 ## Misc
 * [Moving Semantic Model and reports connected to a lakehouse](https://www.linkedin.com/pulse/moving-semantic-model-reports-connected-lakehouse-raju-kumar-17gvc/?trackingId=C9v3hQu9RpmaabqZrB9m6g%3D%3D)
