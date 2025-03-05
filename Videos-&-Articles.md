@@ -64,8 +64,9 @@
 * [Automate your migration to Microsoft Fabric capacities](https://www.microsoft.com/microsoft-fabric/blog/2024/12/02/automate-your-migration-to-microsoft-fabric-capacities/)
 
 ## Misc
-* [Moving Semantic Model and reports connected to a lakehouse](https://www.linkedin.com/pulse/moving-semantic-model-reports-connected-lakehouse-raju-kumar-17gvc/?trackingId=C9v3hQu9RpmaabqZrB9m6g%3D%3D)
+* [Transitioning from Power BI Premium to Fabric Capacities ](https://davidmitchell.dev/transitioning-from-power-bi-premium-to-fabric-capacities/)
 * [Planning your BCDR strategy for Microsoft Fabric](https://medium.com/@Nicholas_Hurt/planning-your-bcdr-strategy-for-microsoft-fabric-b85b31566f47)
+* [Moving Semantic Model and reports connected to a lakehouse](https://www.linkedin.com/pulse/moving-semantic-model-reports-connected-lakehouse-raju-kumar-17gvc/?trackingId=C9v3hQu9RpmaabqZrB9m6g%3D%3D)
 * [Monitoring All Artifact Runs in Microsoft Fabric](https://www.linkedin.com/pulse/monitoring-all-artifact-runs-microsoft-fabric-jesus-lopez-martin-g8yaf/?trackingId=UJ%2FB3JcHTgu7KEoCdjJE4g%3D%3D)
 * [Automating Table Shortcuts in Microsoft Fabric for Unified Data Strategy in OneLake](https://www.linkedin.com/pulse/automating-table-shortcuts-microsoft-fabric-unified-lopez-martin-pz5rf/?trackingId=KWwVB47rSf6mr9Z68irdbA%3D%3D)
 * [Using Fabric Notebook to Identify Report Users](https://www.linkedin.com/pulse/using-fabric-notebook-identify-report-users-edward-charles-wgucc/?trackingId=tyGPEEqXSXaeF09xxhMb9g%3D%3D)
