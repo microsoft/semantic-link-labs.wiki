@@ -47,6 +47,11 @@
 * [What is a Power Query Template and why it’s a big deal in the era of Fabric?](https://data-mozart.com/what-is-a-power-query-template-and-why-its-a-big-deal-in-the-era-of-fabric/)
 * [Migrate Existing Power BI Semantic Models to Direct Lake – A Step-by-step Guide!](https://data-mozart.com/migrate-existing-power-bi-semantic-models-to-direct-lake-a-step-by-step-guide/)
 
+## Crossjoin
+* [Another Way To Visualise Import Mode Semantic Model Partition Refresh Parallelism](https://blog.crossjoin.co.uk/2025/03/02/another-way-to-visualise-import-mode-semantic-model-partition-refresh-parallelism/)
+* [Finding The Size Of All Of The Columns Touched By A DAX Query](https://blog.crossjoin.co.uk/2024/11/17/finding-the-size-of-all-of-the-columns-touched-by-a-dax-query/)
+* [Power BI Refresh, Memory Usage And Semantic Model Scale Out](https://blog.crossjoin.co.uk/2024/07/28/power-bi-refresh-memory-usage-and-semantic-model-scale-out/)
+
 ## SQLBI
 * [Re-using visual formatting in and across Power BI reports](https://www.sqlbi.com/articles/re-using-visual-formatting-in-and-across-power-bi-reports/)
 
