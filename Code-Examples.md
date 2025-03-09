@@ -188,10 +188,11 @@ from sempy_labs import directlake
 
 dataset = '' # Enter the name or ID of your semantic model
 table_name = '' # The name of the table in the semantic model
+schema = None # The schema of the table in the semantic model (optional)
 entity_name = '' # The name of the delta table in the lakehouse
 workspace = None # Enter the name or ID of the workspace in which the semantic model resides
 
-directlake.update_direct_lake_partition_entity(dataset=dataset, table_name=table_name, entity_name=entity_name, workspace=workspace)
+directlake.update_direct_lake_partition_entity(dataset=dataset, table_name=table_name, entity_name=entity_name, schema=schema, workspace=workspace)
 ```
 
 # Admin
