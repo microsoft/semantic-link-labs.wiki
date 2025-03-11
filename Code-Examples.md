@@ -49,6 +49,7 @@ labs.translate_semantic_model(dataset=dataset, workspace=workspace, languages=la
 
 ### [Refresh a semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.refresh_semantic_model)
 ```python
+# Note that this function defaults to a refresh type of 'full'. You can change this using the 'refresh_type' parameter.
 import sempy_labs as labs
 
 dataset = '' # Enter the name or ID of your semantic model
