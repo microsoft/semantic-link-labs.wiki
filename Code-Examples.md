@@ -333,6 +333,33 @@ theme = rpt.get_theme(theme_type=theme_type)
 theme
 ```
 
+### [Move report to a different location](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html)
+```python
+import sempy_labs.report as rep
+import sempy.fabric as fabric
+
+source_report = '' # Name of the source report
+target_report = '' # Name of the target report
+source_workspace = None # Name of the workspace in which the source report resides 
+target_workspace = None # Name of the workspace in which the target report will reside
+dataset = # Name of the semantic model the target report will use
+dataset_workspace = None # Name of the workspace in which the semantic model resides
+
+report_json = rep.get_report_json(report=source_report, workspace=source_workspace)
+
+dfR = fabric.list_reports(workspace=target_workspace)
+dfR_filt = dfR[dfR['Name'] == target_report]
+
+if dfR_filt.empty:
+    # Create the report if it doesn't exist
+    rep.create_report_from_reportjson(report=target_report, dataset=dataset, report_json=report_json, workspace=target_workspace)    
+    rep.report_rebind(report=target_report, dataset=dataset, report_workspace=target_workspace, dataset_workspace=dataset_workspace)
+else:
+    # Update the report definition if the report already exists
+    rep.update_report_from_reportjson(report=target_report, report_json=report_json, workspace=target_workspace)
+```
+
+
 ### [Set the theme of a report](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.ReportWrapper.set_theme)
 > [!NOTE]
 > This function requires the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format.
