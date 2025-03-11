@@ -26,9 +26,9 @@ import sempy_labs as labs
 dataset = '' # Enter the name or ID of your semantic model
 workspace = None # Enter the name or ID of the workspace in which the semantic model resides
 
-labs.vertipaq_analyzer(dataset=dataset, workspace=workspace)
-labs.vertipaq_analyzer(dataset=dataset, workspace=workspace, export='table') # Setting export='table' will export the results to delta tables in the lakehouse attached to the notebook
-labs.vertipaq_analyzer(dataset=dataset, workspace=workspace, export='zip') # Setting export='zip' will export the results to a .zip file in the lakehouse attached to the notebook.
+x = labs.vertipaq_analyzer(dataset=dataset, workspace=workspace)
+x = labs.vertipaq_analyzer(dataset=dataset, workspace=workspace, export='table') # Setting export='table' will export the results to delta tables in the lakehouse attached to the notebook
+x = labs.vertipaq_analyzer(dataset=dataset, workspace=workspace, export='zip') # Setting export='zip' will export the results to a .zip file in the lakehouse attached to the notebook.
 ```
 
 ### [Translate a semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.translate_semantic_model)
