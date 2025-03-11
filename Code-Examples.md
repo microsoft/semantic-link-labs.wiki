@@ -29,6 +29,11 @@ workspace = None # Enter the name or ID of the workspace in which the semantic m
 x = labs.vertipaq_analyzer(dataset=dataset, workspace=workspace)
 x = labs.vertipaq_analyzer(dataset=dataset, workspace=workspace, export='table') # Setting export='table' will export the results to delta tables in the lakehouse attached to the notebook
 x = labs.vertipaq_analyzer(dataset=dataset, workspace=workspace, export='zip') # Setting export='zip' will export the results to a .zip file in the lakehouse attached to the notebook.
+
+# Note that this function returns a dictionary of dataframes which is captured above as the parameter 'x'. You can view this as such:
+for name, df in x.items():
+    print(name)
+    display(df)
 ```
 
 ### [Translate a semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.translate_semantic_model)
