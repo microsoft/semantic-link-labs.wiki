@@ -127,6 +127,18 @@ workspace = None # Enter the name or ID of the workspace in which the semantic m
 labs.list_synonyms(dataset=dataset, workspace=workspace)
 ```
 
+### [Generate a URL for DAX query view](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.generate_dax_query_view_url)
+This function prints out a URL which navigates to [DAX query view](https://learn.microsoft.com/power-bi/transform-model/dax-query-view) connected to the specified model with the specified query.
+```python
+import sempy_labs as labs
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+dax_string = """EVALUATE SUMMARIZECOLUMNS('Product'[Color], "Sales", [Sales Amount])"""
+
+labs.generate_dax_query_view_url(dataset=dataset, workspace=workspace, dax_string=dax_string)
+```
+
 ### [Convert a Direct Lake model to import mode](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.migration.html#sempy_labs.migration.migrate_direct_lake_to_import)
 ```python
 from sempy_labs import migration
