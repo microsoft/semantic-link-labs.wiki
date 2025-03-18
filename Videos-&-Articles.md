@@ -67,6 +67,7 @@
 ## BI Diaries
 * [Showcasing Microsoft Fabric Ecosystem: Exploring Semantic Link and Data Analysis Capabilities](https://bidiaries.com/showcasing-microsoft-fabric-ecosystem-exploring-semantic-link-and-data-analysis-capabilities)
 * [Simplify Shortcuts Bulk Creation with PySpark + Semantic Link Labs in Microsoft Fabric](https://bidiaries.com/simplify-shortcuts-bulk-creation-with-pyspark-semantic-link-labs-in-microsoft-fabric)
+* [Syncing Existing GitHub Repositories to Fabric with Semantic Link Labs / Sempy](https://bidiaries.com/syncing-existing-github-repositories-to-fabric-with-semantic-link-labs)
 
 ## tacky tech
 * [How to reframe your direct lake semantic model and restore in-memory columns with fabric data pipelines](https://www.tackytech.blog/how-to-reframe-your-direct-lake-semantic-model-and-restore-in-memory-columns-with-fabric-data-pipelines/)
