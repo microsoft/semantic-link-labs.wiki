@@ -31,3 +31,6 @@ Additionally, Semantic Link Labs has functions which integrate multiple APIs wit
 
 # Why is the [create_pqt_file](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.migration.html#sempy_labs.migration.create_pqt_file) function returning more than 1 file?
 Dataflows Gen2 has a [limit of 50 tables](https://learn.microsoft.com/power-query/power-query-online-limits). If there are more than 50 objects which use Power Query (tables or expressions), this will save multiple Power Query Template files (with each file having a max of 50).
+
+# Which functions support Service Principal authentication?
+This is contained within each function's documentation. See [here](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.admin.html#sempy_labs.admin.list_workspaces) for an example. Note that some functions support Service Principals, others require it, and others do not support it.
