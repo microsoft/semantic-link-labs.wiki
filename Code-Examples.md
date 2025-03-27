@@ -231,9 +231,21 @@ from sempy_labs import directlake
 
 dataset = '' # Enter the name or ID of your semantic model
 table_name = '' # The name of the table in the semantic model
-schema = None # The schema of the table in the semantic model (optional)
 entity_name = '' # The name of the delta table in the lakehouse
 workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+schema = None # The schema of the table in the semantic model (optional)
+
+directlake.update_direct_lake_partition_entity(dataset=dataset, table_name=table_name, entity_name=entity_name, schema=schema, workspace=workspace)
+```
+
+```python
+from sempy_labs import directlake
+
+dataset = '' # Enter the name or ID of your semantic model
+table_name = ['Sales', 'Geography'] # A list of table names in the semantic model
+entity_name = ['Fact_Sales', 'Dim_Geography'] # A list of delta table names the source (i.e lakehouse/warehouse)
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+schema = None # The schema of the table in the semantic model (optional)
 
 directlake.update_direct_lake_partition_entity(dataset=dataset, table_name=table_name, entity_name=entity_name, schema=schema, workspace=workspace)
 ```
