@@ -114,7 +114,20 @@ labs.deploy_semantic_model(source_dataset=source_dataset, source_workspace=sourc
 perspective = None # To deploy a 'partial' model akin to the [master model](https://www.elegantbi.com/post/mastermodel) technique, enter the name of a perspective in your model. Only the objects within the perspective will be deployed to the target destination (including object dependencies).
 
 labs.deploy_semantic_model(source_dataset=source_dataset, source_workspace=source_workspace, target_dataset=target_dataset, target_workspace=target_workspace, refresh_target_dataset=refresh_target_dataset, overwrite=overwrite, perspective=perspective)
+```
 
+### [Auto-generate measure descriptions](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.TOMWrapper.generate_measure_descriptions)
+```python
+from sempy_labs.tom import connect_semantic_model
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+readonly = True # Set this to False to overwrite existing descriptions
+
+with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=readonly) as tom:
+    x = tom.generate_measure_descriptions()
+
+x
 ```
 
 ### [List the synonyms in the linguistic metadata](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.list_synonyms)
