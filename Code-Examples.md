@@ -199,6 +199,18 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=True)
         print(f"{t.Name} : {tom.total_size(object=t)}") # Shows the total size (in bytes) of each table in your semantic model
 ```
 
+[Show incremental refresh policy](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.TOMWrapper.show_incremental_refresh_policy)
+```python
+from sempy_labs.tom import connect_semantic_model
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+table_name = '' # Enter the name of the table with an incremental refresh policy
+
+with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=True) as tom:
+    tom.show_incremental_refresh_policy(table_name=table_name)
+```
+
 ## Direct Lake
 ### [Update the connection of a Direct Lake semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.directlake.html#sempy_labs.directlake.update_direct_lake_model_connection)
 ```python
