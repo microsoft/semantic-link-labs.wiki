@@ -80,6 +80,7 @@
 
 ## Microsoft
 * [Automate your migration to Microsoft Fabric capacities](https://www.microsoft.com/microsoft-fabric/blog/2024/12/02/automate-your-migration-to-microsoft-fabric-capacities/)
+* [Programmatically deploy Semantic Models and Reports via Semantic Link Labs](https://community.fabric.microsoft.com/t5/Power-BI-Community-Blog/Programmatically-deploy-Semantic-Models-and-Reports-via-Semantic/ba-p/4624464)
 
 ## Misc
 * [Transitioning from Power BI Premium to Fabric Capacities ](https://davidmitchell.dev/transitioning-from-power-bi-premium-to-fabric-capacities/)
@@ -90,3 +91,5 @@
 * [Using Fabric Notebook to Identify Report Users](https://www.linkedin.com/pulse/using-fabric-notebook-identify-report-users-edward-charles-wgucc/?trackingId=tyGPEEqXSXaeF09xxhMb9g%3D%3D)
 * [Migrate Report-level Measures back to the Semantic Model](https://www.linkedin.com/pulse/migrate-report-level-measures-back-semantic-model-david-kofod-hanna-17saf/?trackingId=cO8D9QtHQgyxYiWYsySI8g%3D%3D)
 * [How can Semantic Link in combination with .PBIR urge me to learn how to utilize Notebooks as an experienced Power BI Developer?](https://www.linkedin.com/pulse/how-can-semantic-link-combination-pbir-urge-me-learn-utilize-hanna-izjkc/?trackingId=SW%2BFLSnTR9Gucbqq%2BNt1yw%3D%3D)
+* [🚀 Automating Power BI Semantic Model Backups: A Real-World Journey](https://www.linkedin.com/pulse/automating-power-bi-semantic-model-backups-real-world-carlos-cantu-mckdc/?trackingId=YtAIA8bfSEava9b5JlQqNg%3D%3D)
+
