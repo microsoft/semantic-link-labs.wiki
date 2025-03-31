@@ -250,6 +250,22 @@ schema = None # The schema of the table in the semantic model (optional)
 directlake.update_direct_lake_partition_entity(dataset=dataset, table_name=table_name, entity_name=entity_name, schema=schema, workspace=workspace)
 ```
 
+### [Warm cache the cache of a Direct Lake semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.directlake.html#sempy_labs.directlake.warm_direct_lake_cache_isresident)
+```python
+from sempy_labs import directlake
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+
+# Method 1: Reframes the semantic model and puts the same columns back into memory which resided in memory before the reframe
+directlake.warm_direct_lake_cache_isresident(dataset=dataset, workspace=workspace)
+
+# Method 2: Puts the columns listed in the perspective into memory in the semantic model
+perspective = '' # Enter the name of the perspective in the semantic model which contains the columns you would like to add into memory
+add_dependencies = True
+directlake.warm_direct_lake_cache_perspective(dataset=dataset, workspace=workspace, perspective=perspective, add_dependencies=add_dependencies)
+```
+
 # Admin
 
 ### [Scan workspaces using the Scanner API](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.admin.html#sempy_labs.admin.scan_workspaces)
