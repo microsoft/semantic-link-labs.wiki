@@ -211,6 +211,33 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=True)
     tom.show_incremental_refresh_policy(table_name=table_name)
 ```
 
+### [Set translations]()
+```python
+from sempy_labs.tom import connect_semantic_model
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+
+with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False) as tom:
+
+    # Example 1: For a table
+    t = tom.model.Tables['Sales']
+    tom.set_translation(object=t, language='fr-FR', property="Name", value='Ventes')
+    #tom.set_translation(object=t, language='fr-FR', property="Description", value='C'est le tableau des ventes')
+   
+    # Example 2: For a measure
+    m = tom.model.Tables['Sales'].Measures['Sales Amount']
+    tom.set_translation(object=m, language='fr-FR', property="Name", value='Montant des ventes')
+    #tom.set_translation(object=m, language='fr-FR', property="Description", value='La somme des ventes')
+    #tom.set_translation(object=m, language='fr-FR', property="Display Folder", value='...')
+
+    # Example 3: For a column
+    c = tom.model.Tables['Sales'].Columns['SalesAmount']
+    tom.set_translation(object=c, language='fr-FR', property="Name", value='Montant des ventes')
+    #tom.set_translation(object=c, language='fr-FR', property="Description", value='...')
+    #tom.set_translation(object=c, language='fr-FR', property="Display Folder", value='...')
+```
+
 ## Direct Lake
 ### [Update the connection of a Direct Lake semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.directlake.html#sempy_labs.directlake.update_direct_lake_model_connection)
 ```python
