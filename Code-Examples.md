@@ -211,7 +211,7 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=True)
     tom.show_incremental_refresh_policy(table_name=table_name)
 ```
 
-### [Set translations]()
+### [Set translations](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.TOMWrapper.set_translation)
 ```python
 from sempy_labs.tom import connect_semantic_model
 
