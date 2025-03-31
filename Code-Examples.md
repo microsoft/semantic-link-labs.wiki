@@ -263,6 +263,7 @@ directlake.warm_direct_lake_cache_isresident(dataset=dataset, workspace=workspac
 # Method 2: Puts the columns listed in the perspective into memory in the semantic model
 perspective = '' # Enter the name of the perspective in the semantic model which contains the columns you would like to add into memory
 add_dependencies = True
+
 directlake.warm_direct_lake_cache_perspective(dataset=dataset, workspace=workspace, perspective=perspective, add_dependencies=add_dependencies)
 ```
 
