@@ -428,6 +428,29 @@ else:
     rep.update_report_from_reportjson(report=target_report, report_json=report_json, workspace=target_workspace)
 ```
 
+### [Find broken visuals in a Power BI report](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.ReportWrapper.list_semantic_model_objects)
+> [!NOTE]
+> This function requires the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format.
+```python
+import sempy_labs as labs
+from sempy_labs.report import ReportWrapper
+
+# Example 1: Show for a single report
+report = '' # The name or ID of the report
+workspace = None # The name or ID of the workspace in which the report exists
+
+rpt = ReportWrapper(report=report, workspace=workspace)
+df = rpt.list_semantic_model_objects(extended=True)
+df[df['Valid Semantic Model Object'] == False]
+
+# Example 2: Show for all downstream reports of a given semantic model (within the same workspace as the semantic model)
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+
+df = labs.list_report_semantic_model_objects(dataset=dataset, workspace=workspace, extended=True)
+df[df['Valid Semantic Model Object'] == False]
+```
+
 # Misc
 ### [Save a dataframe as a delta table](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.save_as_delta_table)
 ```python
