@@ -270,7 +270,7 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False
     # Example 1: For a specific column
     tom.model.Tables['TableName'].Columns['ColumnName'].IsAvailableInMDX = False
 
-    # Example 2: For all relevant columns
+    # Example 2: For all relevant columns (according to the [Model BPA rule](https://github.com/microsoft/semantic-link-labs/blob/b1626d1dc0d041f3b19d1a1c9b38c0039f718382/src/sempy_labs/_model_bpa_rules.py#L110))
     if not tom.is_direct_lake():
         for c in tom.all_columns():
             if c.IsAvailableInMDX and (c.IsHidden or c.Parent.IsHidden) and c.SortByColumn is None and not any(tom.used_in_sort_by(column=c)) and not any(tom.used_in_hierarchies(column=c)):
