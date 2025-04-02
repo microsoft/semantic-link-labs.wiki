@@ -535,6 +535,20 @@ df = labs.list_report_semantic_model_objects(dataset=dataset, workspace=workspac
 df[df['Valid Semantic Model Object'] == False]
 ```
 
+### [Save a report as a .pbip file](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.save_report_as_pbip)
+```python
+import sempy_labs.report as rep
+
+report = '' # Name or ID of the report
+workspace = None # Name or ID of the workspace in which the report resides
+thick_report = True # If set to True, saves the report and underlying semantic model. If set to False, saves just the report.
+live_connect = True # If set to True, saves a .pbip live-connected to the workspace in the Power BI / Fabric service. If set to False, saves a .pbip with a local model, independent from the Power BI / Fabric service.
+lakehouse = None # Enter the name or ID of the lakehouse where you want to save the .pbip file
+workspace = None # Enter the name or ID of the workspace in which the lakehouse exists
+
+rep.save_report_as_pbip(report=report, workspace=workspace, thick_report=thick_report, live_connect=live_connect, lakehouse=lakehouse, workspace=workspace)
+```
+
 # Misc
 ### [Save a dataframe as a delta table](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.save_as_delta_table)
 ```python
