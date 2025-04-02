@@ -130,6 +130,26 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=reado
 x
 ```
 
+### [Show the columns used by a DAX query (or queries)](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.get_dax_query_dependencies)
+```python
+import sempy_labs as labs
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+dax_string = """ EVALUATE SUMMARIZECOLUMNS('Product'[Color], "Sales", [Sales Amount]) """
+dax_string2 = """ EVALUATE SUMMARIZECOLUMNS('Date'[Fiscal Month], "Discounts", [Discount Amount]) """
+
+# Example 1: single DAX query, do not show vertipaq stats
+labs.get_dax_query_dependencies(dataset=dataset, workspace=workspace, dax_string=dax_string, show_vertipaq_stats=False)
+
+# Example 2: single DAX query, show vertipaq stats
+labs.get_dax_query_dependencies(dataset=dataset, workspace=workspace, dax_string=dax_string, show_vertipaq_stats=True)
+
+# Example 3: multiple DAX queries, show vertipaq stats
+labs.get_dax_query_dependencies(dataset=dataset, workspace=workspace, dax_string=[dax_string, dax_string2], show_vertipaq_stats=True)
+```
+
+
 ### [List the synonyms in the linguistic metadata](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.list_synonyms)
 ```python
 import sempy_labs as labs
@@ -367,12 +387,12 @@ lake.get_lakehouse_columns(lakehouse=lakehouse, workspace=workspace)
 
 ### [Show shortcuts](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.list_shortcuts)
 ```python
-import sempy_labs as labs
+import sempy_labs.lakehouse as lake
 
 lakehouse = None # Enter the name or ID of the lakehouse
 workspace = None # Enter the name or ID of the workspace in which the lakehouse exists
 
-labs.list_shortcuts(lakehouse=lakehouse, workspace=workspace)
+lake.list_shortcuts(lakehouse=lakehouse, workspace=workspace)
 ```
 
 ### [Create a OneLake shortcut](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.lakehouse.html#sempy_labs.lakehouse.create_shortcut_onelake)
@@ -387,6 +407,26 @@ destination_workspace = 'MyLakehouse2Workspace' # Enter the name of the workspac
 shortcut_name = None # Enter the name of the shortcut which will be created. By default it is named after the table_name
 
 lake.create_shortcut_onelake(table_name=table_name, source_lakehouse=source_lakehouse, source_workspace=source_workspace, destination_lakehouse=destination_lakehouse, destination_workspace=destination_workspace, shortcut_name=shortcut_name)
+```
+
+### [Recover a lakehouse object](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.lakehouse.html#sempy_labs.lakehouse.recover_lakehouse_object)
+```python
+import sempy_labs.lakehouse as lake
+
+lakehouse = None # Enter the name or ID of the lakehouse
+workspace = None # Enter the name or ID of the workspace in which the lakehouse exists
+
+# Example 1: Recover a delta table
+lake.recover_lakehouse_object(file_path='Tables/FactSales', lakehouse=lakehouse, workspace=workspace)
+
+# Example 2: Recover a delta table (with schema)
+lake.recover_lakehouse_object(file_path='Tables/sales/FactSales', lakehouse=lakehouse, workspace=workspace)
+
+# Example 3: Recover a file
+lake.recover_lakehouse_object(file_path='Files/Themes/ReportTheme.json', lakehouse=lakehouse, workspace=workspace)
+
+# Example 4: Recover a folder
+lake.recover_lakehouse_object(file_path='Files/Themes', lakehouse=lakehouse, workspace=workspace)
 ```
 
 
