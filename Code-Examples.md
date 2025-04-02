@@ -476,6 +476,29 @@ rep.run_report_bpa(report=report, workspace=workspace)
 rep.run_report_bpa(report=report, workspace=workspace, export=True) # Exports the results to a delta table in the lakehouse attached to the notebook
 ```
 
+### View report metadata
+> [!NOTE]
+> These functions require the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format.
+
+```python
+from sempy_labs.report import ReportWrapper
+
+report = '' # Name or ID of the report
+workspace = None # Name or ID of the workspace in which the report resides
+
+rpt = ReportWrapper(report=report, workspace=workspace)
+rpt.list_pages()
+#rpt.list_visuals()
+#rpt.list_custom_visuals()
+#rpt.list_report_filters()
+#rpt.list_page_filters()
+#rpt.list_visual_filters()
+#rpt.list_visual_objects()
+#rpt.list_bookmarks()
+#rpt.list_report_level_measures()
+#rpt.list_semantic_model_objects()
+```
+
 ### [Get the theme from a report](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.ReportWrapper.get_theme)
 > [!NOTE]
 > This function requires the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format.
