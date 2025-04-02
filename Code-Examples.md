@@ -591,6 +591,70 @@ workspace = None # Enter the name or ID of the workspace in which the lakehouse 
 rep.save_report_as_pbip(report=report, workspace=workspace, thick_report=thick_report, live_connect=live_connect, lakehouse=lakehouse, workspace=workspace)
 ```
 
+### [Remove unnecessary custom visuals](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.ReportWrapper.remove_unnecessary_custom_visuals)
+> [!NOTE]
+> This function requires the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format.
+
+```python
+from sempy_labs.report import ReportWrapper
+
+report = '' # Name or ID of the report
+workspace = None # Name or ID of the workspace in which the report resides
+
+rpt = ReportWrapper(report=report, workspace=workspace)
+rpt.remove_unnecessary_custom_visuals()
+```
+
+### [Migrate report-level measures to the semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.ReportWrapper.migrate_report_level_measures)
+> [!NOTE]
+> This function requires the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format.
+
+```python
+from sempy_labs.report import ReportWrapper
+
+report = '' # Name or ID of the report
+workspace = None # Name or ID of the workspace in which the report resides
+
+rpt = ReportWrapper(report=report, workspace=workspace)
+
+# Example 1: migrate all report-level measures
+rpt.migrate_report_level_measures()
+
+# Example 2: migrate a single report-level measure
+rpt.migrate_report_level_measures(measures='Sales')
+
+# Example 3: migrate several report-level measures
+rpt.migrate_report_level_measures(measures=['Sales', 'Profit'])
+```
+
+### [Set the active page](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.ReportWrapper.set_active_page)
+> [!NOTE]
+> This function requires the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format.
+
+```python
+from sempy_labs.report import ReportWrapper
+
+report = '' # Name or ID of the report
+workspace = None # Name or ID of the workspace in which the report resides
+
+rpt = ReportWrapper(report=report, workspace=workspace)
+rpt.set_active_page(page_name='MainPage')
+```
+
+### [Set page visibility](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.ReportWrapper.set_page_visibility)
+> [!NOTE]
+> This function requires the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format.
+
+```python
+from sempy_labs.report import ReportWrapper
+
+report = '' # Name or ID of the report
+workspace = None # Name or ID of the workspace in which the report resides
+
+rpt = ReportWrapper(report=report, workspace=workspace)
+rpt.set_page_visibility(page_name='TooltipPage', hidden=True)
+```
+
 # Misc
 ### [Save a dataframe as a delta table](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.save_as_delta_table)
 ```python
