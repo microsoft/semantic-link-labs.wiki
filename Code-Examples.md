@@ -258,7 +258,7 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False
     #tom.set_translation(object=c, language='fr-FR', property="Display Folder", value='...')
 ```
 
-## Direct Lake
+# Direct Lake
 ### [Update the connection of a Direct Lake semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.directlake.html#sempy_labs.directlake.update_direct_lake_model_connection)
 ```python
 from sempy_labs import directlake
