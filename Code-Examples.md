@@ -266,7 +266,15 @@ dataset = '' # Enter the name or ID of your semantic model
 workspace = None # Enter the name or ID of the workspace in which the semantic model resides
 
 with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False) as tom:
-    tom.model.Tables['TableName'].Columns['ColumnName'].IsAvailableInMdx = False
+    
+    # Example 1: For a specific column
+    tom.model.Tables['TableName'].Columns['ColumnName'].IsAvailableInMDX = False
+
+    # Example 2: For all relevant columns
+    if not tom.is_direct_lake():
+        for c in tom.all_columns():
+            if c.IsAvailableInMDX and (c.IsHidden or c.Parent.IsHidden) and c.SortByColumn is None and not any(tom.used_in_sort_by(column=c)) and not any(tom.used_in_hierarchies(column=c)):
+                c.IsAvailableInMDX = False
 ```
 
 ## Direct Lake
