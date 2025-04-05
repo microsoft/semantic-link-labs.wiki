@@ -277,6 +277,19 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False
                 c.IsAvailableInMDX = False
 ```
 
+### Set an expression (a.k.a. parameter)
+```python
+from sempy_labs.tom import connect_semantic_model
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+parameter_name = '' # Enter the parameter name
+m_expression = '' # Enter the m expression here
+
+with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False) as tom:
+    tom.model.Expressions[parameter_name].Expression = m_expression
+```
+
 ## Direct Lake
 ### [Update the connection of a Direct Lake semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.directlake.html#sempy_labs.directlake.update_direct_lake_model_connection)
 ```python
