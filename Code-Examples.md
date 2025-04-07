@@ -601,7 +601,7 @@ live_connect = True # If set to True, saves a .pbip live-connected to the worksp
 lakehouse = None # Enter the name or ID of the lakehouse where you want to save the .pbip file
 workspace = None # Enter the name or ID of the workspace in which the lakehouse exists
 
-rep.save_report_as_pbip(report=report, workspace=workspace, thick_report=thick_report, live_connect=live_connect, lakehouse=lakehouse, workspace=workspace)
+rep.save_report_as_pbip(report=report, workspace=workspace, thick_report=thick_report, live_connect=live_connect, lakehouse=lakehouse, lakehouse_workspace=lakehouse_workspace)
 ```
 
 ### [Remove unnecessary custom visuals](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.ReportWrapper.remove_unnecessary_custom_visuals)
