@@ -74,7 +74,7 @@ labs.backup_semantic_model(
     file_path=f'{backup_name}.abf',
     allow_overwrite=True, # If True, overwrites backup files of the same name. If False, the file you are saving cannot have the same name as a file that already exists in the same location.
     apply_compression=True, # If True, compresses the backup file. Compressed backup files save disk space, but require slightly higher CPU utilization.
-    workspace=workspace
+    workspace=workspace,
 )
 ```
 
@@ -91,7 +91,7 @@ labs.restore_semantic_model(
     file_path=f"{backup_name}.abf",
     allow_overwrite=True, # If True, overwrites backup files of the same name. If False, the file you are saving cannot have the same name as a file that already exists in the same location.
     ignore_incompatibilities=True, # If True, ignores incompatibilities between Azure Analysis Services and Power BI Premium.
-    workspace=workspace
+    workspace=workspace,
     force_restore=True, # If True, restores the semantic model with the existing semantic model unloaded and offline.
 )
 ```
