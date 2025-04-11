@@ -612,6 +612,21 @@ df = labs.list_report_semantic_model_objects(dataset=dataset, workspace=workspac
 df[df['Valid Semantic Model Object'] == False]
 ```
 
+### [Show the frequency of semantic model object used within reports](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.list_semantic_model_object_report_usage)
+> [!NOTE]
+> This function requires the reports to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format.
+```python
+import sempy_labs as labs
+from sempy_labs.report import ReportWrapper
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+
+# Note: This currently only checks the reports which feed from the above semantic model and reside in the same workspace as the semantic model
+df = labs.list_semantic_model_object_report_usage(dataset=dataset, workspace=workspace, include_dependencies=True, extended=True)
+df
+```
+
 ### [Save a report as a .pbip file](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.save_report_as_pbip)
 ```python
 import sempy_labs.report as rep
