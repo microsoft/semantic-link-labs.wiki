@@ -192,7 +192,7 @@ workspace = None # Enter the name or ID of the workspace in which the semantic m
 labs.is_default_semantic_model(dataset=dataset, workspace=workspace)
 ```
 
-## Tabular Object Model (TOM)
+## [Tabular Object Model](https://learn.microsoft.com/analysis-services/tom/introduction-to-the-tabular-object-model-tom-in-analysis-services-amo?view=asallproducts-allversions) ([TOM](https://learn.microsoft.com/dotnet/api/microsoft.analysisservices.tabular.model?view=analysisservices-dotnet))
 
 ### [Connecting to the Tabular Object Model (TOM)](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.connect_semantic_model)
 ```python
