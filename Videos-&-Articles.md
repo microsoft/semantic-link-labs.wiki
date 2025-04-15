@@ -34,7 +34,7 @@
 [![DAX Query View URL Generation - Quick Tips](https://img.youtube.com/vi/ZgLGvsXNXks/0.jpg)](https://www.youtube.com/watch?v=ZgLGvsXNXks)
 
 ## Microsoft Fabric Semantic Link Labs - Episode 2
-[![Microsoft Fabric Semantic Link Labs - Episode 2](https://img.youtube.com/vi/zI_IrEg5x48aK4Zi/0.jpg)](https://www.youtube.com/watch?v=zI_IrEg5x48aK4Zi)
+[![Microsoft Fabric Semantic Link Labs - Episode 2](https://img.youtube.com/vi/rVIciNVYluU/0.jpg)](https://www.youtube.com/watch?v=rVIciNVYluU)
 
 
 ## Misc Videos (not on YouTube)
