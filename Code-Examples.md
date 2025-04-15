@@ -182,6 +182,16 @@ workspace = None # Enter the name or ID of the workspace in which the semantic m
 migration.migrate_direct_lake_to_import(dataset=dataset, workspace=workspace)
 ```
 
+### [Identify if a semantic model is a default semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.is_default_semantic_model)
+```python
+import sempy_labs as labs
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+
+labs.is_default_semantic_model(dataset=dataset, workspace=workspace)
+```
+
 ## Tabular Object Model (TOM)
 
 ### [Connecting to the Tabular Object Model (TOM)](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.connect_semantic_model)
