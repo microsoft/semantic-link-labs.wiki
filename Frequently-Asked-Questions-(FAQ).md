@@ -34,3 +34,10 @@ Dataflows Gen2 has a [limit of 50 tables](https://learn.microsoft.com/power-quer
 
 # Which functions support Service Principal authentication?
 This is contained within each function's documentation. See [here](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.admin.html#sempy_labs.admin.list_workspaces) for an example. Note that some functions support Service Principals, others require it, and others do not support it.
+
+# Should I use '%pip install' or '!pip install'?
+Always use the following. Using !pip install will cause various issues and should not be used in the context of a Fabric notebook.
+
+```python
+%pip install semantic-link-labs
+```
