@@ -137,7 +137,7 @@ for _, r in dfD.iterrows():
    d_id = r["Dataset Id"]
    if not labs.is_default_semantic_model(dataset=d_id, workspace=workspace):
        model_size = labs.get_semantic_model_size(dataset=d_id, workspace=workspace)
-       d[d_name] = model_size
+       model_sizes[d_name] = model_size
    
 print(model_sizes)
 ```
