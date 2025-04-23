@@ -116,6 +116,33 @@ perspective = None # To deploy a 'partial' model akin to the [master model](http
 labs.deploy_semantic_model(source_dataset=source_dataset, source_workspace=source_workspace, target_dataset=target_dataset, target_workspace=target_workspace, refresh_target_dataset=refresh_target_dataset, overwrite=overwrite, perspective=perspective)
 ```
 
+### [Get the size of a semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.get_semantic_model_size)
+```python
+import sempy_labs as labs
+import sempy.fabric as fabric
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+
+# Example 1: For a single semantic model
+model_size = labs.get_semantic_model_size(dataset=dataset, workspace=workspace)
+print(model_size)
+
+# Example 2: For all semantic models within a workspace
+model_sizes = {}
+dfD = fabric.list_datasets(workspace=workspace, mode="rest")
+
+for _, r in dfD.iterrows():
+   d_name = r["Dataset Name"]
+   d_id = r["Dataset Id"]
+   if not labs.is_default_semantic_model(dataset=d_id, workspace=workspace):
+       model_size = labs.get_semantic_model_size(dataset=d_id, workspace=workspace)
+       d[d_name] = model_size
+   
+print(model_sizes)
+```
+
+
 ### [Auto-generate measure descriptions](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.TOMWrapper.generate_measure_descriptions)
 ```python
 from sempy_labs.tom import connect_semantic_model
