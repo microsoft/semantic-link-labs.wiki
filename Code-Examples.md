@@ -553,7 +553,7 @@ lake.recover_lakehouse_object(file_path='Files/Themes/ReportTheme.json', lakehou
 lake.recover_lakehouse_object(file_path='Files/Themes', lakehouse=lakehouse, workspace=workspace)
 ```
 
-# [Optimize lakehouse table(s)](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.lakehouse.html#sempy_labs.lakehouse.optimize_lakehouse_tables)
+### [Optimize lakehouse table(s)](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.lakehouse.html#sempy_labs.lakehouse.optimize_lakehouse_tables)
 ```python
 import sempy_labs.lakehouse as lake
 
@@ -568,6 +568,24 @@ lake.optimize_lakehouse_tables(tables=['MyTable', 'MySecondTable'], lakehouse=la
 
 # Example 3: Optimize all delta tables within the lakehouse
 lake.optimize_lakehouse_tables(tables=None, lakehouse=lakehouse, workspace=workspace)
+```
+
+### [Vacuum lakehouse table(s)](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.lakehouse.html#sempy_labs.lakehouse.vacuum_lakehouse_tables)
+```python
+import sempy_labs.lakehouse as lake
+
+lakehouse = None # Enter the name or ID of the lakehouse
+workspace = None # Enter the name or ID of the workspace in which the lakehouse exists
+retain_n_hours = None # The number of hours to retain historical versions of Delta table files
+
+# Example 1: Vacuum a single table
+lake.vacuum_lakehouse_tables(tables='MyTable', lakehouse=lakehouse, workspace=workspace)
+
+# Example 2: Vacuum several tables
+lake.vacuum_lakehouse_tables(tables=['MyTable', 'MySecondTable'], lakehouse=lakehouse, workspace=workspace)
+
+# Example 3: Vacuum all delta tables within the lakehouse
+lake.vacuum_lakehouse_tables(tables=None, lakehouse=lakehouse, workspace=workspace)
 ```
 
 # Reports
