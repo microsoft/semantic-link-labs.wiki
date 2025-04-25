@@ -742,6 +742,24 @@ rpt = ReportWrapper(report=report, workspace=workspace)
 rpt.set_page_visibility(page_name='TooltipPage', hidden=True)
 ```
 
+# Monitoring
+### [Query workspace monitoring](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.query_workspace_monitoring)
+> [!NOTE]
+> This function requires workspace monitoring to be [enabled](https://learn.microsoft.com/fabric/fundamentals/enable-workspace-monitoring).
+```python
+import sempy_labs as labs
+
+workspace = None # Name or ID of the workspace
+kql_query = """ SemanticModelLogs | where OperationName == "QueryEnd" | project WorkspaceName, ItemName, DurationMs, Status, EventText, ApplicationContext """
+sql_query = """ SELECT TOP 10 WorkspaceName, ItemName, DurationMs, Status, EventText, ApplicationContext FROM SemanticModelLogs WHERE OperationName = 'QueryEnd' """
+
+# Example 1: Using KQL
+labs.query_workspace_monitoring(query=kql_query, workspace=workspace, language="kql")
+
+# Example 1: Using SQL
+labs.query_workspace_monitoring(query=sql_query, workspace=workspace, language="sql")
+```
+
 # Misc
 ### [Save a dataframe as a delta table](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.save_as_delta_table)
 ```python
