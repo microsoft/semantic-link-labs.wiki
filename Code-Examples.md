@@ -69,9 +69,25 @@ dataset = '' # Enter the name or ID of your semantic model
 workspace = None # Enter the name or ID of the workspace in which the semantic model resides
 backup_name = '' # Enter the name or path of the backup file
 
+#Optional
+key_vault_uri= '' # Enter the Key Vault URI which contains the secret for the password for the backup
+key_vault_password='' # Enter the secret name which contains the password for the backup
+backup_password = notebookutils.credentials.getSecret(key_vault_uri,key_vault_password)
+
+# Example 1: No password
 labs.backup_semantic_model(
     dataset=dataset,
     file_path=f'{backup_name}.abf',
+    allow_overwrite=True, # If True, overwrites backup files of the same name. If False, the file you are saving cannot have the same name as a file that already exists in the same location.
+    apply_compression=True, # If True, compresses the backup file. Compressed backup files save disk space, but require slightly higher CPU utilization.
+    workspace=workspace,
+)
+
+# Example 2: With password
+labs.backup_semantic_model(
+    dataset=dataset,
+    file_path=f'{backup_name}.abf',
+    password=backup_password,
     allow_overwrite=True, # If True, overwrites backup files of the same name. If False, the file you are saving cannot have the same name as a file that already exists in the same location.
     apply_compression=True, # If True, compresses the backup file. Compressed backup files save disk space, but require slightly higher CPU utilization.
     workspace=workspace,
@@ -86,9 +102,26 @@ dataset_name = '' # Enter the name of the semantic model to be restored
 workspace = None # Enter the name or ID of the workspace in which the semantic model will be restored
 backup_name = '' # Enter the name or path of the backup file
 
+#Optional
+key_vault_uri= '' # Enter the Key Vault URI which contains the secret for the password for the backup
+key_vault_password='' # Enter the secret name which contains the password for the backup
+backup_password = notebookutils.credentials.getSecret(key_vault_uri,key_vault_password)
+
+# Example 1: No password
 labs.restore_semantic_model(
     dataset=dataset_name,
     file_path=f"{backup_name}.abf",
+    allow_overwrite=True, # If True, overwrites backup files of the same name. If False, the file you are saving cannot have the same name as a file that already exists in the same location.
+    ignore_incompatibilities=True, # If True, ignores incompatibilities between Azure Analysis Services and Power BI Premium.
+    workspace=workspace,
+    force_restore=True, # If True, restores the semantic model with the existing semantic model unloaded and offline.
+)
+
+# Example 2: With password
+labs.restore_semantic_model(
+    dataset=dataset_name,
+    file_path=f"{backup_name}.abf",
+    password=backup_password,
     allow_overwrite=True, # If True, overwrites backup files of the same name. If False, the file you are saving cannot have the same name as a file that already exists in the same location.
     ignore_incompatibilities=True, # If True, ignores incompatibilities between Azure Analysis Services and Power BI Premium.
     workspace=workspace,
