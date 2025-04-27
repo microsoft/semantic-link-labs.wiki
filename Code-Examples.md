@@ -851,3 +851,28 @@ labs.save_as_delta_table(dataframe=df, delta_table_name='list_connections', writ
 labs.save_as_delta_table(dataframe=df, delta_table_name='list_connections', write_mode='append', lakehouse=lakehouse, workspace=workspace, merge_schema=True) # Merges the schema between the existing delta table and the new data being added to account for differences in columns
 ```
 
+### [Send an email](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.graph.html#sempy_labs.graph.send_mail)
+```python
+import sempy_labs as labs
+from sempy_labs import graph
+
+key_vault_uri = '' # Enter your key vault URI
+key_vault_tenant_id = '' # Enter the key vault key to the secret storing your Tenant ID
+key_vault_client_id = '' # Enter the key vault key to the secret storing your Client ID (Application ID)
+key_vault_client_secret = '' # Enter the key vault key to the secret storing your Client Secret
+
+user = '' # Enter your email address (the sender's email address)
+subject = '' # Enter the subject of the email
+content_type = "Text"
+to_recipients = [] # Enter the email address(es) of the 'to' recipients
+cc_recipients = None # Enter the email address(es) of the 'cc' recipients'
+content = '' # Enter the body of the email
+
+with labs.service_principal_authentication(
+    key_vault_uri=key_vault_uri, 
+    key_vault_tenant_id=key_vault_tenant_id,
+    key_vault_client_id=key_vault_client_id,
+    key_vault_client_secret=key_vault_client_secret):
+
+    graph.send_mail(user=user, subject=subject, content_type=content_type, to_recipients=to_recipients, cc_recipients=cc_recipients, content=content)
+```
