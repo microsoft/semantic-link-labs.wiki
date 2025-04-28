@@ -827,7 +827,13 @@ rpt.set_page_visibility(page_name='TooltipPage', hidden=True)
 import sempy_labs as labs
 
 workspace = None # Name or ID of the workspace
-kql_query = """ SemanticModelLogs | where OperationName == "QueryEnd" | project WorkspaceName, ItemName, DurationMs, Status, EventText, ApplicationContext """
+kql_query = """ SemanticModelLogs 
+| where OperationName == "QueryEnd" 
+| extend ctx = parse_json(dynamic_to_json(ApplicationContext))
+| extend DatasetId = tostring(ctx.DatasetId)
+| extend ReportId = tostring(ctx.Sources[0].ReportId)
+| extend VisualId = tostring(ctx.Sources[0].VisualId)
+| project WorkspaceName, ItemName, DurationMs, Status, EventText, ApplicationContext, DatasetId, ReportId, VisualId """
 sql_query = """ SELECT TOP 10 WorkspaceName, ItemName, DurationMs, Status, EventText, ApplicationContext FROM SemanticModelLogs WHERE OperationName = 'QueryEnd' """
 
 # Example 1: Using KQL
