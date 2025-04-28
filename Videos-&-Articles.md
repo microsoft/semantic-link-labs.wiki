@@ -99,4 +99,5 @@
 * [Migrate Report-level Measures back to the Semantic Model](https://www.linkedin.com/pulse/migrate-report-level-measures-back-semantic-model-david-kofod-hanna-17saf/?trackingId=cO8D9QtHQgyxYiWYsySI8g%3D%3D)
 * [How can Semantic Link in combination with .PBIR urge me to learn how to utilize Notebooks as an experienced Power BI Developer?](https://www.linkedin.com/pulse/how-can-semantic-link-combination-pbir-urge-me-learn-utilize-hanna-izjkc/?trackingId=SW%2BFLSnTR9Gucbqq%2BNt1yw%3D%3D)
 * [🚀 Automating Power BI Semantic Model Backups: A Real-World Journey](https://www.linkedin.com/pulse/automating-power-bi-semantic-model-backups-real-world-carlos-cantu-mckdc/?trackingId=YtAIA8bfSEava9b5JlQqNg%3D%3D)
+* [Building a Best Practice Analyzer for Power BI Semantic Models with Fabric Notebooks](https://www.linkedin.com/pulse/building-best-practice-analyzer-power-bi-semantic-models-ljunggren-asj7f)
 
