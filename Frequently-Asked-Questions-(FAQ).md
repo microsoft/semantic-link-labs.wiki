@@ -1,15 +1,16 @@
 # What are the primary features of Semantic Link + Semantic Link Labs?
 Semantic Link + Semantic Link Labs unite an unprecedented amount of capabilities for Power BI / Fabric admins & developers into a single tool. Furthermore, these capabilities can be harnessed in unison, providing literally endless possibilities. Here is a list of some of the primary features available. Much of the library focuses on semantic models and reports but there are quite a few features available for other Fabric items as well. For a more comprehensive list of scenarios, see the [Featured Scenarios](https://github.com/microsoft/semantic-link-labs#featured-scenarios).
 
-* Model Best Practice Analyzer
-* View, edit model metadata via the Tabular Object Model (TOM)
-* Vertipaq Analyzer
-* Report Best Practice Analyzer
-* View, edit report metadata via the ReportWrapper
-* Run DAX, DMV, XMLA, or TMSL against a semantic model
-* Run traces against semantic models
+* [Model Best Practice Analyzer](https://github.com/microsoft/semantic-link-labs/wiki/Code-Examples#model-best-practice-analyzer)
+* [View, edit model metadata via the Tabular Object Model (TOM)](https://github.com/microsoft/semantic-link-labs/wiki/Code-Examples#tabular-object-model-tom)
+* [Vertipaq Analyzer](https://github.com/microsoft/semantic-link-labs/wiki/Code-Examples#vertipaq-analyzer)
+* [Report Best Practice Analyzer](https://github.com/microsoft/semantic-link-labs/wiki/Code-Examples#report-best-practice-analyzer)
+* [View, edit report metadata via the ReportWrapper](https://github.com/microsoft/semantic-link-labs/wiki/Code-Examples#view-report-metadata)
+* Run [DAX](https://learn.microsoft.com/python/api/semantic-link-sempy/sempy.fabric?view=semantic-link-python#sempy-fabric-evaluate-dax), [DMV](https://learn.microsoft.com/python/api/semantic-link-sempy/sempy.fabric?view=semantic-link-python#sempy-fabric-evaluate-dax), [XMLA](https://learn.microsoft.com/python/api/semantic-link-sempy/sempy.fabric?view=semantic-link-python#sempy-fabric-execute-xmla), or [TMSL](https://learn.microsoft.com/python/api/semantic-link-sempy/sempy.fabric?view=semantic-link-python#sempy-fabric-execute-tmsl) against a semantic model
+* [Run traces against semantic models](https://learn.microsoft.com/en-us/python/api/semantic-link-sempy/sempy.fabric.trace?view=semantic-link-python)
 * Easy access to Power BI, Fabric, Azure, Microsoft Graph APIs
-* Access to AI (i.e. translations) and other python libraries
+* [Workspace Monitoring](https://github.com/microsoft/semantic-link-labs/wiki/Code-Examples#monitoring)
+* Access to AI (i.e. [translations](https://github.com/microsoft/semantic-link-labs/wiki/Code-Examples#translate-a-semantic-model)) and other python libraries
 
 # Should I use Semantic Link or Semantic Link Labs?
 Semantic Link Labs is intended to be used in conjunction with Semantic Link. Semantic Link Labs does not replace Semantic Link and the functions in Semantic Link Labs are net new to what exists in Semantic Link (at least at the time they were built). The goal is for Semantic Link Labs to serve as a constant 'public preview' and that when ready, functions will move into Semantic Link. Therefore, you may find functions exist in both libraries but that is likely because the functions have been assimilated from Semantic Link Labs to Semantic Link. Semantic Link’s functions can be found [here](https://learn.microsoft.com/python/api/semantic-link-sempy/sempy.fabric?view=semantic-link-python).
