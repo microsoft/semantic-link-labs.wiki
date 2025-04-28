@@ -833,8 +833,8 @@ kql_query = """ SemanticModelLogs
 | extend DatasetId = tostring(ctx.DatasetId)
 | extend ReportId = tostring(ctx.Sources[0].ReportId)
 | extend VisualId = tostring(ctx.Sources[0].VisualId)
-| project WorkspaceName, ItemName, DurationMs, Status, EventText, ApplicationContext, DatasetId, ReportId, VisualId """
-sql_query = """ SELECT TOP 10 WorkspaceName, ItemName, DurationMs, Status, EventText, ApplicationContext FROM SemanticModelLogs WHERE OperationName = 'QueryEnd' """
+| project WorkspaceName, ItemName, DurationMs, CpuTimeMs, Status, EventText, ApplicationContext, DatasetId, ReportId, VisualId """
+sql_query = """ SELECT TOP 10 WorkspaceName, ItemName, DurationMs, CpuTimeMs, Status, EventText, ApplicationContext FROM SemanticModelLogs WHERE OperationName = 'QueryEnd' """
 
 # Example 1: Using KQL
 labs.query_workspace_monitoring(query=kql_query, workspace=workspace, language="kql")
