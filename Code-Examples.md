@@ -843,6 +843,29 @@ labs.query_workspace_monitoring(query=kql_query, workspace=workspace, language="
 labs.query_workspace_monitoring(query=sql_query, workspace=workspace, language="sql")
 ```
 
+### Slowest DAX queries executed
+```python
+import sempy_labs as labs
+
+dataset = '' # Name of the semantic model
+workspace = None # Name or ID of the workspace
+topn = 20 # This will find the top X slowest queries
+
+kql_query = f""" SemanticModelLogs 
+| where OperationName == "QueryEnd" and (EventText startswith "EVALUATE" or EventText startswith "DEFINE")
+| where ItemName == "{dataset}"
+| where Timestamp >= ago(1d) # 1d represents 1 day. 1h represents 1 hour. See [here](https://learn.microsoft.com/kusto/query/scalar-data-types/timespan?
+| extend ctx = parse_json(dynamic_to_json(ApplicationContext))
+| extend DatasetId = tostring(ctx.DatasetId)
+| extend ReportId = tostring(ctx.Sources[0].ReportId)
+| project ItemName, DatasetId, ReportId, Timestamp, DurationMs, CpuTimeMs, EventText, ExecutingUser
+| top {topn} by DurationMs desc
+ """
+
+df = labs.query_workspace_monitoring(query=kql_query, workspace=workspace, language="kql")
+display(df)
+```
+
 ### Unique DAX queries executed
 ```python
 import sempy_labs as labs
