@@ -843,6 +843,24 @@ labs.query_workspace_monitoring(query=kql_query, workspace=workspace, language="
 labs.query_workspace_monitoring(query=sql_query, workspace=workspace, language="sql")
 ```
 
+### Unique DAX queries executed
+```python
+import sempy_labs as labs
+
+workspace = None # Name or ID of the workspace
+kql_query = """ SemanticModelLogs 
+| where OperationName == "QueryEnd" and (EventText startswith "EVALUATE" or EventText startswith "DEFINE")
+| where Timestamp >= ago(1d) # 1d represents 1 day. 1h represents 1 hour. See [here](https://learn.microsoft.com/kusto/query/scalar-data-types/timespan?view=microsoft-fabric) for more timestamp literal examples.
+| extend ctx = parse_json(dynamic_to_json(ApplicationContext))
+| extend DatasetId = tostring(ctx.DatasetId)
+| distinct EventText, DatasetId
+"""
+
+df = labs.query_workspace_monitoring(query=kql_query, workspace=workspace, language="kql")
+display(df)
+ """
+```
+
 # Misc
 ### [Save a dataframe as a delta table](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.save_as_delta_table)
 ```python
