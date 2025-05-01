@@ -40,6 +40,6 @@ This is contained within each function's documentation. See [here](https://seman
 Use %pip install. Using !pip install will cause various issues and should not be used in the context of a Fabric notebook. The only scenario where using !pip install is valid is when calling a notebook from a pipeline.
 
 # How do I know which functions are available in production?
-The easiest way is to view the '[stable](https://semantic-link-labs.readthedocs.io/en/stable/)' version of readthedocs. If you view the 'latest' version it may show functions which have been developed but have not been released to production.
+The easiest way is to view the [stable](https://semantic-link-labs.readthedocs.io/en/stable/) version of readthedocs. If you view the 'latest' version it may show functions which have been developed but have not been released to production.
 
 When viewing the source code, the 'main' branch may show functions which have been developed (just like the 'latest' version of readthedocs). To view the source code of a particular version of Semantic Link Labs, select from desired tag version from the 'branches/tags'. As an example, this [link](https://github.com/microsoft/semantic-link-labs/tree/0.9.10) shows the source code as of version 0.9.10.
