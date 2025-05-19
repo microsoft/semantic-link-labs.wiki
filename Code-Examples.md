@@ -497,10 +497,10 @@ lakehouse = None # Enter the name or ID of the lakehouse
 workspace = None # Enter the name or ID of the workspace in which the lakehouse exists
 
 # Example 1
-lake.get_lakehouse_tables(lakehouse=lakehouse, workspace=workspace)
+df = lake.get_lakehouse_tables(lakehouse=lakehouse, workspace=workspace)
 
 # Example 2
-lake.get_lakehouse_tables(lakehouse=lakehouse, workspace=workspace, extended=True) # Setting extended=True will show additional stats about tables as well as whether they are at risk of falling back to DirectQuery if used in Direct Lake mode
+df = lake.get_lakehouse_tables(lakehouse=lakehouse, workspace=workspace, extended=True) # Setting extended=True will show additional stats about tables as well as whether they are at risk of falling back to DirectQuery if used in Direct Lake mode
 
 # Example 3 (use this for schema-enabled lakehouses (the API behind get_lakehouse_tables does not yet work with schema-enabled lakehouses)
 with labs.ConnectLakehouse(lakehouse=lakehouse, workspace=workspace) as sql:
@@ -516,7 +516,8 @@ import sempy_labs.lakehouse as lake
 lakehouse = None # Enter the name or ID of the lakehouse
 workspace = None # Enter the name or ID of the workspace in which the lakehouse exists
 
-lake.get_lakehouse_columns(lakehouse=lakehouse, workspace=workspace)
+df = lake.get_lakehouse_columns(lakehouse=lakehouse, workspace=workspace)
+df
 ```
 
 ### [Show shortcuts](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.list_shortcuts)
@@ -526,7 +527,8 @@ import sempy_labs.lakehouse as lake
 lakehouse = None # Enter the name or ID of the lakehouse
 workspace = None # Enter the name or ID of the workspace in which the lakehouse exists
 
-lake.list_shortcuts(lakehouse=lakehouse, workspace=workspace)
+df = lake.list_shortcuts(lakehouse=lakehouse, workspace=workspace)
+df
 ```
 
 ### [Create a OneLake shortcut](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.lakehouse.html#sempy_labs.lakehouse.create_shortcut_onelake)
