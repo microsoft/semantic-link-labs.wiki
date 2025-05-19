@@ -610,7 +610,7 @@ dataset = '' # Name or ID of the semantic model to bind to the report
 report_workspace = None # Name or ID of the workspace in which the report resides
 dataset_workspace = None # Name or ID of the workspace in which the semantic model resides
 
-rep.rebind_report(report=report, dataset=dataset, report_workspace=report_workspace, dataset_workspace=dataset_workspace)
+rep.report_rebind(report=report, dataset=dataset, report_workspace=report_workspace, dataset_workspace=dataset_workspace)
 ```
 
 ### [Report Best Practice Analyzer](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.run_report_bpa)
