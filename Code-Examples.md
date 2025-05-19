@@ -69,7 +69,7 @@ dataset = '' # Enter the name or ID of your semantic model
 workspace = None # Enter the name or ID of the workspace in which the semantic model resides
 backup_name = '' # Enter the name or path of the backup file
 
-#Optional
+# Optional
 key_vault_uri= '' # Enter the Key Vault URI which contains the secret for the password for the backup
 key_vault_password='' # Enter the secret name which contains the password for the backup
 backup_password = notebookutils.credentials.getSecret(key_vault_uri,key_vault_password)
@@ -102,7 +102,7 @@ dataset_name = '' # Enter the name of the semantic model to be restored
 workspace = None # Enter the name or ID of the workspace in which the semantic model will be restored
 backup_name = '' # Enter the name or path of the backup file
 
-#Optional
+# Optional
 key_vault_uri= '' # Enter the Key Vault URI which contains the secret for the password for the backup
 key_vault_password='' # Enter the secret name which contains the password for the backup
 backup_password = notebookutils.credentials.getSecret(key_vault_uri,key_vault_password)
