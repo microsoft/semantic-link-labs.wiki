@@ -328,6 +328,18 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False
     #tom.set_translation(object=c, language='fr-FR', property="Display Folder", value='...')
 ```
 
+### Create a [Field Parameter](https://learn.microsoft.com/power-bi/create-reports/power-bi-field-parameters)
+```python
+from sempy_labs.tom import connect_semantic_model
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+table_name = '' # Enter the name of the Field Parameter to be created
+
+with connect_semantic_model(dataset=dataset, readonly=False, workspace=workspace) as tom:
+    tom.add_field_parameter(table_name=table_name, objects=["'Product'[Color]", "[Sales Amount]", "'Geography'[Country]")
+```
+
 ### Set the IsAvailableInMdx property
 ```python
 from sempy_labs.tom import connect_semantic_model
