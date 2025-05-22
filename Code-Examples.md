@@ -36,6 +36,26 @@ for name, df in x.items():
     display(df)
 ```
 
+### [Create a .vpax file](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.create_vpax)
+```python
+import sempy_labs as labs
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+lakehouse = None # Enter the name or ID of the lakehouse in which the .vpax file will be saved
+lakehouse_workspace = None # Enter the name or ID of the workspace in which the lakehouse resides.
+
+labs.create_vpax(
+    dataset=dataset,
+    workspace=workspace,
+    read_stats_from_data=True,
+    lakehouse=lakehouse,
+    lakehouse_workspace=lakehouse_workspace,
+    overwrite=True,
+    direct_lake_stats_mode='Resident'
+)
+```
+
 ### [Translate a semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.translate_semantic_model)
 ```python
 import sempy_labs as labs
