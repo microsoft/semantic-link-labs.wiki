@@ -54,47 +54,53 @@ Programmatically interact with Power BI reports using Python classes that repres
 ## [`Visual`](#visual-class) Class
 
 ### Properties
-- `ObjectType` (get)  
+- `ObjectType` (get)
   → `str`
-- `FilePath` (get)  
+- `FilePath` (get)
   → `str`
-- `Name` (get)  
+- `Name` (get)
   → `str`
-- `X` (get, set)  
+- `X` (get, set)
   → `int`
-- `Y` (get, set)  
+- `Y` (get, set)
   → `int`
-- `Z` (get)  
+- `Z` (get)
   → `float`
-- `Height` (get, set)  
+- `Height` (get, set)
   → `int`
-- `Width` (get, set)  
+- `Width` (get, set)
   → `int`
-- `TabOrder` (get)  
+- `TabOrder` (get)
   → `str`
-- `Type` (get)  
+- `Type` (get)
   → `str`
-- `DisplayType` (get)  
+- `DisplayType` (get)
   → `str`
-- `IsHidden` (get, set)  
+- `IsHidden` (get, set)
   → `bool`
-- `ShowItemsWithNoData` (get)  
+- `ShowItemsWithNoData` (get)
   → `bool`
-- `IsCustomVisual` (get)  
+- `IsCustomVisual` (get)
   → `bool`
-- `DataLimit` (get)  
+- `DataLimit` (get)
   → `str`
-- `FilterCount` (get)  
+- `FilterCount` (get)
   → `int`
-- `SlicerType` (get)  
+- `SlicerType` (get)
   → `str`
-- `HowCreated` (get)  
+- `HowCreated` (get)
   → `str`
-- `HasSparkline` (get)  
+- `HasSparkline` (get)
   → `bool`
-- `IsDataVisual` (get)  
+- `IsDataVisual` (get)
   → `bool`
-- `Title` (get, set)  
+- `LockAspectRatio` (get, set)
+  → `bool`
+- `MaintainLayerOrder` (get, set)
+  → `bool`
+- `AltText` (get, set)
+  → `str`
+- `Title` (get, set)
   → [`TitleObject`](#titleobject-class)
 - `SubTitle` (get, set)  
   → [`TitleObject`](#titleobject-class)
@@ -104,7 +110,7 @@ Programmatically interact with Power BI reports using Python classes that repres
 ## [`CustomVisual`](#customvisual-class) Class
 
 ### Properties
-- `Name` (get)  
+- `Name` (get)
   → `str`
 - `DisplayName` (get)  
   → `str`
