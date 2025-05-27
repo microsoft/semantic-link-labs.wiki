@@ -110,7 +110,7 @@ Programmatically interact with Power BI reports using Python classes that repres
 ## [`CustomVisual`](#customvisual-class) Class
 
 ### Properties
-- `Name` (get)
+- `Name` (get)  
   → `str`
 - `DisplayName` (get)  
   → `str`
