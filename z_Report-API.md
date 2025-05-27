@@ -100,9 +100,9 @@ Programmatically interact with Power BI reports using Python classes that repres
   → `bool`
 - `AltText` (get, set)
   → `str`
-- `Title` (get, set)
+- `Title` (get)
   → [`TitleObject`](#titleobject-class)
-- `SubTitle` (get, set)  
+- `SubTitle` (get)  
   → [`TitleObject`](#titleobject-class)
 
 ---
