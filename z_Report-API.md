@@ -144,7 +144,48 @@ Programmatically interact with Power BI reports using Python classes that repres
   ```python
   visual.Title.Show = True
   ```
-
+- `Font` (get, set)  
+  → `str`  
+  Example:  
+  ```python
+  visual.Title.Font = "Arial Black"
+  ```
+- `Font Size` (get, set)  
+  → `int`  
+  Example:  
+  ```python
+  visual.Title.FontSize = 18
+  ```
+- `Bold` (get, set)  
+  → `bool`  
+  Example:  
+  ```python
+  visual.Title.Bold = True
+  ```
+- `Italic` (get, set)  
+  → `bool`  
+  Example:  
+  ```python
+  visual.Title.Italic = True
+  ```
+- `Underline` (get, set)  
+  → `bool`  
+  Example:  
+  ```python
+  visual.Title.Underline = True
+  ```
+- `Alignment` (get, set)  
+  → `str`  
+  Example:  
+  ```python
+  visual.Title.Alignment = "Center"
+  ```
+- `TextWrap` (get, set)  
+  → `bool`  
+  Example:  
+  ```python
+  visual.Title.TextWrap = False
+  ```
 ---
 
 ## Collection Classes
