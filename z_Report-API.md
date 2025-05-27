@@ -61,15 +61,15 @@ Programmatically interact with Power BI reports using Python classes that repres
 - `Name` (get)  
   → `str`
 - `X` (get, set)  
-  → `int`
+  → `float | int`
 - `Y` (get, set)  
-  → `int`
+  → `float | int`
 - `Z` (get)  
-  → `float`
+  → `float | int`
 - `Height` (get, set)  
-  → `int`
+  → `float | int`
 - `Width` (get, set)  
-  → `int`
+  → `float | int`
 - `TabOrder` (get)  
   → `str`
 - `Type` (get)  
@@ -78,7 +78,7 @@ Programmatically interact with Power BI reports using Python classes that repres
   → `str`
 - `IsHidden` (get, set)  
   → `bool`
-- `ShowItemsWithNoData` (get)  
+- `ShowItemsWithNoData` (get, set)  
   → `bool`
 - `IsCustomVisual` (get)  
   → `bool`
