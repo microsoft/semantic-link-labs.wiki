@@ -888,6 +888,24 @@ with connect_report(report=report, workspace=workspace, readonly=False, show_dif
    rpt.add(file_path='definition/pages/a4ifjsPek/page.json', payload=payload)
 ```
 
+### Remove a file from a report definition
+
+```python
+from sempy_labs.report import connect_report
+
+report = '' # Name or ID of the report
+workspace = None # Name or ID of the workspace in which the report resides
+file = 'definition/pages/a4ifjsPek/page.json' # Enter the file path for the new file
+
+# Example 1: The example below shows one method for removing a page from a report.
+with connect_report(report=report, workspace=workspace, readonly=False, show_diffs=True) as rpt:
+   rpt.remove(file_path='definition/pages/a4ifjsPek/page.json')
+
+# Example 2: The example below shows how to remove all page filters from a given page using the json_path parameter
+with connect_report(report=report, workspace=workspace, readonly=False, show_diffs=True) as rpt:
+   rpt.remove(file_path='definition/pages/a4ifjsPek/page.json', json_path="$.filterConfig.filters")
+```
+
 # Monitoring
 ### [Query workspace monitoring](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.query_workspace_monitoring)
 > [!NOTE]
