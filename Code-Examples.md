@@ -856,7 +856,7 @@ with connect_report(report=report, workspace=workspace, readonly=False, show_dif
     rpt.set_page_visibility(page_name='TooltipPage', hidden=True)
 ```
 
-### Get files/json within the report
+### [Get files/json within the report](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.ReportWrapper.get)
 ```python
 from sempy_labs.report import connect_report
 
@@ -874,7 +874,7 @@ with connect_report(report=report, workspace=workspace, readonly=True, show_diff
 active_page
 ```
 
-### Add a file to a report definition
+### [Add a file to a report definition](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.ReportWrapper.add)
 The example below shows one way to add a new page to a report (based on an existing definition file).
 ```python
 from sempy_labs.report import connect_report
@@ -888,7 +888,7 @@ with connect_report(report=report, workspace=workspace, readonly=False, show_dif
    rpt.add(file_path='definition/pages/a4ifjsPek/page.json', payload=payload)
 ```
 
-### Remove a file from a report definition
+### [Remove a file from a report definition](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.ReportWrapper.remove)
 
 ```python
 from sempy_labs.report import connect_report
