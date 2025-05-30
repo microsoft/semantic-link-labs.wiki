@@ -794,13 +794,14 @@ rep.save_report_as_pbip(report=report, workspace=workspace, thick_report=thick_r
 > This function requires the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format.
 
 ```python
-from sempy_labs.report import ReportWrapper
+from sempy_labs.report import connect_report
 
 report = '' # Name or ID of the report
 workspace = None # Name or ID of the workspace in which the report resides
 
-rpt = ReportWrapper(report=report, workspace=workspace)
-rpt.remove_unnecessary_custom_visuals()
+with connect_report(report=report, workspace=workspace, readonly=False, show_diffs=True) as rpt:
+
+    rpt.remove_unnecessary_custom_visuals()
 ```
 
 ### [Migrate report-level measures to the semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.ReportWrapper.migrate_report_level_measures)
@@ -808,21 +809,21 @@ rpt.remove_unnecessary_custom_visuals()
 > This function requires the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format.
 
 ```python
-from sempy_labs.report import ReportWrapper
+from sempy_labs.report import connect_report
 
 report = '' # Name or ID of the report
 workspace = None # Name or ID of the workspace in which the report resides
 
-rpt = ReportWrapper(report=report, workspace=workspace)
+with connect_report(report=report, workspace=workspace, readonly=False, show_diffs=True) as rpt:
 
-# Example 1: migrate all report-level measures
-rpt.migrate_report_level_measures()
+    # Example 1: migrate all report-level measures
+    rpt.migrate_report_level_measures()
 
-# Example 2: migrate a single report-level measure
-rpt.migrate_report_level_measures(measures='Sales')
+    # Example 2: migrate a single report-level measure
+    rpt.migrate_report_level_measures(measures='Sales')
 
-# Example 3: migrate several report-level measures
-rpt.migrate_report_level_measures(measures=['Sales', 'Profit'])
+    # Example 3: migrate several report-level measures
+    rpt.migrate_report_level_measures(measures=['Sales', 'Profit'])
 ```
 
 ### [Set the active page](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.ReportWrapper.set_active_page)
@@ -830,13 +831,14 @@ rpt.migrate_report_level_measures(measures=['Sales', 'Profit'])
 > This function requires the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format.
 
 ```python
-from sempy_labs.report import ReportWrapper
+from sempy_labs.report import connect_report
 
 report = '' # Name or ID of the report
 workspace = None # Name or ID of the workspace in which the report resides
 
-rpt = ReportWrapper(report=report, workspace=workspace)
-rpt.set_active_page(page_name='MainPage')
+with connect_report(report=report, workspace=workspace, readonly=False, show_diffs=True) as rpt:
+
+    rpt.set_active_page(page_name='MainPage')
 ```
 
 ### [Set page visibility](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.ReportWrapper.set_page_visibility)
@@ -844,13 +846,46 @@ rpt.set_active_page(page_name='MainPage')
 > This function requires the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format.
 
 ```python
-from sempy_labs.report import ReportWrapper
+from sempy_labs.report import connect_report
 
 report = '' # Name or ID of the report
 workspace = None # Name or ID of the workspace in which the report resides
 
-rpt = ReportWrapper(report=report, workspace=workspace)
-rpt.set_page_visibility(page_name='TooltipPage', hidden=True)
+with connect_report(report=report, workspace=workspace, readonly=False, show_diffs=True) as rpt:
+
+    rpt.set_page_visibility(page_name='TooltipPage', hidden=True)
+```
+
+### Get files/json within the report
+```python
+from sempy_labs.report import connect_report
+
+report = '' # Name or ID of the report
+workspace = None # Name or ID of the workspace in which the report resides
+
+# Example 1: Get the definition of a file
+with connect_report(report=report, workspace=workspace, readonly=True, show_diffs=True) as rpt:
+   file = rpt.get(file_path='definition/report.json')
+file
+
+# Example 2: Use the json_path parameter to extract a specific element from the definition file
+with connect_report(report=report, workspace=workspace, readonly=True, show_diffs=True) as rpt:
+   active_page = rpt.get(file_path='definition/pages/pages.json', json_path="$.activePageName")
+active_page
+```
+
+### Add a file to a report definition
+The example below shows one way to add a new page to a report (based on an existing definition file).
+```python
+from sempy_labs.report import connect_report
+
+report = '' # Name or ID of the report
+workspace = None # Name or ID of the workspace in which the report resides
+file = 'definition/pages/a4ifjsPek/page.json' # Enter the file path for the new file
+payload = {} # Enter the definition of the file
+
+with connect_report(report=report, workspace=workspace, readonly=False, show_diffs=True) as rpt:
+   rpt.add(file_path='definition/pages/a4ifjsPek/page.json', payload=payload)
 ```
 
 # Monitoring
