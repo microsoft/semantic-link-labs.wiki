@@ -686,14 +686,14 @@ rpt.list_pages()
 > [!NOTE]
 > This function requires the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format.
 ```python
-from sempy_labs.report import ReportWrapper
+from sempy_labs.report import connect_report
 
 report = '' # Name or ID of the report
 workspace = None # Name or ID of the workspace in which the report resides
 theme_type = None # Set this to 'customTheme' to get the custom theme. None defaults to the base theme
 
-rpt = ReportWrapper(report=report, workspace=workspace)
-theme = rpt.get_theme(theme_type=theme_type)
+with connect_report(report=report, workspace=workspace) as rpt:
+    theme = rpt.get_theme(theme_type=theme_type)
 theme
 ```
 
@@ -701,14 +701,14 @@ theme
 > [!NOTE]
 > This function requires the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format.
 ```python
-from sempy_labs.report import ReportWrapper
+from sempy_labs.report import connect_report
 
 report = '' # Name or ID of the report
 workspace = None # Name or ID of the workspace in which the report resides
 theme_file_path = "/lakehouse/default/Files/CY23SU09.json" # Enter the file path of the theme file
 
-rpt = ReportWrapper(report=report, workspace=workspace)
-rpt.set_theme(theme_file_path=theme_file_path)
+with connect_report(report=report, workspace=workspace,readonly=False) as rpt:
+    rpt.set_theme(theme_file_path=theme_file_path)
 ```
 
 ### [Move report to a different location](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html)
