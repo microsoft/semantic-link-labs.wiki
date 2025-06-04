@@ -86,6 +86,9 @@
 ## Side Quests
 * [Using semantic link (Labs) for repairing broken Power BI reports](https://sidequests.blog/2025/03/05/using-semantic-link-labs-for-repairing-broken-power-bi-reports/)
 
+## Data-Marc
+* [Automatically populate Data Agents with Semantic Model Synonyms](https://data-marc.com/2025/06/04/automatically-populate-data-agents-with-semantic-model-synonyms/)
+
 ## Microsoft
 * [Automate your migration to Microsoft Fabric capacities](https://www.microsoft.com/microsoft-fabric/blog/2024/12/02/automate-your-migration-to-microsoft-fabric-capacities/)
 * [Programmatically deploy Semantic Models and Reports via Semantic Link Labs](https://community.fabric.microsoft.com/t5/Power-BI-Community-Blog/Programmatically-deploy-Semantic-Models-and-Reports-via-Semantic/ba-p/4624464)
