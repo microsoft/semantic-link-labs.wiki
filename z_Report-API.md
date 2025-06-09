@@ -16,6 +16,14 @@ Programmatically interact with Power BI reports using Python classes that repres
   → [`PageCollection`](#pagecollection-class)  
 - `ReportFilters` (get)  
   → [`ReportFilterCollection`](#reportfiltercollection-class)
+- `CustomVisuals` (get)  
+  → [`CustomVisualCollection`](#customvisualcollection-class)
+- `ReportLevelMeasures` (get)  
+  → [`ReportLevelMeasureCollection`](#reportlevelmeasurecollection-class)
+- `Settings` (get)  
+  → [`ReportSetting`](#reportsetting-class)
+- `SlowDataSourceSettings` (get)  
+  → [`ReportSlowDataSourceSetting`](#reportslowdatasourcesetting-class)
 
 ---
 
