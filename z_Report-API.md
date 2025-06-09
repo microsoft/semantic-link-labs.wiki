@@ -10,6 +10,8 @@ Programmatically interact with Power BI reports using Python classes that repres
 ### Properties
 - `ObjectType` (get)  
   → `str`  
+- `FilePath` (get)  
+  → `str`  
 - `Name` (get)  
   → `str`  
 - `Pages` (get)  
