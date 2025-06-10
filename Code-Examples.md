@@ -1052,3 +1052,24 @@ with labs.service_principal_authentication(
 
     graph.send_mail(user=user, subject=subject, content_type=content_type, to_recipients=to_recipients, cc_recipients=cc_recipients, content=content)
 ```
+
+### [Refresh SQL Endpoint Metadata](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.refresh_sql_endpoint_metadata)
+```python
+import sempy_labs as labs
+
+item = 'MyLake' # Enter the name or ID of the Fabric item
+type = 'Lakehouse' # Enter the item type
+workspace = None # Enter the name or ID of the workspace
+
+# Example 1: Refresh the metadata of all tables
+tables = None # Enter the name of a table or a list of tables
+x = labs.refresh_sql_endpoint_metadata(item=item, type=type, workspace=workspace, tables=tables)
+display(x)
+
+# Example 2: Refresh the metadata of just specific tables
+tables = {
+   "dbo": ["DimDate", "DimGeography"], "sls": ["FactSales", "FactBudget"],
+}
+x = labs.refresh_sql_endpoint_metadata(item=item, type=type, workspace=workspace, tables=tables)
+display(x)
+```
