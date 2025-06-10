@@ -56,6 +56,48 @@ labs.create_vpax(
 )
 ```
 
+### [Format DAX Expressions](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.TOMWrapper.format_dax)
+```python
+from sempy_labs.tom import connect_semantic_model
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+
+# Example 1: This will format all DAX expressions in the semantic model (measures, calculated tables, calculated columns, calculation items, row level security)
+with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False) as tom:
+    tom.format_dax()
+
+# Example 2: This will format all the measures in the semantic model
+with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False) as tom:
+   for m in tom.all_measures():
+        tom.format_dax(object=m)
+
+# Example 3: This will format a single measure in the semantic model
+with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False) as tom:
+    m = tom.model.Tables['Sales'].Measures['Sales Amount']
+    tom.format_dax(object=m)
+
+# Example 4: This will format all calculated tables in the semantic model
+with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False) as tom:
+    for t in tom.all_calculated_tables():
+        tom.format_dax(object=t)
+
+# Example 5: This will format all calculated columns in the semantic model
+with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False) as tom:
+    for c in tom.all_calculated_columns():
+        tom.format_dax(object=c)
+
+# Example 6: This will format all calculation items in the semantic model
+with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False) as tom:
+    for ci in tom.all_calculation_items():
+        tom.format_dax(object=ci)
+
+# Example 7: This will format all row level security expressions in the semantic model
+with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False) as tom:
+    for tp in tom.all_rls():
+        tom.format_dax(object=tp)
+```
+
 ### [Translate a semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.translate_semantic_model)
 ```python
 import sempy_labs as labs
