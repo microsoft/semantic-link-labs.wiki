@@ -444,13 +444,16 @@ role_name = '' # Enter the name of the role to add to the model
 
 with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False) as tom:
 
-    # Add the role
+    # Add a role
     tom.add_role(role_name=role_name, model_permission='Reader')
 
-    # Add members to the role
-    tom.add_role_member(role_name=role_name, member=['abc@mail.com', 'def@mail.com', 'ghi@mail.com'])
+    # Add members to a role (users)
+    tom.add_role_member(role_name=role_name, member=['abc@mail.com', 'def@mail.com', 'ghi@mail.com'], role_member_type='User')
 
-    # Add row level security to the role
+    # Add members to a role (groups)
+    tom.add_role_member(role_name=role_name, member=['mygroup@mail.com'], role_member_type='Group')
+
+    # Add row level security to a role
     tom.set_rls(role_name=role_name, table_name='Product', filter_expression="'Product'[Class]='M'")
     tom.set_rls(role_name=role_name, table_name='Geography', filter_expression="'Geography'[Country]='United States'")
 ```
