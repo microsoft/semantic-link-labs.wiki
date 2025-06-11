@@ -447,12 +447,12 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False
     # Add the role
     tom.add_role(role_name=role_name, model_permission='Reader')
 
-   # Add members to the role
-   tom.add_role_member(role_name=role_name, member=['abc@mail.com', 'def@mail.com', 'ghi@mail.com'])
+    # Add members to the role
+    tom.add_role_member(role_name=role_name, member=['abc@mail.com', 'def@mail.com', 'ghi@mail.com'])
 
-   # Add row level security to the role
-   tom.set_rls(role_name=role_name, table_name='Product', filter_expression="'Product'[Class]='M'")
-   tom.set_rls(role_name=role_name, table_name='Geography', filter_expression="'Geography'[Country]='United States'")
+    # Add row level security to the role
+    tom.set_rls(role_name=role_name, table_name='Product', filter_expression="'Product'[Class]='M'")
+    tom.set_rls(role_name=role_name, table_name='Geography', filter_expression="'Geography'[Country]='United States'")
 ```
 
 
