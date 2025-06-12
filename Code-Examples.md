@@ -1065,7 +1065,7 @@ type = 'Lakehouse' # Enter the item type
 workspace = None # Enter the name or ID of the workspace
 
 # Example 1: Refresh the metadata of all tables
-tables = None # Enter the name of a table or a list of tables
+tables = None
 x = labs.refresh_sql_endpoint_metadata(item=item, type=type, workspace=workspace, tables=tables)
 display(x)
 
