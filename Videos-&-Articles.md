@@ -92,7 +92,9 @@
 
 ## Tabular Editor
 * [Tabular Editor Learn: Notebooks, Semantic Link, and semantic-link-labs](https://learn.tabulareditor.com/notebookcourse)
-* [[Introducing notebooks for Power BI people: simple introduction](https://tabulareditor.com/blog/introducing-notebooks-for-power-bi-people)](https://tabulareditor.com/blog/introducing-notebooks-for-power-bi-people)
+* [Introducing notebooks for Power BI people: simple introduction](https://tabulareditor.com/blog/introducing-notebooks-for-power-bi-people)](https://tabulareditor.com/blog/introducing-notebooks-for-power-bi-people)
+* [TMDL scripts, notebooks, and Tabular Editor: tools that help you scale](https://tabulareditor.com/blog/tmdl-scripts-notebooks-and-tabular-editor-tools-that-help-you-scale)
+* [TMDL scripts, notebooks, and Tabular Editor: how does it all fit together?](https://tabulareditor.com/blog/tmdl-scripts-notebooks-and-tabular-editor-how-does-it-all-fit-together)
 
 ## Microsoft
 * [Automate your migration to Microsoft Fabric capacities](https://www.microsoft.com/microsoft-fabric/blog/2024/12/02/automate-your-migration-to-microsoft-fabric-capacities/)
