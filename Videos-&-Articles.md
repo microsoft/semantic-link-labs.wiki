@@ -18,11 +18,8 @@
 ## Microsoft Fabric Semantic Link Labs (in French)
 [![Microsoft Fabric Semantic Link Labs](https://img.youtube.com/vi/e2_k_8yWiHI/0.jpg)](https://www.youtube.com/watch?v=e2_k_8yWiHI)
 
-## Explicit Measures Podcast: Semantic Link Labs & Updates
-[![Explicit Measures Podcast: Semantic Link Labs & Updates](https://img.youtube.com/vi/bOVBPAk-d24/0.jpg)](https://www.youtube.com/watch?v=bOVBPAk-d24)
-
-## How to use Semantic Link Labs Introduction - Quick Tips
-[![How to use Semantic Link Labs Introduction - Quick Tips](https://img.youtube.com/vi/KmgE5u42h1c/0.jpg)](https://www.youtube.com/watch?v=KmgE5u42h1c)
+## Microsoft Fabric Semantic Link Labs - Episode 2 (in French)
+[![Microsoft Fabric Semantic Link Labs - Episode 2](https://img.youtube.com/vi/rVIciNVYluU/0.jpg)](https://www.youtube.com/watch?v=rVIciNVYluU)
 
 ## Figuring out Fabric: Semantic Link and Semantic Link Labs
 [![Figuring out Fabric: Semantic Link and Semantic Link Labs](https://img.youtube.com/vi/KfmEQ1QaZnk/0.jpg)](https://www.youtube.com/watch?v=KfmEQ1QaZnk)
@@ -30,15 +27,26 @@
 ## Semantic Link/Labs Overview (in Portuguese)
 [![Semantic Link/Labs Overview (in Portuguese)](https://img.youtube.com/vi/laLB-j8yf2w/0.jpg)](https://www.youtube.com/watch?v=laLB-j8yf2w)
 
+## Explicit Measures Podcast: Semantic Link Labs & Updates
+[![Explicit Measures Podcast: Semantic Link Labs & Updates](https://img.youtube.com/vi/bOVBPAk-d24/0.jpg)](https://www.youtube.com/watch?v=bOVBPAk-d24)
+
+## How to use Semantic Link Labs Introduction - Quick Tips
+[![How to use Semantic Link Labs Introduction - Quick Tips](https://img.youtube.com/vi/KmgE5u42h1c/0.jpg)](https://www.youtube.com/watch?v=KmgE5u42h1c)
+
 ## DAX queries in EXCEL - Quick Tips
 [![DAX queries in EXCEL - Quick Tips](https://img.youtube.com/vi/FKMXG0Oga0Q/0.jpg)](https://www.youtube.com/watch?v=FKMXG0Oga0Q)
 
 ## DAX Query View URL Generation - Quick Tips
 [![DAX Query View URL Generation - Quick Tips](https://img.youtube.com/vi/ZgLGvsXNXks/0.jpg)](https://www.youtube.com/watch?v=ZgLGvsXNXks)
 
-## Microsoft Fabric Semantic Link Labs - Episode 2 (in French)
-[![Microsoft Fabric Semantic Link Labs - Episode 2](https://img.youtube.com/vi/rVIciNVYluU/0.jpg)](https://www.youtube.com/watch?v=rVIciNVYluU)
+## Find and Filter Items from Fabric and Power BI
+[![Find and Filter Items from Fabric and Power BI](https://img.youtube.com/vi/zR2ax4Fjytk/0.jpg)](https://www.youtube.com/watch?v=zR2ax4Fjytk) 
 
+## Create Delta Tables in Semantic Link Labs - Quick Tips
+[![Create Delta Tables in Semantic Link Labs - Quick Tips](https://img.youtube.com/vi/IUsGE4pS9VU/0.jpg)](https://www.youtube.com/watch?v=IUsGE4pS9VU)
+
+## SQL Queries in Semantic Link Labs - Quick Tips
+[![SQL Queries in Semantic Link Labs - Quick Tips](https://img.youtube.com/vi/MQmdwiAuXHg/0.jpg)](https://www.youtube.com/watch?v=MQmdwiAuXHg)
 
 ## Misc Videos (not on YouTube)
 * [Semantic Link & Labs with Jason Romans](https://www.linkedin.com/video/live/urn:li:ugcPost:7270789234452492289)
