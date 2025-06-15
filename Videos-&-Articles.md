@@ -53,6 +53,7 @@
 * [ICYMI: Fabric List Connections API In Now Live And Available In Semantic Link Labs](https://fabric.guru/icymi-fabric-list-connections-api-in-now-live-and-available-in-semantic-link-labs)
 * [Email Semantic Model BPA Report Using Semantic Link Labs](https://fabric.guru/email-semantic-model-bpa-report-using-semantic-link-labs)
 * [Bulk Copy Semantic Model Objects and Properties Across Models Using Semantic Link Labs](https://fabric.guru/bulk-copy-semantic-model-objects-and-properties-across-models-using-semantic-link-labs)
+* [Quick Test: Finding Power BI Report Pages With Errors Using Semantic Link Labs and LLM](https://fabric.guru/quick-test-finding-power-bi-report-pages-with-errors-using-semantic-link-labs-and-llm?showSharer=true)
 
 ## Data Goblins
 * [Recover reports or models that you can't download](https://data-goblins.com/power-bi/cant-download-pbix)
@@ -89,6 +90,9 @@
 ## Data-Marc
 * [Automatically populate Data Agents with Semantic Model Synonyms](https://data-marc.com/2025/06/04/automatically-populate-data-agents-with-semantic-model-synonyms/)
 
+## Tabular Editor
+[Tabular Editor Learn: Notebooks, Semantic Link, and semantic-link-labs](https://learn.tabulareditor.com/notebookcourse)
+
 ## Microsoft
 * [Automate your migration to Microsoft Fabric capacities](https://www.microsoft.com/microsoft-fabric/blog/2024/12/02/automate-your-migration-to-microsoft-fabric-capacities/)
 * [Programmatically deploy Semantic Models and Reports via Semantic Link Labs](https://community.fabric.microsoft.com/t5/Power-BI-Community-Blog/Programmatically-deploy-Semantic-Models-and-Reports-via-Semantic/ba-p/4624464)
@@ -105,4 +109,5 @@
 * [🚀 Automating Power BI Semantic Model Backups: A Real-World Journey](https://www.linkedin.com/pulse/automating-power-bi-semantic-model-backups-real-world-carlos-cantu-mckdc/?trackingId=YtAIA8bfSEava9b5JlQqNg%3D%3D)
 * [Building a Best Practice Analyzer for Power BI Semantic Models with Fabric Notebooks](https://www.linkedin.com/pulse/building-best-practice-analyzer-power-bi-semantic-models-ljunggren-asj7f)
 * [TMDL scripts, notebooks, and Tabular Editor: tools that help you scale](https://tabulareditor.com/blog/tmdl-scripts-notebooks-and-tabular-editor-tools-that-help-you-scale)
+* [𝗙𝗿𝗼𝗺 𝗠𝗮𝗻𝘂𝗮𝗹 𝗟𝗮𝗯𝗼𝗿 𝘁𝗼 𝗢𝗻𝗲-𝗟𝗶𝗻𝗲 𝗔𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝗼𝗻: 𝗛𝗼𝘄 𝗦𝗲𝗺𝗮𝗻𝘁𝗶𝗰 𝗟𝗶𝗻𝗸 𝗟𝗮𝗯𝘀 𝗶𝘀 𝗧𝗿𝗮𝗻𝘀𝗳𝗼𝗿𝗺𝗶𝗻𝗴 𝗣𝗼𝘄𝗲𝗿 𝗕𝗜 𝗚𝗼𝘃𝗲𝗿𝗻𝗮𝗻𝗰𝗲](https://www.linkedin.com/posts/sulaimanahmed_semantic-link-labs-activity-7338948773693296640-pIrM?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAFqnaQBie8be18DGeQ6-7YndR9QU09Y6mg)
 
