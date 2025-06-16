@@ -121,4 +121,4 @@
 * [Building a Best Practice Analyzer for Power BI Semantic Models with Fabric Notebooks](https://www.linkedin.com/pulse/building-best-practice-analyzer-power-bi-semantic-models-ljunggren-asj7f)
 * [TMDL scripts, notebooks, and Tabular Editor: tools that help you scale](https://tabulareditor.com/blog/tmdl-scripts-notebooks-and-tabular-editor-tools-that-help-you-scale)
 * [𝗙𝗿𝗼𝗺 𝗠𝗮𝗻𝘂𝗮𝗹 𝗟𝗮𝗯𝗼𝗿 𝘁𝗼 𝗢𝗻𝗲-𝗟𝗶𝗻𝗲 𝗔𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝗼𝗻: 𝗛𝗼𝘄 𝗦𝗲𝗺𝗮𝗻𝘁𝗶𝗰 𝗟𝗶𝗻𝗸 𝗟𝗮𝗯𝘀 𝗶𝘀 𝗧𝗿𝗮𝗻𝘀𝗳𝗼𝗿𝗺𝗶𝗻𝗴 𝗣𝗼𝘄𝗲𝗿 𝗕𝗜 𝗚𝗼𝘃𝗲𝗿𝗻𝗮𝗻𝗰𝗲](https://www.linkedin.com/posts/sulaimanahmed_semantic-link-labs-activity-7338948773693296640-pIrM?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAFqnaQBie8be18DGeQ6-7YndR9QU09Y6mg)
-
+* [Get Power BI Report Viewing History using Semantic Link Labs](https://datasavvy.me/2025/06/16/get-power-bi-report-viewing-history-using-semantic-link-labs)
