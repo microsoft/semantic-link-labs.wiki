@@ -2,10 +2,10 @@
 Semantic Link + Semantic Link Labs unite an unprecedented amount of capabilities for Power BI / Fabric admins & developers into a single tool. Furthermore, these capabilities can be harnessed in unison, providing literally endless possibilities. Here is a list of some of the primary features available. Much of the library focuses on semantic models and reports but there are quite a few features available for other Fabric items as well. For a more comprehensive list of scenarios, see the [Featured Scenarios](https://github.com/microsoft/semantic-link-labs#featured-scenarios).
 
 * [Model Best Practice Analyzer](https://github.com/microsoft/semantic-link-labs/wiki/Code-Examples#model-best-practice-analyzer)
-* [View, edit model metadata via the Tabular Object Model (TOM)](https://github.com/microsoft/semantic-link-labs/wiki/Code-Examples#tabular-object-model-tom)
+* [View & edit model metadata via the Tabular Object Model (TOM)](https://github.com/microsoft/semantic-link-labs/wiki/Code-Examples#tabular-object-model-tom)
 * [Vertipaq Analyzer](https://github.com/microsoft/semantic-link-labs/wiki/Code-Examples#vertipaq-analyzer)
 * [Report Best Practice Analyzer](https://github.com/microsoft/semantic-link-labs/wiki/Code-Examples#report-best-practice-analyzer)
-* [View, edit report metadata via the ReportWrapper](https://github.com/microsoft/semantic-link-labs/wiki/Code-Examples#view-report-metadata)
+* [View & edit report metadata via the ReportWrapper](https://github.com/microsoft/semantic-link-labs/wiki/Code-Examples#view-report-metadata)
 * Run [DAX](https://learn.microsoft.com/python/api/semantic-link-sempy/sempy.fabric?view=semantic-link-python#sempy-fabric-evaluate-dax), [DMV](https://learn.microsoft.com/python/api/semantic-link-sempy/sempy.fabric?view=semantic-link-python#sempy-fabric-evaluate-dax), [XMLA](https://learn.microsoft.com/python/api/semantic-link-sempy/sempy.fabric?view=semantic-link-python#sempy-fabric-execute-xmla), or [TMSL](https://learn.microsoft.com/python/api/semantic-link-sempy/sempy.fabric?view=semantic-link-python#sempy-fabric-execute-tmsl) against a semantic model
 * [Run traces against semantic models](https://learn.microsoft.com/en-us/python/api/semantic-link-sempy/sempy.fabric.trace?view=semantic-link-python)
 * Easy access to Power BI, Fabric, Azure, Microsoft Graph APIs
