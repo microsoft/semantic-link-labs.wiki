@@ -1070,6 +1070,51 @@ new_dataflow_workspace = None # The workspace name or ID in which the dataflow w
 labs.upgrade_dataflow(dataflow=dataflow, workspace=workspace, new_dataflow_name=new_dataflow_name, new_dataflow_workspace=new_dataflow_workspace)
 ```
 
+# Capacities
+### [Suspend a Fabric capacity](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.suspend_fabric_capacity)
+```python
+import sempy_labs as labs
+
+key_vault_uri = '' # Enter your key vault URI
+key_vault_tenant_id = '' # Enter the key vault key to the secret storing your Tenant ID
+key_vault_client_id = '' # Enter the key vault key to the secret storing your Client ID (Application ID)
+key_vault_client_secret = '' # Enter the key vault key to the secret storing your Client Secret
+
+capacity_name = '' # Enter the name of the Fabric capacity
+azure_subscription_id = '' # Enter the Azure Subscription ID
+resource_group = '' # Enter the resource group name
+
+with labs.service_principal_authentication(
+    key_vault_uri=key_vault_uri, 
+    key_vault_tenant_id=key_vault_tenant_id,
+    key_vault_client_id=key_vault_client_id,
+    key_vault_client_secret=key_vault_client_secret):
+
+    labs.suspend_fabric_capacity(capacity_name=capacity_name, azure_subscription_id=azure_subscription_id, resource_group=resource_group)
+```
+
+### [Resume a Fabric capacity](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.resume_fabric_capacity)
+```python
+import sempy_labs as labs
+
+key_vault_uri = '' # Enter your key vault URI
+key_vault_tenant_id = '' # Enter the key vault key to the secret storing your Tenant ID
+key_vault_client_id = '' # Enter the key vault key to the secret storing your Client ID (Application ID)
+key_vault_client_secret = '' # Enter the key vault key to the secret storing your Client Secret
+
+capacity_name = '' # Enter the name of the Fabric capacity
+azure_subscription_id = '' # Enter the Azure Subscription ID
+resource_group = '' # Enter the resource group name
+
+with labs.service_principal_authentication(
+    key_vault_uri=key_vault_uri, 
+    key_vault_tenant_id=key_vault_tenant_id,
+    key_vault_client_id=key_vault_client_id,
+    key_vault_client_secret=key_vault_client_secret):
+
+    labs.resume_fabric_capacity(capacity_name=capacity_name, azure_subscription_id=azure_subscription_id, resource_group=resource_group)
+```
+
 # Themes
 ### [List organizational themes](https://semantic-link-labs.readthedocs.io/en/latest/sempy_labs.theme.html#sempy_labs.theme.list_org_themes)
 ```python
