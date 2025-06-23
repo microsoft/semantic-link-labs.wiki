@@ -458,6 +458,26 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False
     tom.set_rls(role_name=role_name, table_name='Geography', filter_expression="'Geography'[Country]='United States'")
 ```
 
+### Set object level security (OLS)
+```python
+from sempy_labs.tom import connect_semantic_model
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+role_name = '' # Enter the name of the role to add to the model
+table_name = '' # Enter the name of the table to secure
+column_name = '' # Enter the name of the column to secure. If set to None, will secure the table
+permission = "None" # Enter the permission level ("Default", "None", "Read")
+
+with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False) as tom:
+
+    # Example 1: Set OLS on a table
+    tom.set_ols(role_name=role_name, table_name=table_name, column_name=None, permission=permission)
+ 
+    # Example 2: Set OLS on a column
+    tom.set_ols(role_name=role_name, table_name=table_name, column_name=column_name, permission=permission)
+```
+
 ### [Set a synonym](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.TOMWrapper.set_synonym)
 ```python
 from sempy_labs.tom import connect_semantic_model
