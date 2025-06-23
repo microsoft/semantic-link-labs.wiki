@@ -1051,6 +1051,21 @@ new_dataflow_workspace = None # The workspace name or ID in which the dataflow w
 labs.upgrade_dataflow(dataflow=dataflow, workspace=workspace, new_dataflow_name=new_dataflow_name, new_dataflow_workspace=new_dataflow_workspace)
 ```
 
+# Themes
+### [List organizational themes](https://semantic-link-labs.readthedocs.io/en/latest/sempy_labs.theme.html#sempy_labs.theme.list_org_themes)
+```python
+from sempy_labs import theme
+df = theme.list_org_themes()
+display(df)
+```
+
+### [Get an organization theme's JSON](https://semantic-link-labs.readthedocs.io/en/latest/sempy_labs.theme.html#sempy_labs.theme.get_org_theme_json)
+```python
+from sempy_labs import theme
+theme_json = theme.get_org_theme_json(theme='MyTheme')
+theme_json
+```
+
 # Misc
 ### [Save a dataframe as a delta table](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.save_as_delta_table)
 ```python
