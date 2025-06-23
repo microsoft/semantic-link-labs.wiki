@@ -458,7 +458,7 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False
     tom.set_rls(role_name=role_name, table_name='Geography', filter_expression="'Geography'[Country]='United States'")
 ```
 
-### Set a synonym
+### [Set a synonym](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.TOMWrapper.set_synonym)
 ```python
 from sempy_labs.tom import connect_semantic_model
 
