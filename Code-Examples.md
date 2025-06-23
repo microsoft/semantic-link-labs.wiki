@@ -1016,6 +1016,29 @@ display(df)
  """
 ```
 
+# Dataflows
+### [List dataflows](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.list_dataflows)
+```python
+import sempy_labs as labs
+
+workspace = None
+
+df = labs.list_dataflows(workspace=workspace)
+display(df)
+```
+
+### [Upgrade a dataflow to Gen2 CI/CD](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.upgrade_dataflow)
+```python
+import sempy_labs as labs
+
+dataflow = '' # The name or ID of the dataflow to upgrade
+workspace = None # The name or ID of the workspace in which the dataflow resides
+new_dataflow_name = '' # The name of the new dataflow to be created
+new_dataflow_workspace = None # The workspace name or ID in which the dataflow will be created
+
+labs.upgrade_dataflow(dataflow=dataflow, workspace=workspace, new_dataflow_name=new_dataflow_name, new_dataflow_workspace=new_dataflow_workspace)
+```
+
 # Misc
 ### [Save a dataframe as a delta table](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.save_as_delta_table)
 ```python
