@@ -458,6 +458,25 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False
     tom.set_rls(role_name=role_name, table_name='Geography', filter_expression="'Geography'[Country]='United States'")
 ```
 
+### Set a synonym
+```python
+from sempy_labs.tom import connect_semantic_model
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+culture = 'en-US' # Enter the name of the culture
+synonym_name = '' # Enter the name of the synonym
+
+with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False) as tom:
+    # Example 1: Table
+    tom.set_synonym(culture=culture, synonym_name=synonym_name, object=tom.model.Tables['Sales'])
+
+    # Example 2: Measure
+    tom.set_synonym(culture=culture, synonym_name=synonym_name, object=tom.model.Tables['Sales'].Measures['Sales Amount'])
+
+    # Example 3: Column
+    tom.set_synonym(culture=culture, synonym_name=synonym_name, object=tom.model.Tables['Geography'].Columns['Country'])
+```
 
 ## Direct Lake
 ### [Update the connection of a Direct Lake semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.directlake.html#sempy_labs.directlake.update_direct_lake_model_connection)
