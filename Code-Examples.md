@@ -434,7 +434,7 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False
     tom.model.Expressions[parameter_name].Expression = m_expression
 ```
 
-### Set roles, members and row level security (RLS)
+### [Set roles, members and row level security (RLS)](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.TOMWrapper.set_rls)
 ```python
 from sempy_labs.tom import connect_semantic_model
 
@@ -458,7 +458,7 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False
     tom.set_rls(role_name=role_name, table_name='Geography', filter_expression="'Geography'[Country]='United States'")
 ```
 
-### Set object level security (OLS)
+### [Set object level security (OLS)](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.TOMWrapper.set_ols)
 ```python
 from sempy_labs.tom import connect_semantic_model
 
