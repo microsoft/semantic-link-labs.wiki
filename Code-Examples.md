@@ -747,13 +747,25 @@ theme
 > This function requires the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format.
 ```python
 from sempy_labs.report import connect_report
+from sempy_labs import theme
 
 report = '' # Name or ID of the report
 workspace = None # Name or ID of the workspace in which the report resides
-theme_file_path = "/lakehouse/default/Files/CY23SU09.json" # Enter the file path of the theme file
 
+# Example 1: Theme file path from the default lakehouse
+theme_file_path = "/lakehouse/default/Files/CY23SU09.json"
 with connect_report(report=report, workspace=workspace,readonly=False) as rpt:
     rpt.set_theme(theme_file_path=theme_file_path)
+
+# Example 2: Theme file path from GitHub
+theme_file_path = "https://github.com/PowerBiDevCamp/FabricUserApiDemo/blob/main/FabricUserApiDemo/DefinitionTemplates/Shared/Reports/StaticResources/SharedResources/BaseThemes/CY23SU08.json"
+with connect_report(report=report, workspace=workspace,readonly=False) as rpt:
+    rpt.set_theme(theme_file_path=theme_file_path)
+
+# Example 3: Use an org theme
+theme_json = theme.get_org_theme_json(theme='MyTheme')
+with connect_report(report=report, workspace=workspace,readonly=False) as rpt:
+    rpt.set_theme(theme_json=theme_json)
 ```
 
 ### [Move report to a different location](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html)
