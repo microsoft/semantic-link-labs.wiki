@@ -755,16 +755,17 @@ workspace = None # Name or ID of the workspace in which the report resides
 
 with connect_report(report=report, workspace=workspace) as rpt:
 
-    rpt.list_pages()
-    #rpt.list_visuals()
-    #rpt.list_custom_visuals()
-    #rpt.list_report_filters()
-    #rpt.list_page_filters()
-    #rpt.list_visual_filters()
-    #rpt.list_visual_objects()
-    #rpt.list_bookmarks()
-    #rpt.list_report_level_measures()
-    #rpt.list_semantic_model_objects()
+    df = rpt.list_pages()
+    #df = rpt.list_visuals()
+    #df = rpt.list_custom_visuals()
+    #df = rpt.list_report_filters()
+    #df = rpt.list_page_filters()
+    #df = rpt.list_visual_filters()
+    #df = rpt.list_visual_objects()
+    #df = rpt.list_bookmarks()
+    #df = rpt.list_report_level_measures()
+    #df = rpt.list_semantic_model_objects()
+df
 ```
 
 ### [Get the theme from a report](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.ReportWrapper.get_theme)
