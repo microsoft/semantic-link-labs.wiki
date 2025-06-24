@@ -62,6 +62,7 @@
 * [Email Semantic Model BPA Report Using Semantic Link Labs](https://fabric.guru/email-semantic-model-bpa-report-using-semantic-link-labs)
 * [Bulk Copy Semantic Model Objects and Properties Across Models Using Semantic Link Labs](https://fabric.guru/bulk-copy-semantic-model-objects-and-properties-across-models-using-semantic-link-labs)
 * [Quick Test: Finding Power BI Report Pages With Errors Using Semantic Link Labs and LLM](https://fabric.guru/quick-test-finding-power-bi-report-pages-with-errors-using-semantic-link-labs-and-llm?showSharer=true)
+* [Programmatically Apply Organizational Theme To Multiple Power BI Reports Using Semantic Link Labs](https://fabric.guru/programmatically-apply-organizational-theme-to-multiple-power-bi-reports-using-semantic-link-labs)
 
 ## Data Goblins
 * [Recover reports or models that you can't download](https://data-goblins.com/power-bi/cant-download-pbix)
