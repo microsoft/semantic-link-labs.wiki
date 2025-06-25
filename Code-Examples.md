@@ -1080,6 +1080,17 @@ df = labs.list_dataflows(workspace=workspace)
 display(df)
 ```
 
+### [Get dataflow definition](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.get_dataflow_definition)
+```python
+import sempy_labs as labs
+
+dataflow = '' # Enter the name or ID of the dataflow
+workspace = None # Enter the name or ID of the workspace
+
+x = labs.get_dataflow_definition(dataflow=dataflow, workspace=workspace, decode=True)
+x
+```
+
 ### [Upgrade a dataflow to Gen2 CI/CD](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.upgrade_dataflow)
 ```python
 import sempy_labs as labs
