@@ -15,9 +15,9 @@ Programmatically interact with Power BI reports using Python classes that repres
 - `Name` (get)  
   → `str`  
 - `Pages` (get)  
-  → [`PageCollection`](#pagecollection-class)  
+  → [`PageCollection`](#pagecollection)  
 - `Filters` (get)  
-  → [`ReportFilterCollection`](#reportfiltercollection-class)
+  → [`ReportFilterCollection`](#reportfiltercollection)
 - `CustomVisuals` (get)  
   → [`CustomVisualCollection`](#customvisualcollection-class)
 - `ReportLevelMeasures` (get)  
