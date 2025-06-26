@@ -16,17 +16,18 @@ Programmatically interact with Power BI reports using Python classes that repres
   → `str`  
 - `Pages` (get)  
   → [`PageCollection`](#pagecollection-class)  
-- `ReportFilters` (get)  
+- `Filters` (get)  
   → [`ReportFilterCollection`](#reportfiltercollection-class)
 - `CustomVisuals` (get)  
   → [`CustomVisualCollection`](#customvisualcollection-class)
 - `ReportLevelMeasures` (get)  
   → [`ReportLevelMeasureCollection`](#reportlevelmeasurecollection-class)
+- `Bookmarks` (get)  
+  → [`BookmarkCollection`](#bookmarkcollection-class)
 - `Settings` (get)  
   → [`ReportSetting`](#reportsetting-class)
 - `SlowDataSourceSettings` (get)  
   → [`ReportSlowDataSourceSetting`](#reportslowdatasourcesetting-class)
-
 ---
 
 ## [`Page`](#page-class) Class
@@ -54,11 +55,16 @@ Programmatically interact with Power BI reports using Python classes that repres
   → `int`
 - `URL` (get)  
   → `str`
-- `PageFilters` (get)  
+- `Metadata` (get)  
+  → `dict`
+- `Filters` (get)  
   → [`PageFilterCollection`](#pagefiltercollection-class)
 - `Visuals` (get)  
   → [`VisualCollection`](#visualcollection-class)
-
+- `CanvasBackground` (get)  
+  → [`Color`](#color-class)
+- `Wallpaper` (get)  
+  → [`Color`](#color-class)
 ---
 
 ## [`Visual`](#visual-class) Class
