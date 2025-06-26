@@ -121,9 +121,9 @@ Programmatically interact with Power BI reports using Python classes that repres
 - `AltText` (get, set)  
   → `str`
 - `Title` (get)  
-  → [`TitleObject`](#titleobject-class)
+  → [`Title`](#title-class)
 - `SubTitle` (get)  
-  → [`TitleObject`](#titleobject-class)
+  → [`Title`](#title-class)
 - `Mobile` (get)  
   → [`Mobile`](#mobile-class)
 - `Sparkline` (get)  
@@ -171,7 +171,7 @@ Programmatically interact with Power BI reports using Python classes that repres
 
 ---
 
-## [`TitleObject`](#titleobject-class) Class
+## [`Title`](#title-class) Class
 
 ### Properties
 - `Text` (get, set)  
