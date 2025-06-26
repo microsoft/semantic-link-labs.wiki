@@ -329,6 +329,18 @@ Programmatically interact with Power BI reports using Python classes that repres
 - `IsImplicitMeasure` (get)  
   → `bool`
 
+## [`ReportSetting`](#reportsetting-class) Class
+
+### Properties
+- `HideVisualContainerHeader` (get, set)  
+  → `bool`
+
+## [`ReportSlowDataSourceSetting`](#reportslowdatasourcesetting-class) Class
+
+### Properties
+- `IsCrossHighlightingDisabled` (get, set)  
+  → `bool`
+
 ## [`PageCollection`](#pagecollection-class) Class
 
 - A collection of `Page` objects.
