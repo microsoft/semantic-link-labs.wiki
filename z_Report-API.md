@@ -92,6 +92,10 @@ Programmatically interact with Power BI reports using Python classes that repres
   → `str`
 - `DisplayType` (get)  
   → `str`
+- `ParentGroupName` (get)  
+  → `str`
+- `Metadata` (get)  
+  → `str`
 - `IsHidden` (get, set)  
   → `bool`
 - `ShowItemsWithNoData` (get, set)  
@@ -120,7 +124,20 @@ Programmatically interact with Power BI reports using Python classes that repres
   → [`TitleObject`](#titleobject-class)
 - `SubTitle` (get)  
   → [`TitleObject`](#titleobject-class)
-
+- `Mobile` (get)  
+  → [`Mobile`](#mobile-class)
+- `Sparkline` (get)  
+  → [`Sparkline`](#sparkline-class)
+- `Filters` (get)  
+  → [`VisualFilterCollection`](#visualfiltercollection-class)
+- `Background` (get)  
+  → [`Color`](#color-class)
+- `Border` (get)  
+  → [`BorderObject`](#borderobject-class)
+- `Shadow` (get)  
+  → [`ShadowObject`](#shadowobject-class)
+- `HeaderIcons` (get)  
+  → [`HeaderIconsObject`](#headericonsobject-class)
 ---
 
 ## [`CustomVisual`](#customvisual-class) Class
