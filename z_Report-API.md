@@ -17,17 +17,17 @@ Programmatically interact with Power BI reports using Python classes that repres
 - `Pages` (get)  
   → [`PageCollection`](#pagecollection-class)  
 - `Filters` (get)  
-  → [`ReportFilterCollection`](#reportfiltercollection)
+  → [`ReportFilterCollection`](#reportfiltercollection-class)
 - `CustomVisuals` (get)  
-  → [`CustomVisualCollection`](#customvisualcollection)
+  → [`CustomVisualCollection`](#customvisualcollection-class)
 - `ReportLevelMeasures` (get)  
-  → [`ReportLevelMeasureCollection`](#reportlevelmeasurecollection)
+  → [`ReportLevelMeasureCollection`](#reportlevelmeasurecollection-class)
 - `Bookmarks` (get)  
-  → [`BookmarkCollection`](#bookmarkcollection)
+  → [`BookmarkCollection`](#bookmarkcollection-class)
 - `Settings` (get)  
-  → [`ReportSetting`](#reportsetting)
+  → [`ReportSetting`](#reportsetting-class)
 - `SlowDataSourceSettings` (get)  
-  → [`ReportSlowDataSourceSetting`](#reportslowdatasourcesetting)
+  → [`ReportSlowDataSourceSetting`](#reportslowdatasourcesetting-class)
 ---
 
 ## [`Page`](#page-class) Class
@@ -227,6 +227,15 @@ Programmatically interact with Power BI reports using Python classes that repres
   ```
 ---
 
+
+## [`Color`](#color-class) Class
+
+- ...
+
+## [`Mobile`](#mobile-class) Class
+
+- ...
+
 ## [`PageCollection`](#pagecollection-class) Class
 
 - A collection of `Page` objects.
@@ -250,3 +259,4 @@ Programmatically interact with Power BI reports using Python classes that repres
 ## [`PageFilterCollection`](#pagefiltercollection-class) Class
 
 - A collection of `PageFilter` objects.
+
