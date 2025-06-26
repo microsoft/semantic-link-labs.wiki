@@ -133,11 +133,11 @@ Programmatically interact with Power BI reports using Python classes that repres
 - `Background` (get)  
   → [`Color`](#color-class)
 - `Border` (get)  
-  → [`BorderObject`](#borderobject-class)
+  → [`Border`](#border-class)
 - `Shadow` (get)  
-  → [`ShadowObject`](#shadowobject-class)
+  → [`Shadow`](#shadow-class)
 - `HeaderIcons` (get)  
-  → [`HeaderIconsObject`](#headericonsobject-class)
+  → [`HeaderIcons`](#headericons-class)
 ---
 
 ## [`CustomVisual`](#customvisual-class) Class
@@ -249,6 +249,19 @@ Programmatically interact with Power BI reports using Python classes that repres
 - `set_theme_color`
 ---
 
+## [`Border`](#border-class) Class
+
+### Properties
+- `Show` (get, set)  
+  → `bool`
+- `Color` (get)  
+  → [`SimpleColor`](#simplecolor-class)
+- `RoundedCorners` (get, set)  
+  → `int`
+- `Width` (get, set)  
+  → `int`
+---
+
 ## [`Mobile`](#mobile-class) Class
 
 ### Properties
@@ -268,6 +281,45 @@ Programmatically interact with Power BI reports using Python classes that repres
   → `int`
 - `TabOrder` (get, set)  
   → `int`
+---
+
+## [`Filter`](#filter-class) Class
+
+### Properties
+- `ObjectType` (get)  
+  → `str`
+- `FilePath` (get)  
+  → `str`
+- `Name` (get)  
+  → `str`
+- `Ordinal` (get)  
+  → `str`
+- `HowCreated` (get)  
+  → `str`
+- `IsLocked` (get)  
+  → `bool`
+- `IsHidden` (get)  
+  → `bool`
+- `Type` (get)  
+  → `str`
+- `IsUsed` (get)  
+  → `bool`
+- `IsInvertedSelectionMode` (get)  
+  → `bool`
+- `Field` (get)  
+  → [`Field`](#field-class) 
+
+## [`Field`](#field-class) Class
+
+### Properties
+- `TableName` (get)  
+  → `str`
+- `ObjectName` (get)  
+  → `str`
+- `ObjectType` (get)  
+  → `str`
+- `IsImplicitMeasure` (get)  
+  → `bool`
 
 ## [`PageCollection`](#pagecollection-class) Class
 
@@ -291,5 +343,35 @@ Programmatically interact with Power BI reports using Python classes that repres
 
 ## [`PageFilterCollection`](#pagefiltercollection-class) Class
 
-- A collection of `PageFilter` objects.
+### Properties
+- `Count` (get)  
+  → `int`
+
+## [`ReportLevelMeasure`](#reportlevelmeasure-class) Class
+
+### Properties
+- `ObjectType` (get)  
+  → `str`
+- `TableName` (get)  
+  → `str`
+- `MeasureName` (get)  
+  → `str`
+- `Expression` (get)  
+  → `str`
+- `FormatString` (get)  
+  → `str`
+- `Description` (get)  
+  → `str`
+- `DataCategory` (get)  
+  → `str`
+- `IsHidden` (get)  
+  → `bool`
+- `DisplayFolder` (get)  
+  → `str`
+
+## [`ReportLevelMeasureCollection`](#reportlevelmeasurecollection-class) Class
+
+### Properties
+- `Count` (get)  
+  → `int`
 
