@@ -244,6 +244,32 @@ Programmatically interact with Power BI reports using Python classes that repres
   → `int`
 ---
 
+## [`Shadow`](#shadow-class) Class
+
+### Properties
+- `Show` (get, set)  
+  → `bool`
+- `Color` (get)  
+  → [`SimpleColor`](#simplecolor-class)
+- `Offset` (get, set)  
+  → `str`
+---
+
+## [`HeaderIcons`](#headericons-class) Class
+
+### Properties
+- `Show` (get, set)  
+  → `bool`
+- `Background` (get)  
+  → [`SimpleColor`](#simplecolor-class)
+- `Border` (get)  
+  → [`SimpleColor`](#simplecolor-class)
+- `Icon` (get)  
+  → [`SimpleColor`](#simplecolor-class)
+- `Transparency` (get, set)  
+  → `int`
+---
+
 ## [`Mobile`](#mobile-class) Class
 
 ### Properties
