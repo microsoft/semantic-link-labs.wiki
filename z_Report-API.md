@@ -153,24 +153,6 @@ Programmatically interact with Power BI reports using Python classes that repres
   → `bool`
 ---
 
-## [`ReportFilter`](#reportfilter-class) Class
-
-> *Filter applied at the report level.*
-
----
-
-## [`PageFilter`](#pagefilter-class) Class
-
-> *Filter applied to a specific page.*
-
----
-
-## [`VisualFilter`](#visualfilter-class) Class
-
-> *Filter applied to a specific visual.*
-
----
-
 ## [`Title`](#title-class) Class
 
 ### Properties
