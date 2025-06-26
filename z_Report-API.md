@@ -10,7 +10,7 @@ Programmatically interact with Power BI reports using Python classes that repres
 - `Show` (get, set)  
   → `bool`
 - `Color` (get)  
-  → [`SimpleColor`](#simplecolor-class)
+  → [`Color`](#color-class)
 - `RoundedCorners` (get, set)  
   → `int`
 - `Width` (get, set)  
@@ -91,11 +91,11 @@ Programmatically interact with Power BI reports using Python classes that repres
 - `Show` (get, set)  
   → `bool`
 - `Background` (get)  
-  → [`SimpleColor`](#simplecolor-class)
+  → [`Color`](#color-class)
 - `Border` (get)  
-  → [`SimpleColor`](#simplecolor-class)
+  → [`Color`](#color-class)
 - `Icon` (get)  
-  → [`SimpleColor`](#simplecolor-class)
+  → [`Color`](#color-class)
 - `Transparency` (get, set)  
   → `int`
 ---
@@ -247,7 +247,7 @@ Programmatically interact with Power BI reports using Python classes that repres
 - `Show` (get, set)  
   → `bool`
 - `Color` (get)  
-  → [`SimpleColor`](#simplecolor-class)
+  → [`Color`](#color-class)
 - `Offset` (get, set)  
   → `str`
 ---
