@@ -19,15 +19,15 @@ Programmatically interact with Power BI reports using Python classes that repres
 - `Filters` (get)  
   → [`ReportFilterCollection`](#reportfiltercollection)
 - `CustomVisuals` (get)  
-  → [`CustomVisualCollection`](#customvisualcollection-class)
+  → [`CustomVisualCollection`](#customvisualcollection)
 - `ReportLevelMeasures` (get)  
-  → [`ReportLevelMeasureCollection`](#reportlevelmeasurecollection-class)
+  → [`ReportLevelMeasureCollection`](#reportlevelmeasurecollection)
 - `Bookmarks` (get)  
-  → [`BookmarkCollection`](#bookmarkcollection-class)
+  → [`BookmarkCollection`](#bookmarkcollection)
 - `Settings` (get)  
-  → [`ReportSetting`](#reportsetting-class)
+  → [`ReportSetting`](#reportsetting)
 - `SlowDataSourceSettings` (get)  
-  → [`ReportSlowDataSourceSetting`](#reportslowdatasourcesetting-class)
+  → [`ReportSlowDataSourceSetting`](#reportslowdatasourcesetting)
 ---
 
 ## [`Page`](#page-class) Class
@@ -229,7 +229,7 @@ Programmatically interact with Power BI reports using Python classes that repres
 
 ## Collection Classes
 
-### [`PageCollection`](#pagecollection-class)
+### [`PageCollection`](#pagecollection-class) Class
 
 - A collection of `Page` objects.
 - Access via:  
@@ -237,7 +237,7 @@ Programmatically interact with Power BI reports using Python classes that repres
   rpt.Pages["PageName"]
   ```
 
-### [`VisualCollection`](#visualcollection-class)
+### [`VisualCollection`](#visualcollection-class) Class
 
 - A collection of `Visual` objects.
 - Access via:  
@@ -245,10 +245,10 @@ Programmatically interact with Power BI reports using Python classes that repres
   page.Visuals["VisualId"]
   ```
 
-### [`ReportFilterCollection`](#reportfiltercollection-class)
+### [`ReportFilterCollection`](#reportfiltercollection-class) Class
 
 - A collection of `ReportFilter` objects.
 
-### [`PageFilterCollection`](#pagefiltercollection-class)
+### [`PageFilterCollection`](#pagefiltercollection-class) Class
 
 - A collection of `PageFilter` objects.
