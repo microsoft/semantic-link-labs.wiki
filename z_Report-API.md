@@ -85,7 +85,7 @@ Programmatically interact with Power BI reports using Python classes that repres
 - `Field` (get)  
   → [`Field`](#field-class) 
 
-## [`HeaderIcons`](#headericons-class) Class
+## [`HeaderIcon`](#headericon-class) Class
 
 ### Properties
 - `Show` (get, set)  
@@ -383,7 +383,7 @@ Programmatically interact with Power BI reports using Python classes that repres
 - `Shadow` (get)  
   → [`Shadow`](#shadow-class)
 - `HeaderIcons` (get)  
-  → [`HeaderIcons`](#headericons-class)
+  → [`HeaderIcon`](#headericon-class)
 ---
 
 ## [`VisualCollection`](#visualcollection-class) Class
