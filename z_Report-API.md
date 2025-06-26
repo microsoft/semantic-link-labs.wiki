@@ -143,11 +143,14 @@ Programmatically interact with Power BI reports using Python classes that repres
 ## [`CustomVisual`](#customvisual-class) Class
 
 ### Properties
+- `ObjectType` (get)  
+  → `str`
 - `Name` (get)  
   → `str`
 - `DisplayName` (get)  
   → `str`
-
+- `IsPublic` (get)  
+  → `bool`
 ---
 
 ## [`ReportFilter`](#reportfilter-class) Class
@@ -195,6 +198,8 @@ Programmatically interact with Power BI reports using Python classes that repres
   ```python
   visual.Title.FontSize = 18
   ```
+- `Font Color` (get)  
+  → [`Color`](#color-class) 
 - `Bold` (get, set)  
   → `bool`  
   Example:  
@@ -227,14 +232,42 @@ Programmatically interact with Power BI reports using Python classes that repres
   ```
 ---
 
-
 ## [`Color`](#color-class) Class
 
-- ...
+### Properties
+- `HexColor` (get)  
+  → `str`
+- `ThemeColor` (get)  
+  → `str`
+- `ThemeColorPercent` (get)  
+  → `int`
+- `Transparency` (get)  
+  → `int`
+
+### Methods
+- `set_hex_color`
+- `set_theme_color`
+---
 
 ## [`Mobile`](#mobile-class) Class
 
-- ...
+### Properties
+- `ObjectType` (get)  
+  → `str`
+- `FilePath` (get)  
+  → `str`
+- `X` (get, set)  
+  → `int`
+- `Y` (get, set)  
+  → `int`
+- `Z` (get, set)  
+  → `int`
+- `Height` (get, set)  
+  → `int`
+- `Width` (get, set)  
+  → `int`
+- `TabOrder` (get, set)  
+  → `int`
 
 ## [`PageCollection`](#pagecollection-class) Class
 
