@@ -30,6 +30,7 @@ Programmatically interact with Power BI reports using Python classes that repres
   → `int`
 
 ### Methods
+- `remove`
 - `set_hex_color`
 - `set_theme_color`
 ---
