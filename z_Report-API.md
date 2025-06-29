@@ -395,6 +395,9 @@ Programmatically interact with Power BI reports using Python classes that repres
   → `float | int`
 - `Z` (get)  
   → `float | int`
+
+### Methods
+- `reset_all_settings_to_default`
 ---
 
 ## [`VisualCollection`](#visualcollection-class) Class
