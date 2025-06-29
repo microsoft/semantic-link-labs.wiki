@@ -207,52 +207,56 @@ Programmatically interact with Power BI reports using Python classes that repres
 ## [`ReportLevelMeasure`](#reportlevelmeasure-class) Class
 
 ### Properties
-- `ObjectType` (get)  
+- `DataCategory` (get)  
   → `str`
-- `TableName` (get)  
+- `Description` (get)  
   → `str`
-- `MeasureName` (get)  
+- `DisplayFolder` (get)  
   → `str`
 - `Expression` (get)  
   → `str`
 - `FormatString` (get)  
   → `str`
-- `Description` (get)  
-  → `str`
-- `DataCategory` (get)  
-  → `str`
 - `IsHidden` (get)  
   → `bool`
-- `DisplayFolder` (get)  
+- `MeasureName` (get)  
   → `str`
+- `ObjectType` (get)  
+  → `str`
+- `TableName` (get)  
+  → `str`
+---
 
 ## [`ReportLevelMeasureCollection`](#reportlevelmeasurecollection-class) Class
 
 ### Properties
 - `Count` (get)  
   → `int`
+---
 
 ## [`ReportSetting`](#reportsetting-class) Class
 
 ### Properties
 - `HideVisualContainerHeader` (get, set)  
   → `bool`
+---
 
 ## [`ReportSlowDataSourceSetting`](#reportslowdatasourcesetting-class) Class
 
 ### Properties
 - `IsCrossHighlightingDisabled` (get, set)  
   → `bool`
+---
 
 ## [`Shadow`](#shadow-class) Class
 
 ### Properties
-- `Show` (get, set)  
-  → `bool`
 - `Color` (get)  
   → [`Color`](#color-class)
 - `Offset` (get, set)  
   → `str`
+- `Show` (get, set)  
+  → `bool`
 ---
 
 ## [`Title`](#title-class) Class
@@ -321,74 +325,74 @@ Programmatically interact with Power BI reports using Python classes that repres
 ## [`Visual`](#visual-class) Class
 
 ### Properties
-- `ObjectType` (get)  
+- `AltText` (get, set)  
+  → `str`
+- `Background` (get)  
+  → [`Color`](#color-class)
+- `Border` (get)  
+  → [`Border`](#border-class)
+- `DataLimit` (get)  
+  → `str`
+- `DisplayType` (get)  
   → `str`
 - `FilePath` (get)  
   → `str`
+- `FilterCount` (get)  
+  → `int`
+- `Filters` (get)  
+  → [`VisualFilterCollection`](#visualfiltercollection-class)
+- `HasSparkline` (get)  
+  → `bool`
+- `HeaderIcons` (get)  
+  → [`HeaderIcon`](#headericon-class)
+- `Height` (get, set)  
+  → `float | int`
+- `HowCreated` (get)  
+  → `str`
+- `IsCustomVisual` (get)  
+  → `bool`
+- `IsDataVisual` (get)  
+  → `bool`
+- `IsHidden` (get, set)  
+  → `bool`
+- `LockAspectRatio` (get, set)  
+  → `bool`
+- `MaintainLayerOrder` (get, set)  
+  → `bool`
+- `Metadata` (get)  
+  → `str`
+- `Mobile` (get)  
+  → [`Mobile`](#mobile-class)
 - `Name` (get)  
   → `str`
+- `ObjectType` (get)  
+  → `str`
+- `ParentGroupName` (get)  
+  → `str`
+- `Shadow` (get)  
+  → [`Shadow`](#shadow-class)
+- `ShowItemsWithNoData` (get, set)  
+  → `bool`
+- `SlicerType` (get)  
+  → `str`
+- `Sparkline` (get)  
+  → [`Sparkline`](#sparkline-class)
+- `SubTitle` (get)  
+  → [`Title`](#title-class)
+- `TabOrder` (get)  
+  → `str`
+- `Title` (get)  
+  → [`Title`](#title-class)
+- `Type` (get)  
+  → `str`
+- `Width` (get, set)  
+  → `float | int`
 - `X` (get, set)  
   → `float | int`
 - `Y` (get, set)  
   → `float | int`
 - `Z` (get)  
   → `float | int`
-- `Height` (get, set)  
-  → `float | int`
-- `Width` (get, set)  
-  → `float | int`
-- `TabOrder` (get)  
-  → `str`
-- `Type` (get)  
-  → `str`
-- `DisplayType` (get)  
-  → `str`
-- `ParentGroupName` (get)  
-  → `str`
-- `Metadata` (get)  
-  → `str`
-- `IsHidden` (get, set)  
-  → `bool`
-- `ShowItemsWithNoData` (get, set)  
-  → `bool`
-- `IsCustomVisual` (get)  
-  → `bool`
-- `DataLimit` (get)  
-  → `str`
-- `FilterCount` (get)  
-  → `int`
-- `SlicerType` (get)  
-  → `str`
-- `HowCreated` (get)  
-  → `str`
-- `HasSparkline` (get)  
-  → `bool`
-- `IsDataVisual` (get)  
-  → `bool`
-- `LockAspectRatio` (get, set)  
-  → `bool`
-- `MaintainLayerOrder` (get, set)  
-  → `bool`
-- `AltText` (get, set)  
-  → `str`
-- `Title` (get)  
-  → [`Title`](#title-class)
-- `SubTitle` (get)  
-  → [`Title`](#title-class)
-- `Mobile` (get)  
-  → [`Mobile`](#mobile-class)
-- `Sparkline` (get)  
-  → [`Sparkline`](#sparkline-class)
-- `Filters` (get)  
-  → [`VisualFilterCollection`](#visualfiltercollection-class)
-- `Background` (get)  
-  → [`Color`](#color-class)
-- `Border` (get)  
-  → [`Border`](#border-class)
-- `Shadow` (get)  
-  → [`Shadow`](#shadow-class)
-- `HeaderIcons` (get)  
-  → [`HeaderIcon`](#headericon-class)
 ---
 
 ## [`VisualCollection`](#visualcollection-class) Class
