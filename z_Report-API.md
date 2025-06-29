@@ -182,6 +182,8 @@ Programmatically interact with Power BI reports using Python classes that repres
   → `str`  
 - `FilePath` (get)  
   → `str`  
+- `HideFilterPane` (get, set)  
+  → `bool`  
 - `Name` (get)  
   → `str`  
 - `Pages` (get)  
