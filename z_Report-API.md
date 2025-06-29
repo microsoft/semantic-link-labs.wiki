@@ -7,12 +7,12 @@ Programmatically interact with Power BI reports using Python classes that repres
 ## [`Border`](#border-class) Class
 
 ### Properties
-- `Show` (get, set)  
-  → `bool`
 - `Color` (get)  
   → [`Color`](#color-class)
 - `RoundedCorners` (get, set)  
   → `int`
+- `Show` (get, set)  
+  → `bool`
 - `Width` (get, set)  
   → `int`
 ---
@@ -38,65 +38,67 @@ Programmatically interact with Power BI reports using Python classes that repres
 ## [`CustomVisual`](#customvisual-class) Class
 
 ### Properties
-- `ObjectType` (get)  
+- `DisplayName` (get)  
   → `str`
 - `Name` (get)  
   → `str`
-- `DisplayName` (get)  
-  → `str`
 - `IsPublic` (get)  
   → `bool`
+- `ObjectType` (get)  
+  → `str`
 ---
 
 ## [`Field`](#field-class) Class
 
 ### Properties
-- `TableName` (get)  
-  → `str`
+- `IsImplicitMeasure` (get)  
+  → `bool`
 - `ObjectName` (get)  
   → `str`
 - `ObjectType` (get)  
   → `str`
-- `IsImplicitMeasure` (get)  
-  → `bool`
+- `TableName` (get)  
+  → `str`
+---
 
 ## [`Filter`](#filter-class) Class
 
 ### Properties
-- `ObjectType` (get)  
-  → `str`
+- `Field` (get)  
+  → [`Field`](#field-class) 
 - `FilePath` (get)  
-  → `str`
-- `Name` (get)  
-  → `str`
-- `Ordinal` (get)  
   → `str`
 - `HowCreated` (get)  
   → `str`
-- `IsLocked` (get)  
-  → `bool`
 - `IsHidden` (get)  
-  → `bool`
-- `Type` (get)  
-  → `str`
-- `IsUsed` (get)  
   → `bool`
 - `IsInvertedSelectionMode` (get)  
   → `bool`
-- `Field` (get)  
-  → [`Field`](#field-class) 
+- `IsLocked` (get)  
+  → `bool`
+- `IsUsed` (get)  
+  → `bool`
+- `Name` (get)  
+  → `str`
+- `ObjectType` (get)  
+  → `str`
+- `Ordinal` (get)  
+  → `str`
+- `Type` (get)  
+  → `str`
+---
 
 ## [`HeaderIcon`](#headericon-class) Class
 
 ### Properties
-- `Show` (get, set)  
-  → `bool`
 - `Background` (get)  
   → [`Color`](#color-class)
 - `Border` (get)  
   → [`Color`](#color-class)
 - `Icon` (get)  
   → [`Color`](#color-class)
+- `Show` (get, set)  
+  → `bool`
 - `Transparency` (get, set)  
   → `int`
 ---
@@ -104,59 +106,59 @@ Programmatically interact with Power BI reports using Python classes that repres
 ## [`Mobile`](#mobile-class) Class
 
 ### Properties
-- `ObjectType` (get)  
-  → `str`
 - `FilePath` (get)  
   → `str`
+- `Height` (get, set)  
+  → `int`
+- `ObjectType` (get)  
+  → `str`
+- `TabOrder` (get, set)  
+  → `int`
+- `Width` (get, set)  
+  → `int`
 - `X` (get, set)  
   → `int`
 - `Y` (get, set)  
   → `int`
 - `Z` (get, set)  
   → `int`
-- `Height` (get, set)  
-  → `int`
-- `Width` (get, set)  
-  → `int`
-- `TabOrder` (get, set)  
-  → `int`
 ---
 
 ## [`Page`](#page-class) Class
 
 ### Properties
-- `ObjectType` (get)  
-  → `str`
-- `FilePath` (get)  
-  → `str`
-- `Name` (get)  
-  → `str`
+- `CanvasBackground` (get)  
+  → [`Color`](#color-class)
 - `DisplayName` (get, set)  
   → `str`
 - `DisplayOption` (get)  
   → `str`
-- `Height` (get, set)  
-  → `int`
-- `Width` (get, set)  
-  → `int`
-- `IsHidden` (get, set)  
-  → `bool`
-- `IsActive` (get)  
-  → `bool`
+- `FilePath` (get)  
+  → `str`
 - `FilterCount` (get)  
   → `int`
-- `URL` (get)  
-  → `str`
-- `Metadata` (get)  
-  → `dict`
 - `Filters` (get)  
   → [`PageFilterCollection`](#pagefiltercollection-class)
+- `Height` (get, set)  
+  → `int`
+- `IsActive` (get)  
+  → `bool`
+- `IsHidden` (get, set)  
+  → `bool`
+- `Metadata` (get)  
+  → `dict`
+- `Name` (get)  
+  → `str`
+- `ObjectType` (get)  
+  → `str`
+- `URL` (get)  
+  → `str`
 - `Visuals` (get)  
   → [`VisualCollection`](#visualcollection-class)
-- `CanvasBackground` (get)  
-  → [`Color`](#color-class)
 - `Wallpaper` (get)  
   → [`Color`](#color-class)
+- `Width` (get, set)  
+  → `int`
 ---
 
 ## [`PageCollection`](#pagecollection-class) Class
