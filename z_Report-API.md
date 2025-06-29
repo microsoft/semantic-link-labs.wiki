@@ -274,7 +274,7 @@ Programmatically interact with Power BI reports using Python classes that repres
   ```python
   visual.Title.Font = "Arial Black"
   ```
-- `Font Size` (get, set)  
+- `FontSize` (get, set)  
   → `int`  
   Example:  
   ```python
