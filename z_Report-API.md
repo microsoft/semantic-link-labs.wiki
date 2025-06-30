@@ -372,7 +372,7 @@ Programmatically interact with Power BI reports using Python classes that repres
 - `ParentGroupName` (get)  
   → `str`
 - `SemanticModelObjects` (get)  
-  → [`SemanticModelObjects`](#semanticmodelobjects-class)
+  → [`Field`](#field-class)
 - `Shadow` (get)  
   → [`Shadow`](#shadow-class)
 - `ShowItemsWithNoData` (get, set)  
