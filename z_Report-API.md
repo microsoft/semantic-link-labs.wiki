@@ -53,6 +53,8 @@ Programmatically interact with Power BI reports using Python classes that repres
 ### Properties
 - `IsImplicitMeasure` (get)  
   → `bool`
+- `Location` (get)  
+  → `str`
 - `ObjectName` (get)  
   → `str`
 - `ObjectType` (get)  
