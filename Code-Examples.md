@@ -1208,7 +1208,12 @@ with labs.service_principal_authentication(
     key_vault_client_id=key_vault_client_id,
     key_vault_client_secret=key_vault_client_secret):
 
+    # Example 1
     graph.send_mail(user=user, subject=subject, content_type=content_type, to_recipients=to_recipients, cc_recipients=cc_recipients, content=content)
+
+    # Example 2: With attachment(s)
+    attachments = ["abfss://550e8400-e29b-41d4-a716-446655440000@onelake.dfs.fabric.microsoft.com/8a6a0e0b-59ae-4df5-8751-f0bb0ff64f38/Files/ReportTheme.json"]
+    graph.send_mail(user=user, subject=subject, content_type=content_type, to_recipients=to_recipients, cc_recipients=cc_recipients, content=content, attachments=attachments)
 ```
 
 ### [Refresh SQL Endpoint Metadata](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.refresh_sql_endpoint_metadata)
