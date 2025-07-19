@@ -111,6 +111,7 @@
 
 ## Misc
 * [Transitioning from Power BI Premium to Fabric Capacities ](https://davidmitchell.dev/transitioning-from-power-bi-premium-to-fabric-capacities/)
+* [How to Migrate Large Power BI Semantic Models Across Regions Without Breaking Reports](https://davidmitchell.dev/how-to-migrate-large-power-bi-semantic-models-across-regions-without-breaking-reports/)
 * [Planning your BCDR strategy for Microsoft Fabric](https://medium.com/@Nicholas_Hurt/planning-your-bcdr-strategy-for-microsoft-fabric-b85b31566f47)
 * [Moving Semantic Model and reports connected to a lakehouse](https://www.linkedin.com/pulse/moving-semantic-model-reports-connected-lakehouse-raju-kumar-17gvc/?trackingId=C9v3hQu9RpmaabqZrB9m6g%3D%3D)
 * [Monitoring All Artifact Runs in Microsoft Fabric](https://www.linkedin.com/pulse/monitoring-all-artifact-runs-microsoft-fabric-jesus-lopez-martin-g8yaf/?trackingId=UJ%2FB3JcHTgu7KEoCdjJE4g%3D%3D)
