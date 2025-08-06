@@ -1223,3 +1223,33 @@ tables = {
 x = labs.refresh_sql_endpoint_metadata(item=item, type=type, workspace=workspace, tables=tables)
 display(x)
 ```
+
+### [Copy an item to a new location](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.copy_item)
+```python
+import sempy_labs as labs
+
+item = 'MyReport'
+type = 'Report'
+target_name = 'MyCopiedReport'
+source_workspace = 'Workspace1' # Enter the name or ID of the workspace in which the item exists
+target_workspace = 'Workspace2' # Enter the name or ID of the workspace to which you want the item to be copied
+overwrite = False
+
+labs.copy_item(item=item, type=type, target_name=target_name, source_workspace=source_workspace, target_workspace=target_workspace, overwrite=overwrite)
+```
+
+### [Search notebooks](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.search_notebooks)
+```python
+import sempy_labs as labs
+
+search_string = '' # Enter the string to search
+
+# Example 1: Search a single notebook
+labs.search_notebooks(search_string=search_string, notebook='MyNotebook', workspace='Workspace1')
+
+# Example 2: Search all notebooks in a single workspace
+labs.search_notebooks(search_string=search_string, notebook=None, workspace='Workspace1')
+
+# Example 3: Search all notebooks in a list of workspaces
+labs.search_notebooks(search_string=search_string, notebook=None, workspace=['Workspace1', 'Workspace2'])
+```
