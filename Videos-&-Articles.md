@@ -106,6 +106,9 @@
 * [TMDL scripts, notebooks, and Tabular Editor: tools that help you scale](https://tabulareditor.com/blog/tmdl-scripts-notebooks-and-tabular-editor-tools-that-help-you-scale)
 * [TMDL scripts, notebooks, and Tabular Editor: how does it all fit together?](https://tabulareditor.com/blog/tmdl-scripts-notebooks-and-tabular-editor-how-does-it-all-fit-together)
 
+## Fourmoo
+* [How to use the Tabular Object Model using Semantic Link Labs in a Microsoft Fabric Notebook](http://www.fourmoo.com/2025/08/20/how-to-use-the-tabular-object-model-using-semantic-link-labs-in-a-microsoft-fabric-notebook/)
+
 ## Microsoft
 * [Automate your migration to Microsoft Fabric capacities](https://www.microsoft.com/microsoft-fabric/blog/2024/12/02/automate-your-migration-to-microsoft-fabric-capacities/)
 * [Programmatically deploy Semantic Models and Reports via Semantic Link Labs](https://community.fabric.microsoft.com/t5/Power-BI-Community-Blog/Programmatically-deploy-Semantic-Models-and-Reports-via-Semantic/ba-p/4624464)
