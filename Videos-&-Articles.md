@@ -112,6 +112,9 @@
 
 ## Fourmoo
 * [How to use the Tabular Object Model using Semantic Link Labs in a Microsoft Fabric Notebook](http://www.fourmoo.com/2025/08/20/how-to-use-the-tabular-object-model-using-semantic-link-labs-in-a-microsoft-fabric-notebook/)
+* [Using a Python Notebook using Semantic Link Labs to write a DAX Query output to a Lakehouse Table](https://www.fourmoo.com/2025/05/14/using-a-python-notebook-using-semantic-link-labs-to-write-a-dax-query-output-to-a-lakehouse-table)
+* [Semantic-Link-Labs – Automate updating your Incremental Refresh Policy for your Semantic Model](https://www.fourmoo.com/2024/07/10/semantic-link-labs-automate-updating-your-incremental-refresh-policy-for-your-semantic-model)
+* [Using a Python Notebook Loop through a data frame and write once to a Lakehouse Table](https://www.fourmoo.com/2025/06/04/using-a-python-notebook-loop-through-a-data-frame-and-write-once-to-a-lakehouse-table)
 
 ## Microsoft
 * [Automate your migration to Microsoft Fabric capacities](https://www.microsoft.com/microsoft-fabric/blog/2024/12/02/automate-your-migration-to-microsoft-fabric-capacities/)
