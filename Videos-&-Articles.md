@@ -48,6 +48,10 @@
 ## SQL Queries in Semantic Link Labs - Quick Tips
 [![SQL Queries in Semantic Link Labs - Quick Tips](https://img.youtube.com/vi/MQmdwiAuXHg/0.jpg)](https://www.youtube.com/watch?v=MQmdwiAuXHg)
 
+## SLL - Lakehouse Table Maintenance - Quick Tips
+[![SLL - Lakehouse Table Maintenance - Quick Tips](https://img.youtube.com/vi/Joo5MgDhVbE/0.jpg)](https://www.youtube.com/watch?v=Joo5MgDhVbE)
+
+
 ## Misc Videos (not on YouTube)
 * [Semantic Link & Labs with Jason Romans](https://www.linkedin.com/video/live/urn:li:ugcPost:7270789234452492289)
 
