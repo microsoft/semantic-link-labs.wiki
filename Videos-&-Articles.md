@@ -69,6 +69,7 @@
 * [Programmatically Apply Organizational Theme To Multiple Power BI Reports Using Semantic Link Labs](https://fabric.guru/programmatically-apply-organizational-theme-to-multiple-power-bi-reports-using-semantic-link-labs)
 * [How to Check If Your Power BI Report Uses the Default Semantic Model](https://fabric.guru/how-to-check-if-your-power-bi-report-uses-the-default-semantic-model)
 * [How to Search For Specific Words In All Fabric Notebooks In A Workspace](https://fabric.guru/how-to-search-for-specific-words-in-all-fabric-notebooks-in-a-workspace)
+* [Direct Lake Incremental Framing Effect](https://fabric.guru/direct-lake-incremental-framing-effect)
 
 ## Data Goblins
 * [Recover reports or models that you can't download](https://data-goblins.com/power-bi/cant-download-pbix)
@@ -84,6 +85,7 @@
 * [Another Way To Visualise Import Mode Semantic Model Partition Refresh Parallelism](https://blog.crossjoin.co.uk/2025/03/02/another-way-to-visualise-import-mode-semantic-model-partition-refresh-parallelism/)
 * [Finding The Size Of All Of The Columns Touched By A DAX Query](https://blog.crossjoin.co.uk/2024/11/17/finding-the-size-of-all-of-the-columns-touched-by-a-dax-query/)
 * [Power BI Refresh, Memory Usage And Semantic Model Scale Out](https://blog.crossjoin.co.uk/2024/07/28/power-bi-refresh-memory-usage-and-semantic-model-scale-out/)
+* [Performance Testing Power BI Direct Lake Models Revisited: Ensuring Worst-Case Performance](https://blog.crossjoin.co.uk/2025/08/31/performance-testing-power-bi-direct-lake-models-revisited-ensuring-worst-case-performance/)
 
 ## SQLBI
 * [Re-using visual formatting in and across Power BI reports](https://www.sqlbi.com/articles/re-using-visual-formatting-in-and-across-power-bi-reports/)
