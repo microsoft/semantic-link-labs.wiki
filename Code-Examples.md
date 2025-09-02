@@ -1158,6 +1158,54 @@ theme_json = theme.get_org_theme_json(theme='MyTheme')
 theme_json
 ```
 
+# Variable Libraries
+### [List variable libraries](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.variable_library.html#sempy_labs.variable_library.list_variable_libraries)
+```python
+from sempy_labs import variable_library
+
+workspace = None # Enter the workspace name or ID
+
+df = variable_library.list_variable_libraries(workspace=workspace)
+display(df)
+```
+
+### [List variables in a variable library](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.variable_library.html#sempy_labs.variable_library.list_variables)
+```python
+from sempy_labs import variable_library
+
+variable_library = '' # Enter the name or ID of the variable library
+workspace = None # Enter the workspace name or ID
+
+df = variable_library.list_variables(variable_library=variable_library, workspace=workspace)
+display(df)
+```
+
+### [Get the value of a variable from a variable library](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.variable_library.html#sempy_labs.variable_library.get_variable_value)
+```python
+from sempy_labs import variable_library
+
+variable_name = 'Variable1' # Enter the name of the variable
+variable_library = '' # Enter the name or ID of the variable library
+workspace = None # Enter the workspace name or ID
+
+x = variable_library.get_variable_value(variable_name=variable_name, variable_library=variable_library, workspace=workspace)
+x
+```
+
+### [Get multiple values from a variable library](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.variable_library.html#sempy_labs.variable_library.get_variable_values)
+```python
+from sempy_labs import variable_library
+
+variable_names = ['Variable1', 'Variable2'] # Enter the name of the variable
+variable_library = '' # Enter the name or ID of the variable library
+workspace = None # Enter the workspace name or ID
+value_set = None
+
+x = variable_library.get_variable_values(variable_names=variable_names, variable_library=variable_library, workspace=workspace, value_set=value_set)
+x
+```
+
+
 # Misc
 ### [Save a dataframe as a delta table](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.save_as_delta_table)
 ```python
