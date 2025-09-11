@@ -530,7 +530,7 @@ workspace = None # Enter the name or ID of the workspace in which the semantic m
 migration.migrate_direct_lake_to_import(dataset=dataset, workspace=workspace)
 ```
 
-### [Convert a table in Direct Lake mode to import mode](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.migration.html#sempy_labs.migration.migrate_direct_lake_to_import)
+### [Convert a table in Direct Lake mode to import mode](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.TOMWrapper.convert_direct_lake_to_import)
 ```python
 from sempy_labs.tom import connect_semantic_model
 
