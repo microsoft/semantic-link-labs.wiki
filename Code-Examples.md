@@ -281,16 +281,6 @@ workspace = None # Enter the name or ID of the workspace in which the semantic m
 labs.list_synonyms(dataset=dataset, workspace=workspace)
 ```
 
-### [Convert a Direct Lake model to import mode](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.migration.html#sempy_labs.migration.migrate_direct_lake_to_import)
-```python
-from sempy_labs import migration
-
-dataset = '' # Enter the name or ID of your semantic model
-workspace = None # Enter the name or ID of the workspace in which the semantic model resides
-
-migration.migrate_direct_lake_to_import(dataset=dataset, workspace=workspace)
-```
-
 ### [Identify if a semantic model is a default semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.is_default_semantic_model)
 ```python
 import sempy_labs as labs
@@ -528,6 +518,33 @@ workspace = None # Enter the name or ID of the workspace in which the semantic m
 schema = None # The schema of the table in the semantic model (optional)
 
 directlake.update_direct_lake_partition_entity(dataset=dataset, table_name=table_name, entity_name=entity_name, schema=schema, workspace=workspace)
+```
+
+### [Convert a Direct Lake model to import mode](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.migration.html#sempy_labs.migration.migrate_direct_lake_to_import)
+```python
+from sempy_labs import migration
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+
+migration.migrate_direct_lake_to_import(dataset=dataset, workspace=workspace)
+```
+
+### [Convert a table in Direct Lake mode to import mode](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.migration.html#sempy_labs.migration.migrate_direct_lake_to_import)
+```python
+from sempy_labs.tom import connect_semantic_model
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+table_name = 'Sales' # Enter the name of the table to convert from Direct Lake mode to import
+entity_name = 'FACT_Sales' # Enter the name of the source table (from the Fabric lakehouse)
+schema = None # Enter the name of the schema used for the source table (if using a schema-enabled lakehouse)
+source = 'MyLakehouse' # Enter the name or ID of the source (lakehouse)
+source_type = 'Lakehouse'
+source_workspace = 'Workspace1' # Enter the name or ID of the workspace in which the source exists
+
+with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False) as tom:
+   tom.convert_direct_lake_to_import(table_name=table_name, entity_name=entity_name, schema=schema, source=source, source_type=source_type, source_workspace=source_workspace)
 ```
 
 ### [Warm cache the cache of a Direct Lake semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.directlake.html#sempy_labs.directlake.warm_direct_lake_cache_isresident)
