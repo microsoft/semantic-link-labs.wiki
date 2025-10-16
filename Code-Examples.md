@@ -475,6 +475,24 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False
     tom.set_synonym(culture=culture, synonym_name=synonym_name, object=tom.model.Tables['Geography'].Columns['Country'])
 ```
 
+### Create/update a user-defined function(https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.TOMWrapper.set_user_defined_function)
+```python
+import sempy_labs as labs
+from sempy_labs.tom import connect_semantic_model
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+name = 'AddTax' # Name of the user-defined function
+expression = "(amount : NUMERIC) => amount * 1.1" # Expression logic of the user-defined function
+
+with connect_semantic_model(dataset=dataset, readonly=False, workspace=workspace) as tom:
+    tom.set_user_defined_function(name=name, expression=expresion)
+
+# List user-defined functions
+df = labs.list_user_defined_functions(dataset=dataset, workspace=workspace)
+display(df)
+```
+
 ## Direct Lake
 ### [Update the connection of a Direct Lake semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.directlake.html#sempy_labs.directlake.update_direct_lake_model_connection)
 ```python
