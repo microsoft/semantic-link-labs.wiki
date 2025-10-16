@@ -486,7 +486,7 @@ name = 'AddTax' # Name of the user-defined function
 expression = "(amount : NUMERIC) => amount * 1.1" # Expression logic of the user-defined function
 
 with connect_semantic_model(dataset=dataset, readonly=False, workspace=workspace) as tom:
-    tom.set_user_defined_function(name=name, expression=expresion)
+    tom.set_user_defined_function(name=name, expression=expression)
 
 # List user-defined functions
 df = labs.list_user_defined_functions(dataset=dataset, workspace=workspace)
