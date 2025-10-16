@@ -475,7 +475,7 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False
     tom.set_synonym(culture=culture, synonym_name=synonym_name, object=tom.model.Tables['Geography'].Columns['Country'])
 ```
 
-### Create/update a user-defined function(https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.TOMWrapper.set_user_defined_function)
+### [Create/update a user-defined function](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.TOMWrapper.set_user_defined_function)
 ```python
 import sempy_labs as labs
 from sempy_labs.tom import connect_semantic_model
