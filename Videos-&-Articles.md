@@ -70,6 +70,7 @@
 * [How to Check If Your Power BI Report Uses the Default Semantic Model](https://fabric.guru/how-to-check-if-your-power-bi-report-uses-the-default-semantic-model)
 * [How to Search For Specific Words In All Fabric Notebooks In A Workspace](https://fabric.guru/how-to-search-for-specific-words-in-all-fabric-notebooks-in-a-workspace)
 * [Direct Lake Incremental Framing Effect](https://fabric.guru/direct-lake-incremental-framing-effect)
+* [Automate DAX UDF With Semantic Link Labs](https://fabric.guru/automate-dax-udf-with-semantic-link-labs)
 
 ## Data Goblins
 * [Recover reports or models that you can't download](https://data-goblins.com/power-bi/cant-download-pbix)
