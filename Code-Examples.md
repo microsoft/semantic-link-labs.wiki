@@ -793,6 +793,7 @@ with connect_report(report=report, workspace=workspace) as rpt:
     #df = rpt.list_bookmarks()
     #df = rpt.list_report_level_measures()
     #df = rpt.list_semantic_model_objects()
+    #df = rpt.list_visual_calculations()
 df
 ```
 
