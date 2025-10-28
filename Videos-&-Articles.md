@@ -107,6 +107,7 @@
 
 ## Data-Marc
 * [Automatically populate Data Agents with Semantic Model Synonyms](https://data-marc.com/2025/06/04/automatically-populate-data-agents-with-semantic-model-synonyms/)
+* [Automating Power BI Semantic Model Security with Fabric Semantic Link](https://data-marc.com/2025/10/14/automating-power-bi-semantic-model-security-with-fabric-semantic-link/)
 
 ## Tabular Editor
 * [Tabular Editor Learn: Notebooks, Semantic Link, and semantic-link-labs](https://learn.tabulareditor.com/notebookcourse)
