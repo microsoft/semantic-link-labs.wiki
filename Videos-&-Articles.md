@@ -142,3 +142,5 @@
 * [Get Power BI Report Viewing History using Semantic Link Labs](https://datasavvy.me/2025/06/16/get-power-bi-report-viewing-history-using-semantic-link-labs)
 * [How to Use Semantic Link Labs in Microsoft Fabric Notebooks (Python Demo Walkthrough)](https://www.linkedin.com/pulse/how-use-semantic-link-labs-microsoft-fabric-notebook-python-adebayo-hmyxe)
 * [Optimize your Power BI Report with Model Best Practice Analyzer and Vertipaq Analyzer Using Semantic Link Labs](https://www.linkedin.com/pulse/optimize-your-power-bi-report-model-best-practice-analyzer-adebayo-szwxf)
+* [Automating Power BI Data Quality: A Semantic-Aware Great Expectations Implementation](https://www.linkedin.com/pulse/automating-power-bi-data-quality-semantic-aware-great-muhammad-samy-zn80e)
+* [Automating Power BI Data Quality Checks with Great Expectations & SemPy](https://www.linkedin.com/pulse/automating-power-bi-data-quality-checks-great-sempy-muhammad-samy-nnv8e/)
