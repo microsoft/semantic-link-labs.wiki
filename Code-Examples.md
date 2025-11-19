@@ -646,10 +646,6 @@ df = lake.get_lakehouse_tables(lakehouse=lakehouse, workspace=workspace)
 # Example 2
 df = lake.get_lakehouse_tables(lakehouse=lakehouse, workspace=workspace, extended=True) # Setting extended=True will show additional stats about tables as well as whether they are at risk of falling back to DirectQuery if used in Direct Lake mode
 
-# Example 3 (use this for schema-enabled lakehouses (the API behind get_lakehouse_tables does not yet work with schema-enabled lakehouses)
-with labs.ConnectLakehouse(lakehouse=lakehouse, workspace=workspace) as sql:
-    df = sql.query(""" select * FROM INFORMATION_SCHEMA.TABLES WHERE [TABLE_TYPE] = 'BASE TABLE' """)
-
 display(df)
 ```
 
