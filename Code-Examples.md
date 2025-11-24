@@ -1291,16 +1291,7 @@ item = 'MyLake' # Enter the name or ID of the Fabric item
 type = 'Lakehouse' # Enter the item type
 workspace = None # Enter the name or ID of the workspace
 
-# Example 1: Refresh the metadata of all tables
-tables = None
-x = labs.refresh_sql_endpoint_metadata(item=item, type=type, workspace=workspace, tables=tables)
-display(x)
-
-# Example 2: Refresh the metadata of just specific tables
-tables = {
-   "dbo": ["DimDate", "DimGeography"], "sls": ["FactSales", "FactBudget"],
-}
-x = labs.refresh_sql_endpoint_metadata(item=item, type=type, workspace=workspace, tables=tables)
+x = labs.refresh_sql_endpoint_metadata(item=item, type=type, workspace=workspace)
 display(x)
 ```
 
