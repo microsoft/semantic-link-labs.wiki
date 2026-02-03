@@ -582,6 +582,17 @@ add_dependencies = True
 directlake.warm_direct_lake_cache_perspective(dataset=dataset, workspace=workspace, perspective=perspective, add_dependencies=add_dependencies)
 ```
 
+### [Set autosync](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.directlake.html#sempy_labs.directlake.set_autosync)
+```python
+from sempy_labs import directlake
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+enable = True # Set to True if you want to enable autosync. Set to False if you want to disable autosync
+
+directlake.set_autosync(dataset=dataset, workspace=workspace, enable=enable)
+```
+
 # Admin
 
 ### [Scan workspaces using the Scanner API](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.admin.html#sempy_labs.admin.scan_workspaces)
