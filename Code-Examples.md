@@ -375,8 +375,13 @@ dataset = '' # Enter the name or ID of your semantic model
 workspace = None # Enter the name or ID of the workspace in which the semantic model resides
 table_name = '' # Enter the name of the Field Parameter to be created
 
+# Example 1
 with connect_semantic_model(dataset=dataset, readonly=False, workspace=workspace) as tom:
     tom.add_field_parameter(table_name=table_name, objects=["'Product'[Color]", "[Sales Amount]", "'Geography'[Country]")
+
+# Example 2 (with simulated hierarchies)
+with connect_semantic_model(dataset=dataset, readonly=False, workspace=workspace) as tom:
+    tom.add_field_parameter(table_name=table_name, objects=["'Product'[Category]", "'Product'[SubCategory]", "'Geography'[Continent]", "'Geography'[Country]", hierarchy_names=["Product Hierarchy", "Product Hierarchy", "Geography Hierarchy", "Geography Hierarchy"])
 ```
 
 ### Set the IsAvailableInMdx property
@@ -841,8 +846,19 @@ with connect_report(report=report, workspace=workspace,readonly=False) as rpt:
 
 # Example 3: Use an org theme
 theme_json = theme.get_org_theme_json(theme='MyTheme')
-with connect_report(report=report, workspace=workspace,readonly=False) as rpt:
+with connect_report(report=report, workspace=workspace, readonly=False) as rpt:
     rpt.set_theme(theme_json=theme_json)
+```
+
+### [Set a new order for the pages/tabs of a report](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.ReportWrapper.set_page_order)
+```python
+from sempy_labs.report import connect_report
+
+report = '' # Name or ID of the report
+workspace = None # Name or ID of the workspace in which the report resides
+
+with connect_report(report=report, workspace=workspace, readonly=False) as rpt:
+    rpt.set_page_order(order=['Page 2', 'Page 1', 'Page 3'])
 ```
 
 ### [Move report to a different location](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html)
