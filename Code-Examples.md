@@ -102,11 +102,11 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False
 ```python
 from sempy_labs import daxlib
 
-dataset = '' # Enter the name or ID of your semantic model
+dataset = '' # Enter the name or ID of your semantic model)
 workspace = None # Enter the name or ID of the workspace in which the semantic model resides
 package_name = 'daxlib.formatstring' # Enter the package name
 
-# Example 1 (extract the TMDL of a DAXLib package
+# Example 1 (extract the TMDL of a DAXLib package)
 tmdl = daxlib.get_package_tmdl(package_name=package_name, version=None)
 
 
