@@ -109,7 +109,6 @@ package_name = 'daxlib.formatstring' # Enter the package name
 # Example 1 (extract the TMDL of a DAXLib package)
 tmdl = daxlib.get_package_tmdl(package_name=package_name, version=None)
 
-
 # Example 2 (extracts a list of the functions and their expressions)
 daxlib.get_package_functions(package_name=package_name, version=None)
 
