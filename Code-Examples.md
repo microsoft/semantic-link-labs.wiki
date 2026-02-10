@@ -98,6 +98,31 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False
         tom.format_dax(object=tp)
 ```
 
+### [DAXLib.org Integration](https://semantic-link-labs.readthedocs.io/en/latest/sempy_labs.daxlib.html)
+```python
+from sempy_labs import daxlib
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+package_name = 'daxlib.formatstring' # Enter the package name
+
+# Example 1 (extract the TMDL of a DAXLib package
+tmdl = daxlib.get_package_tmdl(package_name=package_name, version=None)
+
+
+# Example 2 (extracts a list of the functions and their expressions)
+daxlib.get_package_functions(package_name=package_name, version=None)
+
+# Example 3 (adds a package to a semantic model)
+daxlib.add_package_to_semantic_model(dataset=dataset, package_name=package_name, version=None, workspace=workspace)
+
+# Example 4 (updates the package in the semantic model (None defaults to the latest version))
+daxlib.update_package_in_semantic_model(dataset=dataset, package_name=package_name, version=None, workspace=workspace)
+
+# Example 5 (removes a package from the semantic model)
+daxlib.remove_package_from_semantic_model(dataset=dataset, package_name=package_name, workspace=workspace)
+```
+
 ### [Translate a semantic model](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.translate_semantic_model)
 ```python
 import sempy_labs as labs
