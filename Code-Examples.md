@@ -367,7 +367,7 @@ with connect_semantic_model(dataset=dataset, workspace=workspace, readonly=False
     #tom.set_translation(object=c, language='fr-FR', property="Display Folder", value='...')
 ```
 
-### Create a [Field Parameter](https://learn.microsoft.com/power-bi/create-reports/power-bi-field-parameters)
+### [Create a Field Parameter](https://learn.microsoft.com/power-bi/create-reports/power-bi-field-parameters)
 ```python
 from sempy_labs.tom import connect_semantic_model
 
