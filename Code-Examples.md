@@ -833,6 +833,31 @@ with connect_report(report=report, workspace=workspace) as rpt:
 df
 ```
 
+### [Upgrade a report to PBIR format](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.upgrade_to_pbir)
+```python
+import sempy_labs.report
+
+# Example 1: Upgrade a single report
+df = sempy_labs.report.upgrade_to_pbir(report='Report1', workspace=None)
+display(df)
+
+# Example 2: Upgrade multiple reports
+df = sempy_labs.report.upgrade_to_pbir(report=['Report1', 'Report2'], workspace=None)
+display(df)
+
+# Example 3: Upgrade all eligible reports in a workspace
+df = sempy_labs.report.upgrade_to_pbir(report=None, workspace=None)
+display(df)
+
+# Example 4: Upgrade all eligible reports in multiple workspaces
+df = sempy_labs.report.upgrade_to_pbir(report=None, workspace=['WorkspaceA', 'WorkspaceB'])
+display(df)
+
+# Check report formats:
+df = sempy_labs.report.list_reports(workspace=None)
+display(df)
+```
+
 ### [Get the theme from a report](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.report.html#sempy_labs.report.ReportWrapper.get_theme)
 > [!NOTE]
 > This function requires the report to be in the [PBIR](https://powerbi.microsoft.com/blog/power-bi-enhanced-report-format-pbir-in-power-bi-desktop-developer-mode-preview/) format.
