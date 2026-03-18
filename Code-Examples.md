@@ -532,14 +532,14 @@ workspace = None # Enter the name or ID of the workspace in which the semantic m
 source = 'MyLakehouse' # The name or ID of the lakehouse/warehouse
 source_type = "Lakehouse" # Can either be 'Lakehouse' or 'Warehouse'
 source_workspace = 'MyLakehouseWorkspace' # Enter the name or ID of the workspace in which the lakehouse/warehouse exists
-use_sql_endpoint = True
+use_sql_endpoint = False
 
 # Example 1: Update entire model
-directlake.update_direct_lake_model_connection(dataset=dataset, workspace=workspace, source=source, source_type=source_type, source_workspace=source_workspace)
+directlake.update_direct_lake_model_connection(dataset=dataset, workspace=workspace, source=source, source_type=source_type, source_workspace=source_workspace, use_sql_endpoint=use_sql_endpoint)
 
 # Example 2: Update specific tables
 tables = ['Sales', 'Geography'] # Enter the tables to be remapped to the specified source lakehouse/warehouse
-directlake.update_direct_lake_model_connection(dataset=dataset, workspace=workspace, source=source, source_type=source_type, source_workspace=source_workspace, tables=tables)
+directlake.update_direct_lake_model_connection(dataset=dataset, workspace=workspace, source=source, source_type=source_type, source_workspace=source_workspace, tables=tables, use_sql_endpoint=use_sql_endpoint)
 ```
 
 ### [Update a table/partition to point to a different lakehouse table](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.directlake.html#sempy_labs.directlake.update_direct_lake_partition_entity)
