@@ -639,12 +639,12 @@ x = admin.scan_workspaces(workspace=None, data_source_details=data_source_detail
 x
 
 # Example 2 (one specified workspace)
-x = admin.scan_workspaces(workspace="Workspace1", data_source_details=data_source_details, dataset_schema=dataset_schema, dataset_expressions=dataset_expressions, lineage=lineage, artifact_users=artifact_users) # Scans workspace "Workspace1"
-x
+df = admin.scan_workspaces(workspace="Workspace1", data_source_details=data_source_details, dataset_schema=dataset_schema, dataset_expressions=dataset_expressions, lineage=lineage, artifact_users=artifact_users) # Scans workspace "Workspace1"
+display(df)
 
 # Example 3 (list of workspaces)
-x = admin.scan_workspaces(workspace=["Workspace1", "Workspace2"], data_source_details=data_source_details, dataset_schema=dataset_schema, dataset_expressions=dataset_expressions, lineage=lineage, artifact_users=artifact_users) # Scans workspace "Workspace1" and "Workspace2"
-x
+df = admin.scan_workspaces(workspace=["Workspace1", "Workspace2"], data_source_details=data_source_details, dataset_schema=dataset_schema, dataset_expressions=dataset_expressions, lineage=lineage, artifact_users=artifact_users) # Scans workspace "Workspace1" and "Workspace2"
+display(df)
 ```
 
 ### [Show activity events](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.admin.html#sempy_labs.admin.list_activity_events)
@@ -661,7 +661,8 @@ admin.list_activity_events(start_time=start_time, end_time=end_time, activity_fi
 ```python
 from sempy_labs import admin
 
-admin.list_tenant_settings()
+df = admin.list_tenant_settings()
+display(df)
 ```
 
 ### [Check if Fabric item recovery is enabled](https://learn.microsoft.com/fabric/admin/item-recovery)
@@ -676,7 +677,8 @@ bool(df[df['Title'] == 'Fabric item recovery']['Enabled'].iloc[0])
 ```python
 import sempy_labs as labs
 
-labs.list_connections()
+df = labs.list_connections()
+display(df)
 ```
 
 # Lakehouses
