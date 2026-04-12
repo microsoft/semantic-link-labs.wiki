@@ -664,6 +664,14 @@ from sempy_labs import admin
 admin.list_tenant_settings()
 ```
 
+### [Check if Fabric item recovery is enabled](https://learn.microsoft.com/fabric/admin/item-recovery)
+```python
+import sempy_labs.admin
+
+df = sempy_labs.admin.list_tenant_settings()
+bool(df[df['Title'] == 'Fabric item recovery']['Enabled'].iloc[0])
+```
+
 ### [Show connections](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.html#sempy_labs.list_connections)
 ```python
 import sempy_labs as labs
