@@ -51,6 +51,9 @@
 ## SLL - Lakehouse Table Maintenance - Quick Tips
 [![SLL - Lakehouse Table Maintenance - Quick Tips](https://img.youtube.com/vi/Joo5MgDhVbE/0.jpg)](https://www.youtube.com/watch?v=Joo5MgDhVbE)
 
+## Automation of Fabric Management with Semantic Link Labs
+[![Automation of Fabric Management with Semantic Link Labs](https://img.YouTube.com/vi/yZ9YKUXDFf4/0.jpg)](https://youtu.be/yZ9YKUXDFf4?t=3329)
+
 
 ## Misc Videos (not on YouTube)
 * [Semantic Link & Labs with Jason Romans](https://www.linkedin.com/video/live/urn:li:ugcPost:7270789234452492289)
