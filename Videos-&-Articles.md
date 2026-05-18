@@ -55,7 +55,7 @@
 [![Automation of Fabric Management with Semantic Link Labs](https://img.YouTube.com/vi/yZ9YKUXDFf4/0.jpg)](https://youtube.com/watch?v=yZ9YKUXDFf4?t=3329)
 
 ## Building Web Apps in Microsoft Fabric Notebooks (with Power BI)
-[![Building Web Apps in Microsoft Fabric Notebooks (with Power BI)](https://img.YouTube.com/vi/Ys_H5AUIJY/0.jpg)](https://youtu.be/Ys_H5AUIJYg)
+[![Building Web Apps in Microsoft Fabric Notebooks (with Power BI)](https://img.youtube.com/vi/Ys_H5AUIJYg/maxresdefault.jpg)](https://youtu.be/Ys_H5AUIJYg)
 
 ## Misc Videos (not on YouTube)
 * [Semantic Link & Labs with Jason Romans](https://www.linkedin.com/video/live/urn:li:ugcPost:7270789234452492289)
