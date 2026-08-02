@@ -56,6 +56,51 @@ labs.create_vpax(
 )
 ```
 
+### [Lineage View](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.semantic_model.html#sempy_labs.semantic_model.lineage_view)
+Use an interactive UI to identify downstream reports and analyze them for broken dependent elements (i.e. visuals, filters etc.). Rebind reports to a new semantic model.
+```python
+import sempy_labs.semantic_model
+
+sempy_labs.semantic_model.lineage_view()
+```
+
+### [Migrate to Direct Lake](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.semantic_model.html#sempy_labs.semantic_model.migrate_to_direct_lake)
+Use an interactive UI to migrate an import/DirectQuery semantic model to Direct Lake mode.
+```python
+import sempy_labs.semantic_model
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+
+sempy_labs.semantic_model.migrate_to_direct_lake(dataset=dataset, workspace=workspace)
+```
+
+### [Perspective Editor](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.semantic_model.html#sempy_labs.semantic_model.perspective_editor)
+Use an interactive UI to modify/delete or add a perspective to a semantic model.
+```python
+import sempy_labs.semantic_model
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+
+sempy_labs.semantic_model.perspective_editor(dataset=dataset, workspace=workspace)
+```
+
+### [Find Unused Objects](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.semantic_model.html#sempy_labs.semantic_model.find_unused_objects)
+Use an interactive UI to identify used and unused objects of a semantic model - either based on Workspace Monitoring or Downstream Reports.
+```python
+import sempy_labs.semantic_model
+
+dataset = '' # Enter the name or ID of your semantic model
+workspace = None # Enter the name or ID of the workspace in which the semantic model resides
+
+# Example 1: Interactive UI
+sempy_labs.semantic_model.find_unused_objects(dataset=dataset, workspace=workspace)
+
+# Example 2: Show data in a pandas dataframe
+sempy_labs.semantic_model.find_unused_objects(dataset=dataset, workspace=workspace, visualize=False)
+```
+
 ### [Format DAX Expressions](https://semantic-link-labs.readthedocs.io/en/stable/sempy_labs.tom.html#sempy_labs.tom.TOMWrapper.format_dax)
 ```python
 from sempy_labs.tom import connect_semantic_model
